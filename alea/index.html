@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ALEA: Every Roll, a New Song</title>
+<link rel="icon" type="image/png" sizes="32x32" href="icon-32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="icon-180.png">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:system-ui,-apple-system,"Hiragino Sans",sans-serif;background:#101216;color:#e8eaf0;min-height:100vh;touch-action:manipulation;-webkit-text-size-adjust:100%;text-size-adjust:100%;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+  input,pre{-webkit-user-select:text;user-select:text;-webkit-touch-callout:default}
+  button{font:inherit;cursor:pointer;border:0;border-radius:10px;touch-action:manipulation;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+  /* ---- title screen (standard v1.1) ---- */
+  #titleScreen{padding:calc(env(safe-area-inset-top) + 20px) 20px 32px;max-width:480px;margin:0 auto}
+  .logo{text-align:center;padding:28px 0 20px}
+  .logo h1{font-size:44px;letter-spacing:.18em;font-weight:800}
+  .logo p{margin-top:8px;color:#9aa3b5;font-size:14px;letter-spacing:.08em}
+  .logo .dice{font-size:52px}
+  .menu{display:flex;flex-direction:column;gap:12px}
+  .menu button{height:56px;font-size:17px;font-weight:700;text-align:center;background:#2b6cb0;color:#fff}
+  .menu button.secondary{background:#23262e;color:#e8eaf0;border:1px solid #3a3f4d}
+  .ver{text-align:center;color:#5c6474;font-size:12px;margin-top:20px}
+  /* ---- main screen ---- */
+  #mainScreen{display:none;padding:calc(env(safe-area-inset-top) + 20px) 20px 40px;max-width:560px;margin:0 auto}
+  h2{font-size:15px;letter-spacing:.1em;color:#9aa3b5;margin:16px 0 10px}
+  .genres{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+  .genres button{padding:12px 4px;background:#23262e;color:#e8eaf0;border:1px solid #3a3f4d;font-size:13px;font-weight:700}
+  .genres button.on{background:#2b6cb0;border-color:#2b6cb0;color:#fff}
+  .slot{display:flex;align-items:center;gap:10px;background:#1a1d24;border:1px solid #2c303c;border-radius:12px;padding:8px 12px;margin-bottom:6px}
+  .slot .name{width:76px;font-weight:800;font-size:13px;letter-spacing:.06em}
+  .slot .val{flex:1;font-size:15px}
+  .slot .sub{color:#9aa3b5;font-size:12px}
+  .slot button.lock{padding:8px 12px;background:#23262e;color:#9aa3b5;border:1px solid #3a3f4d;font-size:13px}
+  .slot button.lock.on{background:#b7791f;border-color:#b7791f;color:#fff}
+  .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+  .row button{flex:1;min-width:100px;height:48px;font-weight:700;background:#2b6cb0;color:#fff;font-size:15px}
+  .row button.ghost{background:#23262e;color:#e8eaf0;border:1px solid #3a3f4d}
+  .row button.play{background:#2f855a}
+  .row button:disabled{opacity:.45}
+  #btnCompare{font-size:13px;white-space:nowrap}
+  .seedrow{display:flex;gap:8px;margin-top:10px}
+  #playTrack{height:6px;border-radius:3px;background:#23262e;margin-top:12px;overflow:hidden}
+  #playBar{height:100%;width:0;background:#2f855a;border-radius:3px;transition:width .3s}
+  #playMsg{min-height:1.6em;margin-top:6px;font-size:13px;line-height:1.6;color:#9aa3b5}
+  #statusMsg{min-height:1.6em;margin-top:10px;font-size:13px;line-height:1.6;color:#68d391}
+  #playMsg:empty,#statusMsg:empty{min-height:0;margin-top:0}
+  .seedrow input{flex:1;min-width:0;background:#1a1d24;border:1px solid #3a3f4d;border-radius:10px;color:#e8eaf0;padding:0 12px;height:44px;font-size:16px}
+  .seedrow button{height:44px;padding:0 16px;background:#23262e;color:#e8eaf0;border:1px solid #3a3f4d;font-weight:700}
+  #nowPlaying{background:#1a1d24;border:1px solid #2c303c;border-radius:12px;padding:12px;font-size:13px;line-height:1.7;white-space:pre-wrap;word-break:break-all}
+  #voiceLog{font-size:12px;color:#c9a86a;line-height:1.7}
+  details{margin-top:14px} summary{cursor:pointer;color:#9aa3b5;font-size:13px}
+  pre{background:#0b0d10;border:1px solid #2c303c;border-radius:10px;padding:10px;font-size:11px;overflow:auto;max-height:260px;margin-top:8px}
+  .testok{color:#68d391}.testng{color:#fc8181}
+</style>
+</head>
+<body>
+
+<div id="titleScreen">
+  <div class="logo">
+    <img src="alea-logo.jpg" alt="ALEA: Every Roll, a New Song" style="width:100%;max-width:430px;height:auto;display:block;margin:0 auto">
+    <h1 style="position:absolute;left:-9999px">ALEA: Every Roll, a New Song</h1>
+  </div>
+  <div class="menu">
+    <button id="btnNew">はじめから</button>
+    <button id="btnContinue" class="secondary" style="display:none">つづきから</button>
+  </div>
+  <p class="ver">ALEA prototype v0.2.3</p>
+</div>
+
+<div id="mainScreen">
+  <h2 style="margin-top:0">ジャンル</h2>
+  <div class="genres" id="genres"></div>
+
+  <h2>6スロット（ロック中は再抽選されません）</h2>
+  <div id="slots"></div>
+  <div class="row">
+    <button id="btnReroll">🎲 再抽選</button>
+    <button id="btnApply" class="ghost">APPLY（採用）</button>
+    <button id="btnUndo" class="ghost" disabled>UNDO</button>
+  </div>
+  <div class="row">
+    <button id="btnPlay" class="play">▶ 再生</button>
+    <button id="btnStop" class="ghost" disabled>■ 停止</button>
+    <button id="btnCompare" class="ghost" disabled>採用曲と比較再生</button>
+  </div>
+  <div id="playTrack"><div id="playBar"></div></div>
+  <p id="playMsg" role="status"></p>
+  <p id="statusMsg" role="status"></p>
+  <h2>曲コード（この文字列で同じ曲に戻せます）</h2>
+  <div class="seedrow">
+    <input id="seedInput" autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false" placeholder="曲コード、またはシードの数値">
+    <button id="btnCodeCopy">コピー</button>
+    <button id="btnSeedLoad">復元</button>
+  </div>
+  <h2>生成中の曲</h2>
+  <div id="nowPlaying">スロットを回すと曲が生成されます。</div>
+  <h2>VOICE 発火ログ（境界位置のみ）</h2>
+  <div id="voiceLog">—</div>
+
+  <details>
+    <summary>推論AI 入出力JSON（監査用）と単体検証</summary>
+    <pre id="jsonView"></pre>
+    <pre id="testView"></pre>
+  </details>
+  <div class="row"><button id="btnBackTitle" class="ghost">タイトルへ戻る</button></div>
+</div>
+
+<script src="alea-core.js?v=0.2.3"></script>
+<script src="alea-bank.js?v=0.2.3"></script>
+<script src="alea-band.js?v=0.2.3"></script>
+<script src="alea-audio.js?v=0.2.3"></script>
+<script src="nono-sfx.js?v=0.2.3"></script>
+<script>
+"use strict";
+const A = window.ALEA;
+const $ = id => document.getElementById(id);
+const SAVE_KEY = "alea_save_v1";
+/* song = { seed, genre_id, slots, delta, prevProgs } : see alea-core.js. history = older adopted songs (for UNDO) */
+let state = { song:null, applied:null, history:[], request:null, response:null, timeline:null };
+const HISTORY_MAX = 20;
+const clone = x => JSON.parse(JSON.stringify(x));
+const randomSeed = () => Math.floor(Math.random()*9000000)+1;
+
+/* ---------- save ---------- */
+function loadSave(){
+  try{
+    const v = JSON.parse(localStorage.getItem(SAVE_KEY));
+    if(!v || !A.GENRES[v.genre_id] || !v.slots) return null;
+    if(!v.delta){ v.delta = A.deltaFromPrev(v.slots, null); v.prevProgs = null; } /* save made by v0.1.2 or older */
+    return v;
+  }catch(e){ return null; }
+}
+function writeSave(){
+  try{
+    if(state.applied) localStorage.setItem(SAVE_KEY, JSON.stringify({ ...state.applied, history:state.history }));
+    else localStorage.removeItem(SAVE_KEY);
+    return true;
+  }catch(e){ return false; }
+}
+function refreshTitle(){ $("btnContinue").style.display = loadSave() ? "" : "none"; }
+
+/* ---------- title (standard v1.1: dialog x3 confirm) ---------- */
+$("btnNew").addEventListener("click", ()=>{
+  ensureAudio();
+  if(loadSave()){
+    for(let i=1;i<=3;i++){ if(!confirm(`【確認 ${i}/3】「はじめから」を選ぶと、保存されているシードと採用曲が消えます。本当に消してよいですか？`)) return; }
+    localStorage.removeItem(SAVE_KEY);
+  }
+  startSession(null);
+});
+$("btnContinue").addEventListener("click", ()=>{ ensureAudio(); startSession(loadSave()); });
+$("btnBackTitle").addEventListener("click", ()=>{ stopPlayback(); $("mainScreen").style.display="none"; $("titleScreen").style.display=""; refreshTitle(); });
+
+function startSession(saved){
+  $("titleScreen").style.display="none"; $("mainScreen").style.display="block";
+  if(saved){
+    const { history, ...song } = saved;
+    state.applied = song; state.history = Array.isArray(history) ? history : [];
+    state.song = clone(song);
+  } else {
+    state.applied = null; state.history = [];
+    rollSong(randomSeed(), "SYNTHWAVE");
+  }
+  setStatus("");
+  regenerate(); renderAll();
+}
+
+/* ---------- generation ---------- */
+function rollSong(seed, genreId){ state.song = A.newSong(seed, genreId, A.rollSlots(A.mulberry32(seed), genreId), state.applied); }
+function regenerate(){ stopPlayback(); Object.assign(state, A.makeSong(state.song)); state.plan = ALEA_BAND.arrange(state.song, state); preload(); }
+function setStatus(msg){ $("statusMsg").textContent = msg; }
+function slotDisplay(){
+  const s = state.song.slots;
+  return [
+    ["pulse","PULSE", `${s.pulse.bpm_resolved} BPM`, `norm ${s.pulse.norm}`],
+    ["color","COLOR", A.SCALES.find(x=>x.id===s.color.scale_id).label, `tension ${s.color.tension}`],
+    ["density","DENSITY", s.density.value<0.34?"Sparse":s.density.value<0.67?"Drive":"Wall", `${s.density.value}`],
+    ["motion","MOTION", s.motion.style, `amount ${s.motion.amount}`],
+    ["grit","GRIT", s.grit.value<0.34?"Clean":s.grit.value<0.67?"Tape":"Folded", `${s.grit.value}`],
+    ["voice","VOICE", A.VOICE_MODES.find(x=>x.id===s.voice.mode).label, s.voice.mode==="mute"?"発火しません":`prob ${s.voice.trigger_prob} / wet ${s.voice.wet}`]
+  ];
+}
+function renderAll(){
+  $("genres").innerHTML = Object.keys(A.GENRES).map(g=>`<button data-g="${g}" class="${g===state.song.genre_id?"on":""}">${A.GENRES[g].label}</button>`).join("");
+  document.querySelectorAll("#genres button").forEach(b=>b.addEventListener("click",()=>{ rollSong(state.song.seed, b.dataset.g); regenerate(); setStatus(""); renderAll(); sfx("tap"); }));
+  $("slots").innerHTML = slotDisplay().map(([key,name,val,sub])=>`
+    <div class="slot"><div class="name">${name}</div><div class="val">${val}<div class="sub">${sub}</div></div>
+    <button class="lock ${state.song.slots[key].locked?"on":""}" data-k="${key}">${state.song.slots[key].locked?"🔒 ロック中":"🔓 ロック"}</button></div>`).join("");
+  document.querySelectorAll(".lock").forEach(b=>b.addEventListener("click",()=>{ const k=b.dataset.k; state.song.slots[k].locked=!state.song.slots[k].locked; renderAll(); sfx("lock"); }));
+  $("seedInput").value = A.encodeSong(state.song);
+  const tl = state.timeline;
+  const keyName = ["C","C#","D","D#","E","F","F#","G","G#","A","A#","B"][tl.keyPc];
+  $("nowPlaying").textContent =
+    `Seed ${tl.seed} / ${tl.genre_id} / ${tl.bpm} BPM / Key ${keyName} / ${tl.scale_id} / ${tl.formId}（全${tl.totalBars}小節）${tl.faceShift?" / 差分フェイスシフト適用":""}\n` +
+    tl.sections.map((sec,i)=>`${sec.type}（${sec.bars}小節）: ${sec.progName}［${sec.chords.map(c=>c.symbol).join("–")}］ motif=${tl.motifBySection[i]}`).join("\n") +
+    `\n編曲: ${state.plan.layout.map(x=>`${x.type}=${x.theme}/${x.tier}`).join(" ")}\nTimeline hash: ${tl.hash}`;
+  $("voiceLog").textContent = tl.voiceEvents.length ? tl.voiceEvents.map(ev=>`${ev.position} / ${ev.section} ${ev.bar+1}小節目 / ${ev.type}「${ev.syllable}」`).join("\n") : "発火なし（Mute、または抽選で発火しませんでした）";
+  $("btnCompare").disabled = !state.applied; $("btnUndo").disabled = !state.applied;
+  $("jsonView").textContent = "InferenceRequest:\n" + JSON.stringify(state.request,null,2) + "\n\nInferenceResponse:\n" + JSON.stringify(state.response,null,2);
+  runSelfTests();
+}
+$("btnReroll").addEventListener("click", ()=>{
+  const seed = randomSeed();
+  state.song = A.newSong(seed, state.song.genre_id, A.rerollSlots(A.mulberry32(seed), state.song.genre_id, clone(state.song.slots)), state.applied);
+  regenerate(); setStatus(""); renderAll(); sfx("roll");
+});
+$("btnSeedLoad").addEventListener("click", ()=>{
+  const text = $("seedInput").value.trim();
+  if(/^\d+$/.test(text) && Number(text) <= 4294967295){
+    /* plain seed: always the same song for the same genre, so no adopted-song delta */
+    const seed = Number(text), g = state.song.genre_id;
+    state.song = A.newSong(seed, g, A.rollSlots(A.mulberry32(seed), g), null);
+    setStatus(`シード ${seed} から ${A.GENRES[g].label} の曲を作りました（ロックは外れます）。`);
+  } else {
+    const song = A.decodeSong(text);
+    if(!song){ alert("曲コードを読み取れませんでした。「A1_」で始まる文字列を最後まで入れるか、シードの数値を入れてください。"); return; }
+    state.song = song; setStatus("曲コードから曲を復元しました（ロックは外れます）。");
+  }
+  regenerate(); renderAll();
+});
+$("btnCodeCopy").addEventListener("click", async ()=>{
+  const input = $("seedInput"); input.value = A.encodeSong(state.song);
+  let ok = false;
+  try{ await navigator.clipboard.writeText(input.value); ok = true; }
+  catch(e){ input.focus(); input.setSelectionRange(0, input.value.length); try{ ok = document.execCommand("copy"); }catch(e2){} }
+  setStatus(ok ? "曲コードをコピーしました。" : "コピーできませんでした。欄の文字を長押ししてコピーしてください。");
+});
+$("btnApply").addEventListener("click", ()=>{
+  if(state.applied && A.encodeSong(state.applied) === A.encodeSong(state.song)){ setStatus("この曲はすでに採用しています。"); return; }
+  if(state.applied){ state.history.push(state.applied); if(state.history.length > HISTORY_MAX) state.history.shift(); }
+  state.applied = { ...clone(state.song), meta:state.timeline.progBySection, hash:state.timeline.hash };
+  const saved = writeSave(); refreshTitle();
+  setStatus(saved ? "✔ この曲を採用し、保存しました。" : "この曲を採用しましたが、ブラウザに保存できませんでした。");
+  renderAll(); sfx("apply");
+});
+$("btnUndo").addEventListener("click", ()=>{
+  if(!state.applied) return;
+  const undone = state.applied, wasShown = A.encodeSong(undone) === A.encodeSong(state.song);
+  state.applied = state.history.pop() || null;
+  writeSave(); refreshTitle();
+  if(state.applied && wasShown){ stopPlayback(); state.song = clone(state.applied); regenerate(); setStatus("直前の採用を取り消し、1つ前の採用曲に戻しました。"); }
+  else setStatus(state.applied ? "直前の採用を取り消しました。採用曲は1つ前の曲に戻っています。" : "採用を取り消しました。採用曲はなくなりました（表示中の曲はそのまま残ります）。");
+  renderAll(); sfx("back");
+});
+
+/* ---------- self tests (same assertions as test-core.mjs) ---------- */
+function runSelfTests(){
+  const lines = []; const t = (name, ok)=>lines.push(`${ok?"✔":"✘"} ${name}`);
+  const tl = state.timeline, res = state.response;
+  t("VOICEは境界位置のみ", tl.voiceEvents.every(ev=>res.voice_policy.allowed_positions.includes(ev.position)));
+  t(`VOICE回数 ${tl.voiceEvents.length} ≤ 上限 ${res.voice_policy.max_triggers_per_song}`, tl.voiceEvents.length <= res.voice_policy.max_triggers_per_song);
+  if(state.song.slots.voice.mode==="mute") t("Mute時はVOICE 0回", tl.voiceEvents.length===0);
+  t("小節数の合計がフォームと一致", tl.sections.reduce((a,s)=>a+s.bars,0)===tl.totalBars);
+  t("進行プールはCHORD FLOW鉄板12進行", A.PROGRESSIONS.length===12);
+  $("testView").innerHTML = lines.map(l=>`<span class="${l.startsWith("✔")?"testok":"testng"}">${l}</span>`).join("\n");
+  $("testView").textContent = lines.join("\n");
+}
+
+/* ---------- audio (AudioContext only inside click/touchend) ---------- */
+const VERSION = "0.2.3";
+Object.assign(SFX_FILES, { tap:["click_001.mp3"], lock:["toggle_001.mp3"], roll:["select_001.mp3"], apply:["confirmation_001.mp3"], back:["back_001.mp3"] });
+let actx=null, master=null, player=null, playToken=0;
+function ensureAudio(){
+  if(actx){ if(actx.state!=="running") actx.resume(); return; }
+  actx = new (window.AudioContext||window.webkitAudioContext)({ latencyHint:"playback" });
+  actx.resume();
+  master = actx.createGain(); master.gain.value = 1; master.connect(actx.destination);
+  player = ALEA_AUDIO.createPlayer(actx, master);
+  sfxInit(actx, master, "assets/sfx/"); SFX.out.gain.value = .5;
+}
+const planOf = song => { const made = A.makeSong(song); return { made, plan:ALEA_BAND.arrange(song, made) }; };
+/* fetch the instruments of the shown song ahead of time, so ▶ answers quickly */
+function preload(){ if(actx) ALEA_AUDIO.loadAll(actx, planOf(state.song).plan.instruments, VERSION).catch(()=>{}); }
+async function playSong(song, label){
+  ensureAudio(); stopPlayback();
+  const token = ++playToken, { made, plan } = planOf(song);
+  $("btnPlay").disabled = true; $("btnStop").disabled = false;
+  const show = (d, n) => { if(token === playToken) $("playMsg").textContent = `楽器の音を読み込んでいます…（${d}/${n}）`; };
+  show(0, plan.instruments.length);
+  let sprites;
+  try{ sprites = await ALEA_AUDIO.loadAll(actx, plan.instruments, VERSION, show); }
+  catch(e){ if(token === playToken){ stopPlayback(); $("playMsg").textContent = "楽器の音を読み込めませんでした。通信状態を確かめて、もう一度「▶ 再生」を押してください。"; } return; }
+  if(token !== playToken) return;   /* stopped or replaced while loading */
+  const names = { intro:"イントロ", verse:"Aメロ", pre_chorus:"Bメロ", chorus:"サビ", bridge:"間奏", outro:"アウトロ" };
+  $("voiceLog").querySelectorAll(".fired").forEach(x=>x.remove());
+  player.play(plan, made.response.dsp_blend, song.slots.grit.value, sprites, {
+    onBar:b => { const sec = made.timeline.sections.find(x => b >= x.startBar && b < x.startBar+x.bars); $("playMsg").textContent = `${label}を再生中：${names[sec.type]}（${b+1}/${made.timeline.totalBars}小節）`; $("playBar").style.width = `${(b+1)/made.timeline.totalBars*100}%`; },
+    onVoice:e => { const p = document.createElement("div"); p.className = "fired"; p.textContent = `▶ 発火: ${e.pos}（${e.vt}）`; $("voiceLog").append(p); },
+    onEnd:() => { if(token === playToken) stopPlayback(); }
+  });
+}
+function stopPlayback(){ playToken++; if(player) player.stop(); $("btnPlay").disabled=false; $("btnStop").disabled=true; $("playMsg").textContent=""; $("playBar").style.width="0"; }
+$("btnPlay").addEventListener("click", ()=>playSong(state.song, "この曲"));
+$("btnStop").addEventListener("click", stopPlayback);
+$("btnCompare").addEventListener("click", ()=>{ if(state.applied) playSong(state.applied, "採用曲"); });
+refreshTitle();
+</script>
+</body>
+</html>
