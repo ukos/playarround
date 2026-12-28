@@ -68,7 +68,7 @@
     <button id="btnNew">はじめから</button>
     <button id="btnContinue" class="secondary" style="display:none">つづきから</button>
   </div>
-  <p class="ver">ALEA prototype v0.3.1</p>
+  <p class="ver">ALEA prototype v0.4.0</p>
 </div>
 
 <div id="mainScreen">
@@ -109,12 +109,12 @@
   <div class="row"><button id="btnBackTitle" class="ghost">タイトルへ戻る</button></div>
 </div>
 
-<script src="alea-core.js?v=0.3.1"></script>
-<script src="alea-bank.js?v=0.3.1"></script>
-<script src="alea-band.js?v=0.3.1"></script>
-<script src="alea-band2.js?v=0.3.1"></script>
-<script src="alea-audio.js?v=0.3.1"></script>
-<script src="nono-sfx.js?v=0.3.1"></script>
+<script src="alea-core.js?v=0.4.0"></script>
+<script src="alea-bank.js?v=0.4.0"></script>
+<script src="alea-band.js?v=0.4.0"></script>
+<script src="alea-band2.js?v=0.4.0"></script>
+<script src="alea-audio.js?v=0.4.0"></script>
+<script src="nono-sfx.js?v=0.4.0"></script>
 <script>
 "use strict";
 const A = window.ALEA;
@@ -223,7 +223,7 @@ $("btnSeedLoad").addEventListener("click", ()=>{
     setStatus(`シード ${seed} から ${A.GENRES[g].label} の曲を作りました（ロックは外れます）。`);
   } else {
     const song = A.decodeSong(text);
-    if(!song){ alert("曲コードを読み取れませんでした。「A3_」のように「A」と数字で始まる文字列を最後まで入れるか、シードの数値を入れてください。"); return; }
+    if(!song){ alert("曲コードを読み取れませんでした。「A4_」のように「A」と数字で始まる文字列を最後まで入れるか、シードの数値を入れてください。"); return; }
     state.song = song; setStatus("曲コードから曲を復元しました（ロックは外れます）。");
   }
   regenerate(); renderAll();
@@ -267,7 +267,7 @@ function runSelfTests(){
 }
 
 /* ---------- audio (AudioContext only inside click/touchend) ---------- */
-const VERSION = "0.3.1";
+const VERSION = "0.4.0";
 Object.assign(SFX_FILES, { tap:["click_001.mp3"], lock:["toggle_001.mp3"], roll:["select_001.mp3"], apply:["confirmation_001.mp3"], back:["back_001.mp3"] });
 let actx=null, master=null, player=null, playToken=0;
 function ensureAudio(){

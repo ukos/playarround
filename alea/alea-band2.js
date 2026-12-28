@@ -49,6 +49,62 @@ function cellAt(mel, sec, k){
   return k === n-1 ? [[0,3.9,0,"close"]] : k === n-2 ? [[0,.5,2],[.5,.5,1],[1,2,1,"open"]] : k === 0 ? mel.hook : mel.reply;
 }
 
+/* ---------- melody material, generation 4 (v0.4.0) ----------
+   Generations 2 and 3 had one phrase plan, one cadence and one place for the peak, so every tune had the same outline.
+   Here the plan, the cadences, the peak, the pick-ups and the reply are all drawn per song.
+   Tables are append-only once released: a song code replays the same draws. */
+const HOOK4 = {
+  cell_stepwise:  [ [[0,1],[1,.5],[1.5,1],[2.5,1.5]], [[0,1.5],[1.5,.5],[2,1],[3,1]], [[0,.5],[.5,.5],[1,1],[2,1.5]], [[0,2],[2,1],[3,1]], [[0,1],[1,1],[2,2]], [[1,1],[2,1],[3,1]], [[0,3],[3,.5],[3.5,.5]], [[0,1],[1,.5],[1.5,.5],[2,1],[3,1]], [[.5,.5],[1,1],[2,.5],[2.5,1.5]] ],
+  cell_syncopated:[ [[0,.75],[.75,.75],[1.5,.5],[2,.5],[2.5,1.5]], [[0,.5],[.5,1],[1.5,1],[2.5,.5],[3,.75]], [[.5,.5],[1,.5],[1.5,1],[2.5,1.5]], [[0,1.5],[1.5,1.5],[3,1]], [[0,1.5],[1.5,2.5]], [[1.5,.5],[2,.5],[2.5,.5],[3,1]], [[0,.5],[.5,.5],[1,.5],[1.5,1.5],[3,.5],[3.5,.5]], [[.5,1],[1.5,.5],[2,.5],[2.5,1.5]], [[0,.5],[1,.5],[1.5,.5],[2.5,.5],[3,1]] ],
+  cell_arpeggio:  [ [[0,.5],[.5,.5],[1,.5],[1.5,1],[2.5,1.5]], [[0,1],[1,.5],[1.5,.5],[2,1.75]], [[0,.5],[.5,.5],[1,1],[2,.5],[2.5,1.25]], [[0,1],[1,3]], [[0,.5],[.5,.5],[1,.5],[1.5,.5],[2,2]], [[0,1.5],[1.5,.5],[2,.5],[2.5,.5],[3,1]], [[.5,.5],[1,.5],[1.5,.5],[2,1],[3,1]], [[0,.5],[.5,.5],[1,.5],[1.5,.5],[2,.5],[2.5,.5],[3,1]], [[0,2],[2,.5],[2.5,.5],[3,1]] ]
+};
+const CONTOUR4 = [ [0,1,2,1,0,-1,0], [2,1,0,1,2,3,2], [0,0,2,1,-1,0,1], [0,3,2,1,2,0,1], [2,2,1,0,1,2,0], [0,2,1,3,2,4,2], [3,2,0,1,0,-1,0], [0,-1,0,2,1,0,2],
+  [0,0,0,1,0,0,2], [4,3,2,1,0,1,2], [0,4,3,2,1,2,0], [0,1,3,4,3,1,0], [2,-1,0,1,2,1,0], [3,3,2,3,1,1,0], [0,2,4,2,0,2,1], [1,0,2,0,3,2,1], [4,1,2,0,1,2,1], [2,3,2,0,0,1,2] ];
+/* one letter = one bar. H hook, R reply, U/D hook a step up/down, N second idea, M its answer, V hook that ends held, L long note, O open cadence, P peak, C close */
+const CHORUS_PLAN = ["HRHOHRPC","HUNOHUPC","HLHLHUPC","HHNOHPMC","HRPOHRNC","NMHOHRPC","HDNOPRHC","PRHOHRNC","HUNMHUPC","HNHONPRC","HHRVHHPC","NHNVMPHC","HRNOPDNC","HVHVNMPC","HUPOHUNC"];
+const VERSE_PLAN  = ["HRHOHRUC","HUROHUNC","H_HOH_RC","HHROHHNC","HNHNHNRC","HRNOHRNC","HUDONRHC","NHNONHRC","HLHLHURC","HVHVNMRC","H_N_H_NC","HDHONMHC"];
+const INTRO_PLAN  = ["__HR","H_HR","HRHO","__LL","H_H_","____"];
+/* cadence: where the notes start; the last one is held. The first nine leave beats 3-4 free for the CITY_POP brass */
+const CAD = [ [0], [0,1], [0,.5,1], [.5,1], [0,.75,1.5], [0,.5,1,1.5], [.5,1,1.5], [0,1,1.5], [0,1.5], [0,1,2], [0,1.5,2], [0,.5,1,1.5,2], [1,2], [.5,1,1.5,2], [0,.5,1.5,2] ];
+const LANDING = [ [4,3,2,1,0], [-4,-3,-2,-1,0], [1,0,1,-1,0], [2,2,2,1,0], [0,4,3,1,0], [0,1,2,-1,0], [2,0,-2,-1,0], [1,1,1,1,0], [0,2,4,2,0] ];
+const PEAK4 = [ [[0,.5,2],[.5,.5,3],[1,1,4],[2,1.5,6,"peak"],[3.5,.5,4]], [[0,1,3],[1,.5,4],[1.5,1.5,6,"peak"],[3,1,4]], [[0,.75,2],[.75,.75,4],[1.5,1.75,6,"peak"],[3.25,.75,3]],
+  [[0,2,6,"peak"],[2,1,4],[3,1,3]], [[0,1.5,6,"peak"],[1.5,.5,5],[2,.5,4],[2.5,1.5,2]], [[0,.5,4],[.5,2,6,"peak"],[2.5,.5,4],[3,1,3]], [[.5,.5,2],[1,.5,4],[1.5,.5,5],[2,2,6,"peak"]],
+  [[0,1,2],[1,1,4],[2,1,5],[3,1,6,"peak"]], [[0,.5,3],[.5,.5,3],[1,.5,4],[1.5,.5,4],[2,1,6,"peak"],[3,1,5]], [[0,3,6,"peak"],[3,1,4]] ];
+const PRE_HOLD = [ [[0,1,3],[1,2.6,4,"open"]], [[0,3.4,4,"open"]], [[0,.5,2],[.5,.5,3],[1,2.4,4,"open"]], [[0,1.5,5],[1.5,2,4,"open"]], [[1,1,3],[2,1.5,4,"open"]] ];
+const NOTES_PER_BAR = { SYNTHWAVE:4.5, RETROWAVE:4, CITY_POP:5, ANIME:5.5, AMBIENT:2.5, JAZZ_FUSION:5 };   /* a light genre accent on the choice of rhythm */
+function makeMelody4(rng, verseMotif, chorusMotif, genre){
+  const brass = genre === "CITY_POP", stop = brass ? 2 : 3.4, taken = [];
+  const rhythm = list => { const free = list.filter(r => !taken.includes(JSON.stringify(r))), w = free.map(r => 1/(1.5+Math.abs(r.length-NOTES_PER_BAR[genre]))); let x = rng()*w.reduce((a,b)=>a+b,0), i = 0; while(i < w.length-1 && (x -= w[i]) > 0) i++; taken.push(JSON.stringify(free[i])); return free[i]; };
+  const all = m => HOOK4[m].concat(RHYTHM[m]), line = () => pick(rng, CONTOUR4);
+  const cadence = (role, goal) => { const at = pick(rng, brass ? CAD.slice(0,9) : CAD), way = pick(rng, LANDING).slice(-at.length); return at.map((b,i) => i === at.length-1 ? [b, stop-b, goal, role] : [b, at[i+1]-b, goal+way[i]]); };
+  const held = cell => { const h = cell.filter(x => x[0] < 2), l = h[h.length-1]; return h.map(x => x === l ? [l[0], 3.6-l[0], l[2]] : x); };
+  const long = by => pick(rng, [ [[0,3.4,by]], [[0,2,by],[2,1.6,by+1]], [[1,2.6,by]], [[0,1.5,by+1],[1.5,2,by]] ]);
+  /* the letters of a plan turned into bars; pick = notes that lead into the next bar when it starts on the beat */
+  const theme = (plan, motif, up) => {
+    const H = cellFrom(rhythm(all(motif)), line()), N = cellFrom(rhythm(all(motif)), line()), turn = Math.floor(rng()*4), by = pick(rng, [-2,-1,1,2]);
+    const R = turn === 0 ? answer(H) : turn === 1 ? shift(answer(H), by) : turn === 2 ? H.map((x,i) => [x[0], x[1], H[H.length-1-i][2]]) : cellFrom(H, line()), at = N.reduce((a,x)=>a+x[2],0)/N.length > 1.5 ? 0 : pick(rng, [0,1,2]), N2 = shift(N, at);
+    const pickup = pick(rng, [0,0,1,2]), bars = [...plan].map((c,i) => ({ H, R, U:shift(H,1), D:shift(H,-1), N:N2, M:answer(N2), V:held(H), L:long(H[0][2]), O:cadence("open", pick(rng,[1,1,2,3,4,-1])), P:up, C:cadence("close", 0), _:null })[c]);
+    if(pickup) bars.forEach((c,i) => { const to = bars[i+1]; if(!c || !to || to[0][0] > 0 || brass && i%4 === 3) return; const free = Math.max(...c.map(x=>x[0]+x[1])); if(!(i%2)) return;
+      if(pickup === 2 && free <= 3) bars[i] = [...c, [3,.5,to[0][2]-2], [3.5,.5,to[0][2]-1]]; else if(free <= 3.6) bars[i] = [...c.map(x => x[0]+x[1] > 3.45 ? [x[0], 3.45-x[0], ...x.slice(2)] : x), [3.5,.5,to[0][2]-1]]; });
+    return { bars, H, R };
+  };
+  const plans = list => pick(rng, brass ? list.filter(p => p[3] === "O") : list);
+  const c = theme(plans(CHORUS_PLAN), chorusMotif, pick(rng, PEAK4)), v = theme(plans(VERSE_PLAN), verseMotif), b = theme(pick(rng, VERSE_PLAN), pick(rng, Object.keys(HOOK4)));
+  const p = cellFrom(rhythm(all(verseMotif)), pick(rng, [[0,1,0,1,2],[0,0,0,0,1],[2,1,0,1,0],[0,1,2,3,2]])), rise = pick(rng, [ [0,1,2], [0,0,1], [3,1,2], [0,2,1], [0,1,3] ]), climb = rng() < .25;
+  const pre = [...rise.map((x,i) => climb || (i === 1 && rise[1] === 2) ? [[0,2,x],[2,1.6,x+1]] : shift(p,x)), pick(rng, PRE_HOLD)];
+  const intro = [...pick(rng, INTRO_PLAN)].map(x => ({ H:c.H, R:c.R, L:long(pick(rng,[0,2,4])), O:cadence("open",1), _:null })[x]);
+  return { verse:v.bars, chorus:c.bars, a2:b.bars, pre, intro, open:cadence("open", pick(rng,[1,2,-1])), farewell:cadence("open", 1), hook:c.H, reply:c.R };
+}
+function cellAt4(mel, sec, k){
+  const n = sec.bars, half = list => n >= 8 ? list[k%8] : k === n-1 ? list[7] : list[k%4];
+  if(sec.type === "chorus") return n > 8 && k === 7 ? mel.open : half(mel.chorus);
+  if(sec.type === "verse") return half(mel.verse);
+  if(sec.type === "bridge") return half(mel.a2);
+  if(sec.type === "pre_chorus") return mel.pre[k%4];
+  if(sec.type === "intro") return mel.intro[k%4];
+  return k === n-1 ? [[0,3.9,0,"close"]] : k === n-2 ? mel.farewell : k === 0 ? mel.hook : mel.reply;
+}
+
 /* ---------- jazz solo: phrases with breath, chord tones on the beat, chromatic approach notes ---------- */
 function solo(rng, sec, infoAt, keyAt, scaleId, lo, hi, add){
   let n = lo+9, dir = 1, b = 0; const end = sec.bars*4;
@@ -90,7 +146,7 @@ function arrange2(song, made){
     ev.push({ b:Math.max(0, w+jit), d:Math.max(.05, end-w), tr, i, n, v:clamp(v*(1+(human()*2-1)*velVar), .03, 1), p:p||0, ...x });
   };
   const lead = pick(rng, bk.leads), second = bk.leads.find(x => x !== lead), lowOf = i => i === "tenorsax" ? 55 : i === "altosax" ? 60 : i === "vibes" ? 62 : 64;
-  const motifOf = t => tl.motifBySection[tl.sections.findIndex(s=>s.type===t)], mel = makeMelody(mrng, motifOf("verse"), motifOf("chorus"), genre);
+  const motifOf = t => tl.motifBySection[tl.sections.findIndex(s=>s.type===t)], mel = (tl.gen >= 4 ? makeMelody4 : makeMelody)(mrng, motifOf("verse"), motifOf("chorus"), genre);
   const riffQ = pick(mrng, RIFF), riffA = pick(mrng, RIFF.filter(r => r !== riffQ));
   const layout = []; let voicing = null, prevLead = null;
 
@@ -182,7 +238,7 @@ function arrange2(song, made){
 
       /* melody */
       if(on.lead && !sec.solo){
-        const cell0 = cellAt(mel, sec, k), inst = sec.type === "intro" ? second : lead, L = lowOf(inst), H = L+20; if(!cell0){ prevLead = null; continue; }
+        const cell0 = (tl.gen >= 4 ? cellAt4 : cellAt)(mel, sec, k), inst = sec.type === "intro" ? second : lead, L = lowOf(inst), H = L+20; if(!cell0){ prevLead = null; continue; }
         const scale = scaleFor(ch.pcs, key, S.color.scale_id), rub = p => ch.pcs.includes(mod(p-1,12)) || (ch.sus && !final && p === mod(ch.root+4,12)), calm = scale.filter(p => !rub(p)), basic = ch.pcs.filter(p => !rub(p));
         const ladder = []; for(let n=L-4;n<=H+3;n++) if([0,2,4,5,7,9,11].includes(mod(n-key,12))) ladder.push(n);
         /* the chorus sits about a fourth above the verse */

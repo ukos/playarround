@@ -327,7 +327,7 @@ function buildTimeline2(req, res, prevMeta, gen){
    recomputing them against the current adopted song would change the result. */
 function newSong(seed, genreId, slots, adopted){
   return {
-    gen:3, seed, genre_id:genreId, slots,
+    gen:4, seed, genre_id:genreId, slots,
     delta:deltaFromPrev(slots, adopted ? adopted.slots : null),
     prevProgs:adopted ? { ...adopted.meta } : null
   };
@@ -359,7 +359,7 @@ function encodeSong(song){
 }
 function decodeSong(text){
   const parts = String(text).trim().split("_");
-  if(!["A1","A2","A3"].includes(parts[0]) || (parts.length !== 2 && parts.length !== 4)) return null;
+  if(!["A1","A2","A3","A4"].includes(parts[0]) || (parts.length !== 2 && parts.length !== 4)) return null;
   const nums = (str, count) => {
     const list = str.split(".");
     return list.length === count && list.every(x=>/^-?[0-9a-z]+$/.test(x)) ? list.map(x=>parseInt(x,36)) : null;
