@@ -2,6 +2,7 @@
 /* ALEA band — turns a finished song plan (alea-core.js makeSong) into the notes of a band.
    Deterministic: same song -> same notes. No audio here, only events:
    { b: start in beats, d: length in beats, tr: track, i: instrument, n: midi note | drum hit, v: velocity 0..1, p: pan }
+   FROZEN since v0.3.0: arrange() here plays generation 1 songs (codes "A1_", older saves). New work goes into alea-band2.js.
    Key, chords, sections and motif cells come from the plan; this file only decides how the band plays them. */
 (function(root){
 const core = (typeof module !== "undefined" && module.exports) ? require("./alea-core.js") : root.ALEA;
@@ -250,6 +251,6 @@ function arrange(song, made){
   ev.sort((x,y) => x.b - y.b || (x.tr < y.tr ? -1 : 1));
   return { events:ev, layout, bpm:tl.bpm, beats:tl.totalBars*4, instruments:[...new Set(ev.map(x=>x.i))], room:bk.room, gain:bk.gain||1, drumGain:bk.drumGain||1, lead, voiceWet:tl.voiceEvents.length ? S.voice.wet : 0 };
 }
-const API = { arrange, BOOK, ENERGY };
+const API = { arrange, BOOK, ENERGY, DRUM_MIX, DRUM_PAN, RHYTHM, clamp, mod, pick, nearest, scaleFor, chordInfo, voiceChord };
 if(typeof module !== "undefined" && module.exports) module.exports = API; else root.ALEA_BAND = API;
 })(typeof window !== "undefined" ? window : globalThis);

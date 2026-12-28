@@ -68,7 +68,7 @@
     <button id="btnNew">はじめから</button>
     <button id="btnContinue" class="secondary" style="display:none">つづきから</button>
   </div>
-  <p class="ver">ALEA prototype v0.2.4</p>
+  <p class="ver">ALEA prototype v0.3.0</p>
 </div>
 
 <div id="mainScreen">
@@ -109,17 +109,18 @@
   <div class="row"><button id="btnBackTitle" class="ghost">タイトルへ戻る</button></div>
 </div>
 
-<script src="alea-core.js?v=0.2.4"></script>
-<script src="alea-bank.js?v=0.2.4"></script>
-<script src="alea-band.js?v=0.2.4"></script>
-<script src="alea-audio.js?v=0.2.4"></script>
-<script src="nono-sfx.js?v=0.2.4"></script>
+<script src="alea-core.js?v=0.3.0"></script>
+<script src="alea-bank.js?v=0.3.0"></script>
+<script src="alea-band.js?v=0.3.0"></script>
+<script src="alea-band2.js?v=0.3.0"></script>
+<script src="alea-audio.js?v=0.3.0"></script>
+<script src="nono-sfx.js?v=0.3.0"></script>
 <script>
 "use strict";
 const A = window.ALEA;
 const $ = id => document.getElementById(id);
 const SAVE_KEY = "alea_save_v1";
-/* song = { seed, genre_id, slots, delta, prevProgs } : see alea-core.js. history = older adopted songs (for UNDO) */
+/* song = { gen, seed, genre_id, slots, delta, prevProgs } : see alea-core.js. history = older adopted songs (for UNDO) */
 let state = { song:null, applied:null, history:[], request:null, response:null, timeline:null };
 const HISTORY_MAX = 20;
 const clone = x => JSON.parse(JSON.stringify(x));
@@ -170,6 +171,11 @@ function startSession(saved){
 }
 
 /* ---------- generation ---------- */
+const SECTION_NAMES = { intro:"イントロ", verse:"Aメロ", pre_chorus:"Bメロ", chorus:"サビ", bridge:"間奏", outro:"アウトロ" };
+function sectionName(sec, tl){
+  const many = tl.gen === 2 && tl.sections.filter(x=>x.type===sec.type).length > 1;
+  return sec.solo ? "ソロ" : sec.final ? `最後のサビ${sec.lift ? `・半音${sec.lift}つ上` : ""}` : SECTION_NAMES[sec.type] + (many ? sec.no : "");
+}
 function rollSong(seed, genreId){ state.song = A.newSong(seed, genreId, A.rollSlots(A.mulberry32(seed), genreId), state.applied); }
 function regenerate(){ stopPlayback(); Object.assign(state, A.makeSong(state.song)); state.plan = ALEA_BAND.arrange(state.song, state); preload(); }
 function setStatus(msg){ $("statusMsg").textContent = msg; }
@@ -195,8 +201,8 @@ function renderAll(){
   const tl = state.timeline;
   const keyName = ["C","C#","D","D#","E","F","F#","G","G#","A","A#","B"][tl.keyPc];
   $("nowPlaying").textContent =
-    `Seed ${tl.seed} / ${tl.genre_id} / ${tl.bpm} BPM / Key ${keyName} / ${tl.scale_id} / ${tl.formId}（全${tl.totalBars}小節）${tl.faceShift?" / 差分フェイスシフト適用":""}\n` +
-    tl.sections.map((sec,i)=>`${sec.type}（${sec.bars}小節）: ${sec.progName}［${sec.chords.map(c=>c.symbol).join("–")}］ motif=${tl.motifBySection[i]}`).join("\n") +
+    `Seed ${tl.seed} / ${tl.genre_id} / ${tl.bpm} BPM / Key ${keyName} / ${tl.scale_id} / ${tl.formId}（全${tl.totalBars}小節）${tl.faceShift?" / 差分フェイスシフト適用":""}${tl.gen===2?"":" / v0.2までの作り方の曲"}\n` +
+    tl.sections.map((sec,i)=>`${sectionName(sec, tl)}（${sec.bars}小節）: ${sec.progName}［${sec.chords.map(c=>c.symbol).join("–")}］ motif=${tl.motifBySection[i]}`).join("\n") +
     `\n編曲: ${state.plan.layout.map(x=>`${x.type}=${x.theme}/${x.tier}`).join(" ")}\nTimeline hash: ${tl.hash}`;
   $("voiceLog").textContent = tl.voiceEvents.length ? tl.voiceEvents.map(ev=>`${ev.position} / ${ev.section} ${ev.bar+1}小節目 / ${ev.type}「${ev.syllable}」`).join("\n") : "発火なし（Mute、または抽選で発火しませんでした）";
   $("btnCompare").disabled = !state.applied; $("btnUndo").disabled = !state.applied;
@@ -217,7 +223,7 @@ $("btnSeedLoad").addEventListener("click", ()=>{
     setStatus(`シード ${seed} から ${A.GENRES[g].label} の曲を作りました（ロックは外れます）。`);
   } else {
     const song = A.decodeSong(text);
-    if(!song){ alert("曲コードを読み取れませんでした。「A1_」で始まる文字列を最後まで入れるか、シードの数値を入れてください。"); return; }
+    if(!song){ alert("曲コードを読み取れませんでした。「A2_」または「A1_」で始まる文字列を最後まで入れるか、シードの数値を入れてください。"); return; }
     state.song = song; setStatus("曲コードから曲を復元しました（ロックは外れます）。");
   }
   regenerate(); renderAll();
@@ -261,7 +267,7 @@ function runSelfTests(){
 }
 
 /* ---------- audio (AudioContext only inside click/touchend) ---------- */
-const VERSION = "0.2.4";
+const VERSION = "0.3.0";
 Object.assign(SFX_FILES, { tap:["click_001.mp3"], lock:["toggle_001.mp3"], roll:["select_001.mp3"], apply:["confirmation_001.mp3"], back:["back_001.mp3"] });
 let actx=null, master=null, player=null, playToken=0;
 function ensureAudio(){
@@ -285,10 +291,9 @@ async function playSong(song, label){
   try{ sprites = await ALEA_AUDIO.loadAll(actx, plan.instruments, VERSION, show); }
   catch(e){ if(token === playToken){ stopPlayback(); $("playMsg").textContent = "楽器の音を読み込めませんでした。通信状態を確かめて、もう一度「▶ 再生」を押してください。"; } return; }
   if(token !== playToken) return;   /* stopped or replaced while loading */
-  const names = { intro:"イントロ", verse:"Aメロ", pre_chorus:"Bメロ", chorus:"サビ", bridge:"間奏", outro:"アウトロ" };
   $("voiceLog").querySelectorAll(".fired").forEach(x=>x.remove());
   player.play(plan, made.response.dsp_blend, song.slots.grit.value, sprites, {
-    onBar:b => { const sec = made.timeline.sections.find(x => b >= x.startBar && b < x.startBar+x.bars); $("playMsg").textContent = `${label}を再生中：${names[sec.type]}（${b+1}/${made.timeline.totalBars}小節）`; $("playBar").style.width = `${(b+1)/made.timeline.totalBars*100}%`; },
+    onBar:n => { const b = Math.min(n, made.timeline.totalBars-1), sec = made.timeline.sections.find(x => b >= x.startBar && b < x.startBar+x.bars); $("playMsg").textContent = `${label}を再生中：${sectionName(sec, made.timeline)}（${b+1}/${made.timeline.totalBars}小節）`; $("playBar").style.width = `${(b+1)/made.timeline.totalBars*100}%`; },
     onVoice:e => { const p = document.createElement("div"); p.className = "fired"; p.textContent = `▶ 発火: ${e.pos}（${e.vt}）`; $("voiceLog").append(p); },
     onEnd:() => { if(token === playToken) stopPlayback(); }
   });

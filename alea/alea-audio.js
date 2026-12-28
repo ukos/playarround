@@ -79,7 +79,9 @@ function buildGraph(ctx, dest, plan, dsp, grit){
   const dirt = k => { const n = 1 + k*4*(dsp.saturation||0); return shaper(x => Math.tanh(x*n)/Math.tanh(n)*Math.pow(n, -.62)); };
   bus.drum = G(LEVEL.drum*(plan.drumGain||1)); chain(bus.drum, dirt(.8), F("lowpass", 18000*Math.pow(.45, grit), .5), mix);
   bus.bass = G(LEVEL.bass); chain(bus.bass, F("peaking", 90, .8, -2), F("peaking", 800, .8, 3), dirt(1.1), F("lowpass", 5200, .5), mix);
-  harm.outp.connect(mix); leadRack.outp.connect(mix);
+  /* sidechain feel: the harmony dips at each kick (generation 2, only where the genre asks for it) */
+  const duck = plan.duck ? G(1) : null; if(duck) chain(harm.outp, duck, mix); else harm.outp.connect(mix);
+  leadRack.outp.connect(mix);
   for(const k of ["chord","pad","arp"]){ bus[k] = G(LEVEL[k]); chain(bus[k], F("highpass", k === "pad" ? 240 : 130, .6), harm.inp); }
   { const d = ctx.createDelay(.05), pl = ctx.createStereoPanner(), pr2 = ctx.createStereoPanner(); d.delayTime.value = .014; pl.pan.value = -.75; pr2.pan.value = .75;
     for(const k of ["chord","pad"]){ chain(bus[k], F("highpass",300,.6), G(.38), pl, harm.inp); chain(bus[k], F("highpass",300,.6), d); } chain(d, G(.38), pr2, harm.inp); }   /* width */
@@ -93,7 +95,7 @@ function buildGraph(ctx, dest, plan, dsp, grit){
     const c = ctx.createDelay(.1); c.delayTime.value = .017; lfo(.5, .003, c.delayTime); chain(vSat, c, G((.2+.4*grit)*vw), mix); }
   for(const k in bus){ const s = G(k === "voice" ? SEND.voice*(.5+vw) : SEND[k]); bus[k].connect(s); s.connect(revIn); }
   lfos.forEach(o => o.start());
-  return { bus, out, stop(){ lfos.forEach(o => { try{ o.stop(); }catch(e){} }); out.disconnect(); } };
+  return { bus, out, duck:duck && duck.gain, depth:plan.duck||0, stop(){ lfos.forEach(o => { try{ o.stop(); }catch(e){} }); out.disconnect(); } };
 }
 
 /* ---------- one note ---------- */
@@ -111,6 +113,7 @@ function playEvent(ctx, graph, sprites, e, when, spb){
   const boost = e.vt === "radio" ? 1.5 : 1;
   g.gain.setValueAtTime(peak*boost, when); g.gain.setValueAtTime(peak*boost, when+hold); g.gain.linearRampToValueAtTime(0, when+hold+rel);
   pan.pan.value = e.p; head.connect(g); g.connect(pan); pan.connect(graph.bus[e.tr]);
+  if(graph.duck && e.n === "kick"){ graph.duck.setTargetAtTime(1-graph.depth*e.v, when, .006); graph.duck.setTargetAtTime(1, when+.05, spb*.22); }
   src.start(when, clip[1]+sp.shift, Math.min(clip[2], (hold+rel+.02)*rate)); src.stop(when+hold+rel+.05);
 }
 const lengthOf = plan => plan.beats*60/plan.bpm;

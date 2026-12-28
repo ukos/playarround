@@ -180,7 +180,9 @@ const FORMS = {
   form_24_standard:[["intro",4],["verse",6],["pre_chorus",2],["chorus",6],["bridge",3],["outro",3]],
   form_32_extended:[["intro",4],["verse",8],["pre_chorus",4],["chorus",8],["bridge",4],["outro",4]]
 };
-function buildTimeline(req, res, prevMeta){
+function buildTimeline(req, res, prevMeta, gen){
+  if(gen === 2) return buildTimeline2(req, res, prevMeta);
+  /* generation 1 is frozen: song codes "A1_" and saves up to v0.2.4 depend on every line below */
   const rng = mulberry32(req.seed);
   const g = GENRES[req.genre_id];
   const s = req.slots;
@@ -240,13 +242,78 @@ function buildTimeline(req, res, prevMeta){
   return timeline;
 }
 
+/* ---------- generation 2 (v0.3.0): full-length songs ----------
+   - sections of one kind share one progression and one motif, so verse 2 is recognisably verse 1
+   - choruses lean towards 小室進行 / 王道進行; the pool itself is unchanged
+   - the last chorus may go up 1-2 semitones, entered through the dominant of the new key
+   - the last two bars are V7 -> I, so every song really ends
+   The inference still picks simple / standard / extended; tempo decides how many bars that means (about 1 to 3 minutes). */
+const V8 = ["verse",8], P4 = ["pre_chorus",4], C8 = ["chorus",8], I4 = ["intro",4], O4 = ["outro",4], B4 = ["bridge",4], B8 = ["bridge",8];
+const FORMS2 = {
+  slow:{ form_16_simple:[["intro",2],["verse",4],C8,B4,C8,["outro",2]], form_24_standard:[I4,V8,C8,B4,C8,O4], form_32_extended:[I4,V8,P4,C8,B4,C8,O4] },
+  mid: { form_16_simple:[I4,V8,C8,B4,C8,O4], form_24_standard:[I4,V8,P4,C8,B8,C8,O4], form_32_extended:[I4,V8,P4,C8,V8,C8,B8,C8,O4] },
+  fast:{ form_16_simple:[I4,V8,P4,C8,B8,C8,O4], form_24_standard:[I4,V8,P4,C8,V8,P4,C8,B8,C8,O4], form_32_extended:[I4,V8,P4,C8,V8,P4,C8,B8,["chorus",16],O4] }
+};
+const CHORUS_LEAN = { prog_komuro:3.2, prog_oudou:3.2 };
+const LIFT_PROB = { SYNTHWAVE:.70, RETROWAVE:.60, CITY_POP:.75, ANIME:.90, AMBIENT:.20, JAZZ_FUSION:.40 };
+const SOLO_GENRES = ["JAZZ_FUSION"];
+function buildTimeline2(req, res, prevMeta){
+  const rng = mulberry32((req.seed ^ 0x1f83d9ab) >>> 0), g = GENRES[req.genre_id], s = req.slots, d = req.delta_from_prev || {}, bpm = s.pulse.bpm_resolved;
+  const faceShift = (prevMeta && DELTA_KEYS.reduce((a,k)=>a+Math.abs(d[k]||0),0)/6 < 0.08) ? 1 : 0;
+  const keyPc = (g.keys[Math.floor(rng()*g.keys.length)] + (faceShift ? 2 : 0)) % 12;
+  const scale = SCALES.find(x=>x.id===s.color.scale_id) || SCALES[0];
+  const formId = weightedPick(rng, Object.keys(res.form_probs), k=>res.form_probs[k]);
+  const solo = SOLO_GENRES.includes(req.genre_id);
+  const def = FORMS2[bpm < 92 ? "slow" : bpm < 130 ? "mid" : "fast"][formId].map(([t,n]) => t === "bridge" && solo ? [t,8] : [t,n]);
+  const tagWeight = t => t==="stable" ? res.harmony_weights.diatonic_stable : t==="modal" ? res.harmony_weights.modal_interchange : res.harmony_weights.suspended_tension;
+  const progOf = {}, motifOf = {};
+  for(const type of SECTION_KEYS){
+    const bars = (def.find(x=>x[0]===type) || [0,8])[1];
+    const w = p => (Math.max(...p.tags.map(tagWeight)) + 0.15) * (g.progBias[p.id] || 1) * (type === "chorus" ? CHORUS_LEAN[p.id] || 1 : 1) * (p.chords.length > bars ? 0.25 : 1);
+    const pool = faceShift && prevMeta.progBySection && prevMeta.progBySection[type] ? PROGRESSIONS.filter(p => p.id !== prevMeta.progBySection[type]) : PROGRESSIONS;
+    let prog = weightedPick(rng, pool, w);
+    /* verse and chorus on the same loop would hide the chorus: draw the verse again once */
+    if(type === "chorus" && progOf.verse === prog){ const alt = pool.filter(p => p !== prog); if(faceShift || rng() < .5) prog = weightedPick(rng, alt, w); else { const vp = prevMeta && faceShift ? pool : PROGRESSIONS; progOf.verse = weightedPick(rng, vp.filter(p => p !== prog), p => (Math.max(...p.tags.map(tagWeight)) + 0.15) * (g.progBias[p.id] || 1)); } }
+    progOf[type] = prog;
+    motifOf[type] = weightedPick(rng, Object.keys(res.motif_weights), k=>res.motif_weights[k] + (faceShift && k==="cell_syncopated" ? 0.2 : 0));
+  }
+  /* the outro looks back at the chorus */
+  if(!(faceShift && prevMeta.progBySection && prevMeta.progBySection.outro === progOf.chorus.id)) progOf.outro = progOf.chorus;
+  const lift = rng() < LIFT_PROB[req.genre_id] ? (rng() < .5 ? 1 : 2) : 0;
+  const lastChorus = def.map(x=>x[0]).lastIndexOf("chorus"), sections = [], count = {}; let bar = 0;
+  def.forEach(([type, bars], i) => {
+    const key = (keyPc + (i >= lastChorus ? lift : 0)) % 12, prog = progOf[type], loop = transposeProg(prog, key), chords = [];
+    if(loop.length === 3) loop.push(loop[2]);   /* 2-5-1: stay on the last chord, so the loop fills 4 bars */
+    for(let b=0;b<bars;b++) chords.push(loop[b % loop.length]);
+    const sec = { type, no:count[type] = (count[type]||0) + 1, startBar:bar, bars, keyPc:key, lift:i >= lastChorus ? lift : 0, final:i === lastChorus, solo:solo && type === "bridge", pivot:false, progId:prog.id, progName:prog.name, chords };
+    if(type === "outro") transposeProg({ chords:[["V7","G7"],["I","C"]] }, key).forEach((c,j) => { chords[bars-2+j] = c; });
+    if(lift && i === lastChorus-1){ sec.pivot = true; chords[bars-1] = transposeProg({ chords:[["V7","G7"]] }, (keyPc+lift)%12)[0]; }
+    sections.push(sec); bar += bars;
+  });
+  const motifBySection = sections.map(sec => motifOf[sec.type]), voiceEvents = [];
+  if(res.voice_policy.enabled){
+    /* one chance per position; the pre_chorus one belongs to the last pre-chorus -> chorus step */
+    const at = [], pre = sections.filter((x,i) => x.type === "chorus" && sections[i-1].type === "pre_chorus").pop(), br = sections.find(x=>x.type==="bridge"), ou = sections[sections.length-1];
+    at.push(["intro_head", sections[0], 0]); if(pre) at.push(["pre_chorus", pre, 0]); if(br) at.push(["bridge_break", br, 0]); at.push(["outro_tail", ou, ou.bars-1]);
+    for(const [position, sec, off] of at){
+      if(voiceEvents.length >= res.voice_policy.max_triggers_per_song) break;
+      if(rng() < s.voice.trigger_prob + 0.15) voiceEvents.push({ position, bar:sec.startBar+off, section:sec.type, type:weightedPick(rng, Object.keys(res.voice_policy.type_probs), k=>res.voice_policy.type_probs[k]), syllable:["ah","oh","mm","ha"][Math.floor(rng()*4)], wet:s.voice.wet });
+    }
+  }
+  const tl = { gen:2, seed:req.seed, genre_id:req.genre_id, bpm, keyPc, lift, scale_id:scale.id, formId, totalBars:bar, sections, motifBySection, voiceEvents, faceShift,
+    progBySection:Object.fromEntries(sections.map(x=>[x.type, x.progId])) };
+  tl.hash = hashStr(JSON.stringify([2, tl.seed, tl.genre_id, bpm, keyPc, lift, formId, sections.map(x=>x.progId), motifBySection, voiceEvents]));
+  return tl;
+}
+
 /* ---------- song = everything needed to rebuild one exact piece ----------
-   { seed, genre_id, slots, delta, prevProgs }
+   { gen, seed, genre_id, slots, delta, prevProgs }
+   gen: which generator made it. Missing = 1 (songs up to v0.2.4).
    delta / prevProgs are frozen when the song is rolled. Restoring must reuse them;
    recomputing them against the current adopted song would change the result. */
 function newSong(seed, genreId, slots, adopted){
   return {
-    seed, genre_id:genreId, slots,
+    gen:2, seed, genre_id:genreId, slots,
     delta:deltaFromPrev(slots, adopted ? adopted.slots : null),
     prevProgs:adopted ? { ...adopted.meta } : null
   };
@@ -255,19 +322,19 @@ function makeSong(song){
   const request = { schema_version:"0.1", seed:song.seed, cartridge_id:CARTRIDGE.cartridge_id, genre_id:song.genre_id,
     slots:song.slots, delta_from_prev:song.delta || deltaFromPrev(song.slots, null) };
   const response = infer(request);
-  const timeline = buildTimeline(request, response, song.prevProgs ? { progBySection:song.prevProgs } : null);
+  const timeline = buildTimeline(request, response, song.prevProgs ? { progBySection:song.prevProgs } : null, song.gen || 1);
   return { request, response, timeline };
 }
 
 /* ---------- song code: a text form of `song` (locks excluded) ----------
-   A1_<genre.seed.bpm.scale.tension.density.motion.amount.grit.voice>[_<delta x6>_<prev progressions x6>]
+   A<gen>_<genre.seed.bpm.scale.tension.density.motion.amount.grit.voice>[_<delta x6>_<prev progressions x6>]
    base36 numbers. Indexes point into the tables above: only append to those tables, never reorder. */
 const DELTA_KEYS = ["pulse","tension","density","motion","grit","voice"];
 const SECTION_KEYS = ["intro","verse","pre_chorus","chorus","bridge","outro"];
 function encodeSong(song){
   const s = song.slots, m = x => Math.round(x*1000);
   const b36 = list => list.map(n=>n.toString(36)).join(".");
-  let code = "A1_" + b36([ Object.keys(GENRES).indexOf(song.genre_id), song.seed, s.pulse.bpm_resolved,
+  let code = `A${song.gen || 1}_` + b36([ Object.keys(GENRES).indexOf(song.genre_id), song.seed, s.pulse.bpm_resolved,
     SCALES.findIndex(x=>x.id===s.color.scale_id), m(s.color.tension), m(s.density.value),
     MOTION_STYLES.indexOf(s.motion.style), m(s.motion.amount), m(s.grit.value), VOICE_MODES.findIndex(x=>x.id===s.voice.mode) ]);
   if(song.prevProgs){
@@ -278,7 +345,7 @@ function encodeSong(song){
 }
 function decodeSong(text){
   const parts = String(text).trim().split("_");
-  if(parts[0] !== "A1" || (parts.length !== 2 && parts.length !== 4)) return null;
+  if(!["A1","A2"].includes(parts[0]) || (parts.length !== 2 && parts.length !== 4)) return null;
   const nums = (str, count) => {
     const list = str.split(".");
     return list.length === count && list.every(x=>/^-?[0-9a-z]+$/.test(x)) ? list.map(x=>parseInt(x,36)) : null;
@@ -289,7 +356,7 @@ function decodeSong(text){
   const g = GENRES[genreId];
   if(a[2] < g.bpm[0] || a[2] > g.bpm[1]) return null;
   if([a[4],a[5],a[7],a[8]].some(x=>x < 0 || x > 1000)) return null;
-  const song = { seed:a[1], genre_id:genreId, delta:null, prevProgs:null, slots:{
+  const song = { gen:+parts[0][1], seed:a[1], genre_id:genreId, delta:null, prevProgs:null, slots:{
     pulse:{ norm:pulseNorm(a[2], g), bpm_resolved:a[2], locked:false },
     color:{ scale_id:scale.id, tension:a[4]/1000, locked:false },
     density:{ value:a[5]/1000, locked:false },
