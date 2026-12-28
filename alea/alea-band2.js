@@ -103,7 +103,9 @@ function arrange2(song, made){
     const keyAt = k => sec.pivot && k === sec.bars-1 ? next.keyPc : sec.keyPc, infoAt = k => { const c = chordInfo(sec.chords[k], keyAt(k), S, jazzy); return last && k === sec.bars-1 && !jazzy ? { ...c, pcs:c.basic } : c; };   /* plain last chord, so the tune can land on the key note */
     layout.push({ type:sec.type, theme:sec.solo ? "solo" : { intro:"hook", verse:"A", pre_chorus:"up", chorus:"B", bridge:"A'", outro:"hook" }[sec.type], tier:tier||"none", lift:sec.lift, layers:Object.keys(on).filter(k=>on[k]) });
 
+    let topSoFar = 0, peakAt = 0;
     for(let k=0; k<sec.bars; k++){
+      if(k%8 === 0) topSoFar = peakAt = 0;
       const bar = sec.startBar + k, b0 = bar*4, ch = infoAt(k), key = keyAt(k), lastBar = k === sec.bars-1, final = last && lastBar;
       const nextCh = !lastBar ? sec.chords[k+1] : next ? next.chords[0] : null, nextRoot = nextCh ? mod(nextCh.rootMidi,12) : ch.root;
       const build = sec.type === "pre_chorus" ? .92 + .16*(k+1)/sec.bars : .95 + .07*Math.sin(Math.PI*(k+.5)/sec.bars), dyn = (.52 + .48*e)*build;
@@ -195,8 +197,13 @@ function arrange2(song, made){
           else if(final) pool = [mod(key+4,12)];
           const ceil = role === "peak" ? H : chorus ? L+16 : L+15;   /* nothing reaches the peak but the peak */
           let n = nearest(pool, role === "peak" ? target+1 : target, L-2, ceil); if(n === null) n = nearest(basic, target, L-2, ceil);
+          /* generation 3: the peak really is above everything around it */
+          if(tl.gen >= 3 && chorus){
+            if(role === "peak"){ for(let q=topSoFar+1; n <= topSoFar && q<=H+1; q++) if(basic.includes(mod(q,12))) n = q; peakAt = n; }
+            else if(peakAt && n >= peakAt) n = nearest(pool, target, L-2, peakAt-1) ?? n;
+          }
           if(n === prevLead && !strong && i && cell[i-1][2] !== s){ const alt = nearest((d >= .5 ? calm : scale).filter(p=>p !== mod(n,12)), target+(s > cell[i-1][2] ? 1 : -1), L-2, ceil); if(alt !== null && Math.abs(alt-prevLead) <= 4) n = alt; }
-          prevLead = n; add("lead", inst, n, b0+b, d*.94, level*(b%1 ? .88 : 1)*(role === "peak" ? 1.12 : 1), 0, false, role ? { role } : undefined);
+          topSoFar = Math.max(topSoFar, n); prevLead = n; add("lead", inst, n, b0+b, d*.94, level*(b%1 ? .88 : 1)*(role === "peak" ? 1.12 : 1), 0, false, role ? { role } : undefined);
           if(chorus && (sec.final || pr.lead > .62) && d >= .5){ const h = nearest(basic, n-4, L-9, n-3); if(h) add("lead", inst, h, b0+b, d*.9, .34*dyn, .35); }
         });
         /* pick-up into the chorus */
@@ -225,7 +232,7 @@ function arrange2(song, made){
   ev.sort((x,y) => x.b - y.b || (x.tr < y.tr ? -1 : 1));
   return { events:ev, layout, bpm:tl.bpm, beats:T(total), slowFrom:r0, slow:amt, instruments:[...new Set(ev.map(x=>x.i))], room:bk.room, gain:(bk.gain||1)*(genre === "ANIME" ? .78 : 1), drumGain:bk.drumGain||1, lead, duck:DUCK[genre]||0, voiceWet:tl.voiceEvents.length ? S.voice.wet : 0 };
 }
-const arrange = (song, made) => made.timeline.gen === 2 ? arrange2(song, made) : V1.arrange(song, made);
+const arrange = (song, made) => made.timeline.gen >= 2 ? arrange2(song, made) : V1.arrange(song, made);
 const API = { ...V1, arrange };
 if(isNode) module.exports = API; else root.ALEA_BAND = API;
 })(typeof window !== "undefined" ? window : globalThis);

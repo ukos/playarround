@@ -68,7 +68,7 @@
     <button id="btnNew">はじめから</button>
     <button id="btnContinue" class="secondary" style="display:none">つづきから</button>
   </div>
-  <p class="ver">ALEA prototype v0.3.0</p>
+  <p class="ver">ALEA prototype v0.3.1</p>
 </div>
 
 <div id="mainScreen">
@@ -109,12 +109,12 @@
   <div class="row"><button id="btnBackTitle" class="ghost">タイトルへ戻る</button></div>
 </div>
 
-<script src="alea-core.js?v=0.3.0"></script>
-<script src="alea-bank.js?v=0.3.0"></script>
-<script src="alea-band.js?v=0.3.0"></script>
-<script src="alea-band2.js?v=0.3.0"></script>
-<script src="alea-audio.js?v=0.3.0"></script>
-<script src="nono-sfx.js?v=0.3.0"></script>
+<script src="alea-core.js?v=0.3.1"></script>
+<script src="alea-bank.js?v=0.3.1"></script>
+<script src="alea-band.js?v=0.3.1"></script>
+<script src="alea-band2.js?v=0.3.1"></script>
+<script src="alea-audio.js?v=0.3.1"></script>
+<script src="nono-sfx.js?v=0.3.1"></script>
 <script>
 "use strict";
 const A = window.ALEA;
@@ -173,7 +173,7 @@ function startSession(saved){
 /* ---------- generation ---------- */
 const SECTION_NAMES = { intro:"イントロ", verse:"Aメロ", pre_chorus:"Bメロ", chorus:"サビ", bridge:"間奏", outro:"アウトロ" };
 function sectionName(sec, tl){
-  const many = tl.gen === 2 && tl.sections.filter(x=>x.type===sec.type).length > 1;
+  const many = tl.gen >= 2 && tl.sections.filter(x=>x.type===sec.type).length > 1;
   return sec.solo ? "ソロ" : sec.final ? `最後のサビ${sec.lift ? `・半音${sec.lift}つ上` : ""}` : SECTION_NAMES[sec.type] + (many ? sec.no : "");
 }
 function rollSong(seed, genreId){ state.song = A.newSong(seed, genreId, A.rollSlots(A.mulberry32(seed), genreId), state.applied); }
@@ -201,7 +201,7 @@ function renderAll(){
   const tl = state.timeline;
   const keyName = ["C","C#","D","D#","E","F","F#","G","G#","A","A#","B"][tl.keyPc];
   $("nowPlaying").textContent =
-    `Seed ${tl.seed} / ${tl.genre_id} / ${tl.bpm} BPM / Key ${keyName} / ${tl.scale_id} / ${tl.formId}（全${tl.totalBars}小節）${tl.faceShift?" / 差分フェイスシフト適用":""}${tl.gen===2?"":" / v0.2までの作り方の曲"}\n` +
+    `Seed ${tl.seed} / ${tl.genre_id} / ${tl.bpm} BPM / Key ${keyName} / ${tl.scale_id} / ${tl.formId}（全${tl.totalBars}小節）${tl.faceShift?" / 差分フェイスシフト適用":""}${tl.gen>=2?"":" / v0.2までの作り方の曲"}\n` +
     tl.sections.map((sec,i)=>`${sectionName(sec, tl)}（${sec.bars}小節）: ${sec.progName}［${sec.chords.map(c=>c.symbol).join("–")}］ motif=${tl.motifBySection[i]}`).join("\n") +
     `\n編曲: ${state.plan.layout.map(x=>`${x.type}=${x.theme}/${x.tier}`).join(" ")}\nTimeline hash: ${tl.hash}`;
   $("voiceLog").textContent = tl.voiceEvents.length ? tl.voiceEvents.map(ev=>`${ev.position} / ${ev.section} ${ev.bar+1}小節目 / ${ev.type}「${ev.syllable}」`).join("\n") : "発火なし（Mute、または抽選で発火しませんでした）";
@@ -223,7 +223,7 @@ $("btnSeedLoad").addEventListener("click", ()=>{
     setStatus(`シード ${seed} から ${A.GENRES[g].label} の曲を作りました（ロックは外れます）。`);
   } else {
     const song = A.decodeSong(text);
-    if(!song){ alert("曲コードを読み取れませんでした。「A2_」または「A1_」で始まる文字列を最後まで入れるか、シードの数値を入れてください。"); return; }
+    if(!song){ alert("曲コードを読み取れませんでした。「A3_」のように「A」と数字で始まる文字列を最後まで入れるか、シードの数値を入れてください。"); return; }
     state.song = song; setStatus("曲コードから曲を復元しました（ロックは外れます）。");
   }
   regenerate(); renderAll();
@@ -267,7 +267,7 @@ function runSelfTests(){
 }
 
 /* ---------- audio (AudioContext only inside click/touchend) ---------- */
-const VERSION = "0.3.0";
+const VERSION = "0.3.1";
 Object.assign(SFX_FILES, { tap:["click_001.mp3"], lock:["toggle_001.mp3"], roll:["select_001.mp3"], apply:["confirmation_001.mp3"], back:["back_001.mp3"] });
 let actx=null, master=null, player=null, playToken=0;
 function ensureAudio(){

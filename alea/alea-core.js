@@ -181,7 +181,7 @@ const FORMS = {
   form_32_extended:[["intro",4],["verse",8],["pre_chorus",4],["chorus",8],["bridge",4],["outro",4]]
 };
 function buildTimeline(req, res, prevMeta, gen){
-  if(gen === 2) return buildTimeline2(req, res, prevMeta);
+  if(gen >= 2) return buildTimeline2(req, res, prevMeta, gen);
   /* generation 1 is frozen: song codes "A1_" and saves up to v0.2.4 depend on every line below */
   const rng = mulberry32(req.seed);
   const g = GENRES[req.genre_id];
@@ -257,7 +257,20 @@ const FORMS2 = {
 const CHORUS_LEAN = { prog_komuro:3.2, prog_oudou:3.2 };
 const LIFT_PROB = { SYNTHWAVE:.70, RETROWAVE:.60, CITY_POP:.75, ANIME:.90, AMBIENT:.20, JAZZ_FUSION:.40 };
 const SOLO_GENRES = ["JAZZ_FUSION"];
-function buildTimeline2(req, res, prevMeta){
+/* generation 3 (v0.3.1): progressions are spread evenly from the intro on. Genre and COLOR only nudge the draw,
+   and no two sections of a song share a progression (the outro still looks back at the chorus). */
+function spreadProgs(rng, def, g, tagWeight, avoid){
+  const out = {}, used = new Set();
+  for(const type of ["chorus","intro","verse","pre_chorus","bridge"]){
+    const bars = (def.find(x=>x[0]===type) || [0,8])[1];
+    const prog = weightedPick(rng, PROGRESSIONS.filter(p => !used.has(p.id) && p.id !== avoid[type]),
+      p => Math.pow((Math.max(...p.tags.map(tagWeight)) + 0.5) * (g.progBias[p.id] || 1), 0.5) * (p.chords.length > bars ? 0.7 : 1));
+    out[type] = prog; used.add(prog.id);
+  }
+  out.outro = out.chorus.id !== avoid.outro ? out.chorus : out.intro.id !== avoid.outro ? out.intro : out.verse;
+  return out;
+}
+function buildTimeline2(req, res, prevMeta, gen){
   const rng = mulberry32((req.seed ^ 0x1f83d9ab) >>> 0), g = GENRES[req.genre_id], s = req.slots, d = req.delta_from_prev || {}, bpm = s.pulse.bpm_resolved;
   const faceShift = (prevMeta && DELTA_KEYS.reduce((a,k)=>a+Math.abs(d[k]||0),0)/6 < 0.08) ? 1 : 0;
   const keyPc = (g.keys[Math.floor(rng()*g.keys.length)] + (faceShift ? 2 : 0)) % 12;
@@ -277,8 +290,9 @@ function buildTimeline2(req, res, prevMeta){
     progOf[type] = prog;
     motifOf[type] = weightedPick(rng, Object.keys(res.motif_weights), k=>res.motif_weights[k] + (faceShift && k==="cell_syncopated" ? 0.2 : 0));
   }
+  if(gen >= 3) Object.assign(progOf, spreadProgs(rng, def, g, tagWeight, (faceShift && prevMeta.progBySection) || {}));
   /* the outro looks back at the chorus */
-  if(!(faceShift && prevMeta.progBySection && prevMeta.progBySection.outro === progOf.chorus.id)) progOf.outro = progOf.chorus;
+  else   if(!(faceShift && prevMeta.progBySection && prevMeta.progBySection.outro === progOf.chorus.id)) progOf.outro = progOf.chorus;
   const lift = rng() < LIFT_PROB[req.genre_id] ? (rng() < .5 ? 1 : 2) : 0;
   const lastChorus = def.map(x=>x[0]).lastIndexOf("chorus"), sections = [], count = {}; let bar = 0;
   def.forEach(([type, bars], i) => {
@@ -300,9 +314,9 @@ function buildTimeline2(req, res, prevMeta){
       if(rng() < s.voice.trigger_prob + 0.15) voiceEvents.push({ position, bar:sec.startBar+off, section:sec.type, type:weightedPick(rng, Object.keys(res.voice_policy.type_probs), k=>res.voice_policy.type_probs[k]), syllable:["ah","oh","mm","ha"][Math.floor(rng()*4)], wet:s.voice.wet });
     }
   }
-  const tl = { gen:2, seed:req.seed, genre_id:req.genre_id, bpm, keyPc, lift, scale_id:scale.id, formId, totalBars:bar, sections, motifBySection, voiceEvents, faceShift,
+  const tl = { gen, seed:req.seed, genre_id:req.genre_id, bpm, keyPc, lift, scale_id:scale.id, formId, totalBars:bar, sections, motifBySection, voiceEvents, faceShift,
     progBySection:Object.fromEntries(sections.map(x=>[x.type, x.progId])) };
-  tl.hash = hashStr(JSON.stringify([2, tl.seed, tl.genre_id, bpm, keyPc, lift, formId, sections.map(x=>x.progId), motifBySection, voiceEvents]));
+  tl.hash = hashStr(JSON.stringify([gen, tl.seed, tl.genre_id, bpm, keyPc, lift, formId, sections.map(x=>x.progId), motifBySection, voiceEvents]));
   return tl;
 }
 
@@ -313,7 +327,7 @@ function buildTimeline2(req, res, prevMeta){
    recomputing them against the current adopted song would change the result. */
 function newSong(seed, genreId, slots, adopted){
   return {
-    gen:2, seed, genre_id:genreId, slots,
+    gen:3, seed, genre_id:genreId, slots,
     delta:deltaFromPrev(slots, adopted ? adopted.slots : null),
     prevProgs:adopted ? { ...adopted.meta } : null
   };
@@ -345,7 +359,7 @@ function encodeSong(song){
 }
 function decodeSong(text){
   const parts = String(text).trim().split("_");
-  if(!["A1","A2"].includes(parts[0]) || (parts.length !== 2 && parts.length !== 4)) return null;
+  if(!["A1","A2","A3"].includes(parts[0]) || (parts.length !== 2 && parts.length !== 4)) return null;
   const nums = (str, count) => {
     const list = str.split(".");
     return list.length === count && list.every(x=>/^-?[0-9a-z]+$/.test(x)) ? list.map(x=>parseInt(x,36)) : null;
