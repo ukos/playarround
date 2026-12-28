@@ -39,7 +39,9 @@
   .row button.ghost{background:#23262e;color:#e8eaf0;border:1px solid #3a3f4d}
   .row button.play{background:#2f855a}
   .row button:disabled{opacity:.45}
-  #btnCompare{font-size:13px;white-space:nowrap}
+  #btnApply{font-size:13px}
+  #btnCompare{font-size:12px;padding:0}
+  #btnApply,#btnCompare{white-space:nowrap}
   .seedrow{display:flex;gap:8px;margin-top:10px}
   #playTrack{height:6px;border-radius:3px;background:#23262e;margin-top:12px;overflow:hidden}
   #playBar{height:100%;width:0;background:#2f855a;border-radius:3px;transition:width .3s}
@@ -66,7 +68,7 @@
     <button id="btnNew">はじめから</button>
     <button id="btnContinue" class="secondary" style="display:none">つづきから</button>
   </div>
-  <p class="ver">ALEA prototype v0.2.3</p>
+  <p class="ver">ALEA prototype v0.2.4</p>
 </div>
 
 <div id="mainScreen">
@@ -77,13 +79,13 @@
   <div id="slots"></div>
   <div class="row">
     <button id="btnReroll">🎲 再抽選</button>
-    <button id="btnApply" class="ghost">APPLY（採用）</button>
+    <button id="btnApply" class="ghost">この曲をキープ</button>
     <button id="btnUndo" class="ghost" disabled>UNDO</button>
   </div>
   <div class="row">
     <button id="btnPlay" class="play">▶ 再生</button>
     <button id="btnStop" class="ghost" disabled>■ 停止</button>
-    <button id="btnCompare" class="ghost" disabled>採用曲と比較再生</button>
+    <button id="btnCompare" class="ghost" disabled>キープした曲を聴く</button>
   </div>
   <div id="playTrack"><div id="playBar"></div></div>
   <p id="playMsg" role="status"></p>
@@ -107,11 +109,11 @@
   <div class="row"><button id="btnBackTitle" class="ghost">タイトルへ戻る</button></div>
 </div>
 
-<script src="alea-core.js?v=0.2.3"></script>
-<script src="alea-bank.js?v=0.2.3"></script>
-<script src="alea-band.js?v=0.2.3"></script>
-<script src="alea-audio.js?v=0.2.3"></script>
-<script src="nono-sfx.js?v=0.2.3"></script>
+<script src="alea-core.js?v=0.2.4"></script>
+<script src="alea-bank.js?v=0.2.4"></script>
+<script src="alea-band.js?v=0.2.4"></script>
+<script src="alea-audio.js?v=0.2.4"></script>
+<script src="nono-sfx.js?v=0.2.4"></script>
 <script>
 "use strict";
 const A = window.ALEA;
@@ -145,7 +147,7 @@ function refreshTitle(){ $("btnContinue").style.display = loadSave() ? "" : "non
 $("btnNew").addEventListener("click", ()=>{
   ensureAudio();
   if(loadSave()){
-    for(let i=1;i<=3;i++){ if(!confirm(`【確認 ${i}/3】「はじめから」を選ぶと、保存されているシードと採用曲が消えます。本当に消してよいですか？`)) return; }
+    for(let i=1;i<=3;i++){ if(!confirm(`【確認 ${i}/3】「はじめから」を選ぶと、保存されているシードとキープした曲が消えます。本当に消してよいですか？`)) return; }
     localStorage.removeItem(SAVE_KEY);
   }
   startSession(null);
@@ -228,11 +230,11 @@ $("btnCodeCopy").addEventListener("click", async ()=>{
   setStatus(ok ? "曲コードをコピーしました。" : "コピーできませんでした。欄の文字を長押ししてコピーしてください。");
 });
 $("btnApply").addEventListener("click", ()=>{
-  if(state.applied && A.encodeSong(state.applied) === A.encodeSong(state.song)){ setStatus("この曲はすでに採用しています。"); return; }
+  if(state.applied && A.encodeSong(state.applied) === A.encodeSong(state.song)){ setStatus("この曲はすでにキープしています。"); return; }
   if(state.applied){ state.history.push(state.applied); if(state.history.length > HISTORY_MAX) state.history.shift(); }
   state.applied = { ...clone(state.song), meta:state.timeline.progBySection, hash:state.timeline.hash };
   const saved = writeSave(); refreshTitle();
-  setStatus(saved ? "✔ この曲を採用し、保存しました。" : "この曲を採用しましたが、ブラウザに保存できませんでした。");
+  setStatus(saved ? "✔ この曲をキープし、保存しました。" : "この曲をキープしましたが、ブラウザに保存できませんでした。");
   renderAll(); sfx("apply");
 });
 $("btnUndo").addEventListener("click", ()=>{
@@ -240,8 +242,8 @@ $("btnUndo").addEventListener("click", ()=>{
   const undone = state.applied, wasShown = A.encodeSong(undone) === A.encodeSong(state.song);
   state.applied = state.history.pop() || null;
   writeSave(); refreshTitle();
-  if(state.applied && wasShown){ stopPlayback(); state.song = clone(state.applied); regenerate(); setStatus("直前の採用を取り消し、1つ前の採用曲に戻しました。"); }
-  else setStatus(state.applied ? "直前の採用を取り消しました。採用曲は1つ前の曲に戻っています。" : "採用を取り消しました。採用曲はなくなりました（表示中の曲はそのまま残ります）。");
+  if(state.applied && wasShown){ stopPlayback(); state.song = clone(state.applied); regenerate(); setStatus("直前のキープを取り消し、1つ前のキープした曲に戻しました。"); }
+  else setStatus(state.applied ? "直前のキープを取り消しました。キープした曲は1つ前の曲に戻っています。" : "キープを取り消しました。キープした曲はなくなりました（表示中の曲はそのまま残ります）。");
   renderAll(); sfx("back");
 });
 
@@ -259,7 +261,7 @@ function runSelfTests(){
 }
 
 /* ---------- audio (AudioContext only inside click/touchend) ---------- */
-const VERSION = "0.2.3";
+const VERSION = "0.2.4";
 Object.assign(SFX_FILES, { tap:["click_001.mp3"], lock:["toggle_001.mp3"], roll:["select_001.mp3"], apply:["confirmation_001.mp3"], back:["back_001.mp3"] });
 let actx=null, master=null, player=null, playToken=0;
 function ensureAudio(){
@@ -294,7 +296,7 @@ async function playSong(song, label){
 function stopPlayback(){ playToken++; if(player) player.stop(); $("btnPlay").disabled=false; $("btnStop").disabled=true; $("playMsg").textContent=""; $("playBar").style.width="0"; }
 $("btnPlay").addEventListener("click", ()=>playSong(state.song, "この曲"));
 $("btnStop").addEventListener("click", stopPlayback);
-$("btnCompare").addEventListener("click", ()=>{ if(state.applied) playSong(state.applied, "採用曲"); });
+$("btnCompare").addEventListener("click", ()=>{ if(state.applied) playSong(state.applied, "キープした曲"); });
 refreshTitle();
 </script>
 </body>
