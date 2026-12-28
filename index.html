@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>playarround ― NONO GAMES 一般公開</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh;
+    background: #14101f; color: #f2ead8;
+    font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+    display: flex; flex-direction: column; align-items: center;
+    padding: calc(env(safe-area-inset-top, 0px) + 32px) 20px 48px;
+  }
+  header { text-align: center; margin-bottom: 32px; }
+  header h1 { font-size: 28px; letter-spacing: 0.12em; margin: 0 0 8px; }
+  header p { margin: 0; color: #b9aed6; font-size: 14px; line-height: 1.7; }
+  .card {
+    width: 100%; max-width: 560px;
+    background: #1e1832; border: 1px solid #3a2f5c; border-radius: 16px;
+    overflow: hidden;
+  }
+  .card img { display: block; width: 100%; height: auto; }
+  .card .body { padding: 20px 22px 24px; }
+  .card h2 { margin: 0 0 6px; font-size: 20px; }
+  .card .sub { color: #b9aed6; font-size: 13px; margin: 0 0 12px; }
+  .card p.desc { font-size: 14px; line-height: 1.8; margin: 0 0 20px; }
+  a.play {
+    display: block; text-align: center;
+    background: #c9a227; color: #14101f;
+    font-weight: bold; font-size: 17px; text-decoration: none;
+    padding: 14px 0; border-radius: 10px;
+  }
+  footer { margin-top: 36px; color: #7d739e; font-size: 12px; text-align: center; line-height: 1.8; }
+</style>
+</head>
+<body>
+  <header>
+    <h1>playarround</h1>
+    <p>NONO GAMES の一般公開ページです。<br>ブラウザでそのまま遊べます。</p>
+  </header>
+
+  <div class="card">
+    <img src="alea/alea-logo.jpg" alt="ALEA: Every Roll, a New Song">
+    <div class="body">
+      <h2>ALEA: Every Roll, a New Song</h2>
+      <p class="sub">サイコロを振るたび、新しい曲が生まれる</p>
+      <p class="desc">ジャンルを選んで、6つの数字のスロットを振る。言葉ではなく数字で、非言語推論AIが作曲するアプリです。気に入ったスロットはロックして、残りだけ振り直せます。</p>
+      <a class="play" href="alea/">▶ 遊ぶ（聴く）</a>
+    </div>
+  </div>
+
+  <footer>
+    NONO GAMES ― AIと一緒に作ったスマートフォンゲーム集<br>
+    連載「2ヶ月でゲームを64本作れた話」は note で公開中です。
+  </footer>
+</body>
+</html>
