@@ -24,11 +24,11 @@
   .ver{text-align:center;color:#5c6474;font-size:12px;margin-top:20px}
   /* ---- main screen ---- */
   #mainScreen{display:none;padding:calc(env(safe-area-inset-top) + 20px) 20px 40px;max-width:560px;margin:0 auto}
-  h2{font-size:15px;letter-spacing:.1em;color:#9aa3b5;margin:16px 0 10px}
+  h2{font-size:15px;letter-spacing:.1em;color:#9aa3b5;margin:14px 0 8px}
   .genres{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
   .genres button{padding:12px 4px;background:#23262e;color:#e8eaf0;border:1px solid #3a3f4d;font-size:13px;font-weight:700}
   .genres button.on{background:#2b6cb0;border-color:#2b6cb0;color:#fff}
-  .slot{display:flex;align-items:center;gap:10px;background:#1a1d24;border:1px solid #2c303c;border-radius:12px;padding:8px 12px;margin-bottom:6px}
+  .slot{display:flex;align-items:center;gap:10px;background:#1a1d24;border:1px solid #2c303c;border-radius:12px;padding:3px 12px;margin-bottom:6px;line-height:1.35}
   .slot .name{width:76px;font-weight:800;font-size:13px;letter-spacing:.06em}
   .slot .val{flex:1;font-size:15px}
   .slot .sub{color:#9aa3b5;font-size:12px}
@@ -68,7 +68,7 @@
     <button id="btnNew">はじめから</button>
     <button id="btnContinue" class="secondary" style="display:none">つづきから</button>
   </div>
-  <p class="ver">ALEA prototype v0.4.0</p>
+  <p class="ver">ALEA prototype v0.6.0</p>
 </div>
 
 <div id="mainScreen">
@@ -109,12 +109,14 @@
   <div class="row"><button id="btnBackTitle" class="ghost">タイトルへ戻る</button></div>
 </div>
 
-<script src="alea-core.js?v=0.4.0"></script>
-<script src="alea-bank.js?v=0.4.0"></script>
-<script src="alea-band.js?v=0.4.0"></script>
-<script src="alea-band2.js?v=0.4.0"></script>
-<script src="alea-audio.js?v=0.4.0"></script>
-<script src="nono-sfx.js?v=0.4.0"></script>
+<script src="alea-core.js?v=0.6.0"></script>
+<script src="alea-bank.js?v=0.6.0"></script>
+<script src="alea-band.js?v=0.6.0"></script>
+<script src="alea-ai-weights.js?v=0.6.0"></script>
+<script src="alea-ai.js?v=0.6.0"></script>
+<script src="alea-band2.js?v=0.6.0"></script>
+<script src="alea-audio.js?v=0.6.0"></script>
+<script src="nono-sfx.js?v=0.6.0"></script>
 <script>
 "use strict";
 const A = window.ALEA;
@@ -201,7 +203,7 @@ function renderAll(){
   const tl = state.timeline;
   const keyName = ["C","C#","D","D#","E","F","F#","G","G#","A","A#","B"][tl.keyPc];
   $("nowPlaying").textContent =
-    `Seed ${tl.seed} / ${tl.genre_id} / ${tl.bpm} BPM / Key ${keyName} / ${tl.scale_id} / ${tl.formId}（全${tl.totalBars}小節）${tl.faceShift?" / 差分フェイスシフト適用":""}${tl.gen>=2?"":" / v0.2までの作り方の曲"}\n` +
+    `Seed ${tl.seed} / ${tl.genre_id} / ${tl.bpm} BPM / Key ${keyName} / ${tl.scale_id} / ${tl.formId}（全${tl.totalBars}小節）${tl.faceShift?" / 差分フェイスシフト適用":""}${tl.waltz?" / 3拍子":""}${tl.gen>=2?"":" / v0.2までの作り方の曲"}\n` +
     tl.sections.map((sec,i)=>`${sectionName(sec, tl)}（${sec.bars}小節）: ${sec.progName}［${sec.chords.map(c=>c.symbol).join("–")}］ motif=${tl.motifBySection[i]}`).join("\n") +
     `\n編曲: ${state.plan.layout.map(x=>`${x.type}=${x.theme}/${x.tier}`).join(" ")}\nTimeline hash: ${tl.hash}`;
   $("voiceLog").textContent = tl.voiceEvents.length ? tl.voiceEvents.map(ev=>`${ev.position} / ${ev.section} ${ev.bar+1}小節目 / ${ev.type}「${ev.syllable}」`).join("\n") : "発火なし（Mute、または抽選で発火しませんでした）";
@@ -223,7 +225,7 @@ $("btnSeedLoad").addEventListener("click", ()=>{
     setStatus(`シード ${seed} から ${A.GENRES[g].label} の曲を作りました（ロックは外れます）。`);
   } else {
     const song = A.decodeSong(text);
-    if(!song){ alert("曲コードを読み取れませんでした。「A4_」のように「A」と数字で始まる文字列を最後まで入れるか、シードの数値を入れてください。"); return; }
+    if(!song){ alert("曲コードを読み取れませんでした。「A5_」のように「A」と数字で始まる文字列を最後まで入れるか、シードの数値を入れてください。"); return; }
     state.song = song; setStatus("曲コードから曲を復元しました（ロックは外れます）。");
   }
   regenerate(); renderAll();
@@ -267,7 +269,7 @@ function runSelfTests(){
 }
 
 /* ---------- audio (AudioContext only inside click/touchend) ---------- */
-const VERSION = "0.4.0";
+const VERSION = "0.6.0";
 Object.assign(SFX_FILES, { tap:["click_001.mp3"], lock:["toggle_001.mp3"], roll:["select_001.mp3"], apply:["confirmation_001.mp3"], back:["back_001.mp3"] });
 let actx=null, master=null, player=null, playToken=0;
 function ensureAudio(){

@@ -22,8 +22,14 @@ const GENRES = {
   CITY_POP:  { label:"CITY POP",  bpm:[92,124],  keys:[5,0,10], progBias:{prog_marusa:1.8,prog_cliche:1.4,prog_secdom:1.3} },
   ANIME:     { label:"ANIME",     bpm:[120,168], keys:[0,2,7],  progBias:{prog_oudou:1.7,prog_canon:1.4,prog_poppunk:1.3} },
   AMBIENT:   { label:"AMBIENT",   bpm:[56,88],   keys:[0,5,9],  progBias:{prog_cliche:1.5,prog_1625:1.3,prog_canon:1.2} },
-  JAZZ_FUSION:{ label:"JAZZ FUSION", bpm:[88,132], keys:[5,10,3], progBias:{prog_251:1.7,prog_minor251:1.6,prog_1625:1.5,prog_marusa:1.3} }
+  JAZZ_FUSION:{ label:"JAZZ FUSION", bpm:[88,132], keys:[5,10,3], progBias:{prog_251:1.7,prog_minor251:1.6,prog_1625:1.5,prog_marusa:1.3} },
+  /* v0.6.0. since = first generation that knows the genre; minor = share of songs that live on the VIm (their ending is III7 -> VIm);
+     waltz = share of slow songs in three: each beat of the bar is then one waltz bar, so the 4-beat grid stays */
+  KAYOKYOKU: { label:"KAYOKYOKU", bpm:[72,116],  keys:[0,5,7],  progBias:{prog_andalusia:1.4,prog_minor251:1.4,prog_komuro:1.2}, since:5, minor:.70, waltz:0 },
+  GOSPEL:    { label:"GOSPEL",    bpm:[76,128],  keys:[5,10,8], progBias:{prog_50s:1.4,prog_cliche:1.4,prog_secdom:1.3}, since:5, minor:0, waltz:0, end:[["IV","F"],["I","C"]] },
+  CHANSON:   { label:"CHANSON",   bpm:[56,84],   keys:[0,5,7],  progBias:{prog_minor251:1.4,prog_1625:1.3,prog_andalusia:1.3}, since:5, minor:.50, waltz:.85 }
 };
+const MINOR_LOOPS = ["prog_komuro","prog_andalusia","prog_minor251","prog_marusa"];
 const SCALES = [
   { id:"major",  label:"Major / Ionian",  intervals:[0,2,4,5,7,9,11] },
   { id:"dorian", label:"Minor / Dorian",  intervals:[0,2,3,5,7,9,10] },
@@ -255,16 +261,16 @@ const FORMS2 = {
   fast:{ form_16_simple:[I4,V8,P4,C8,B8,C8,O4], form_24_standard:[I4,V8,P4,C8,V8,P4,C8,B8,C8,O4], form_32_extended:[I4,V8,P4,C8,V8,P4,C8,B8,["chorus",16],O4] }
 };
 const CHORUS_LEAN = { prog_komuro:3.2, prog_oudou:3.2 };
-const LIFT_PROB = { SYNTHWAVE:.70, RETROWAVE:.60, CITY_POP:.75, ANIME:.90, AMBIENT:.20, JAZZ_FUSION:.40 };
+const LIFT_PROB = { SYNTHWAVE:.70, RETROWAVE:.60, CITY_POP:.75, ANIME:.90, AMBIENT:.20, JAZZ_FUSION:.40, KAYOKYOKU:.35, GOSPEL:.95, CHANSON:.50 };
 const SOLO_GENRES = ["JAZZ_FUSION"];
 /* generation 3 (v0.3.1): progressions are spread evenly from the intro on. Genre and COLOR only nudge the draw,
    and no two sections of a song share a progression (the outro still looks back at the chorus). */
-function spreadProgs(rng, def, g, tagWeight, avoid){
+function spreadProgs(rng, def, g, tagWeight, avoid, home){
   const out = {}, used = new Set();
   for(const type of ["chorus","intro","verse","pre_chorus","bridge"]){
     const bars = (def.find(x=>x[0]===type) || [0,8])[1];
     const prog = weightedPick(rng, PROGRESSIONS.filter(p => !used.has(p.id) && p.id !== avoid[type]),
-      p => Math.pow((Math.max(...p.tags.map(tagWeight)) + 0.5) * (g.progBias[p.id] || 1), 0.5) * (p.chords.length > bars ? 0.7 : 1));
+      p => Math.pow((Math.max(...p.tags.map(tagWeight)) + 0.5) * (g.progBias[p.id] || 1), 0.5) * (p.chords.length > bars ? 0.7 : 1) * (home && MINOR_LOOPS.includes(p.id) ? 3 : 1));
     out[type] = prog; used.add(prog.id);
   }
   out.outro = out.chorus.id !== avoid.outro ? out.chorus : out.intro.id !== avoid.outro ? out.intro : out.verse;
@@ -279,6 +285,9 @@ function buildTimeline2(req, res, prevMeta, gen){
   const solo = SOLO_GENRES.includes(req.genre_id);
   const def = FORMS2[bpm < 92 ? "slow" : bpm < 130 ? "mid" : "fast"][formId].map(([t,n]) => t === "bridge" && solo ? [t,8] : [t,n]);
   const tagWeight = t => t==="stable" ? res.harmony_weights.diatonic_stable : t==="modal" ? res.harmony_weights.modal_interchange : res.harmony_weights.suspended_tension;
+  /* genres of v0.6.0: own draws from an own generator, so the first six genres are untouched */
+  const frng = mulberry32((req.seed ^ 0x2b7e1516) >>> 0), home = g.since && frng() < g.minor ? 9 : 0, waltz = !!g.since && frng() < g.waltz && bpm <= 78;
+  const dominant = home ? ["III7","E7"] : ["V7","G7"], ending = home ? [dominant,["VIm","Am"]] : g.end || [dominant,["I","C"]];
   const progOf = {}, motifOf = {};
   for(const type of SECTION_KEYS){
     const bars = (def.find(x=>x[0]===type) || [0,8])[1];
@@ -290,7 +299,7 @@ function buildTimeline2(req, res, prevMeta, gen){
     progOf[type] = prog;
     motifOf[type] = weightedPick(rng, Object.keys(res.motif_weights), k=>res.motif_weights[k] + (faceShift && k==="cell_syncopated" ? 0.2 : 0));
   }
-  if(gen >= 3) Object.assign(progOf, spreadProgs(rng, def, g, tagWeight, (faceShift && prevMeta.progBySection) || {}));
+  if(gen >= 3) Object.assign(progOf, spreadProgs(rng, def, g, tagWeight, (faceShift && prevMeta.progBySection) || {}, home));
   /* the outro looks back at the chorus */
   else   if(!(faceShift && prevMeta.progBySection && prevMeta.progBySection.outro === progOf.chorus.id)) progOf.outro = progOf.chorus;
   const lift = rng() < LIFT_PROB[req.genre_id] ? (rng() < .5 ? 1 : 2) : 0;
@@ -300,8 +309,8 @@ function buildTimeline2(req, res, prevMeta, gen){
     if(loop.length === 3) loop.push(loop[2]);   /* 2-5-1: stay on the last chord, so the loop fills 4 bars */
     for(let b=0;b<bars;b++) chords.push(loop[b % loop.length]);
     const sec = { type, no:count[type] = (count[type]||0) + 1, startBar:bar, bars, keyPc:key, lift:i >= lastChorus ? lift : 0, final:i === lastChorus, solo:solo && type === "bridge", pivot:false, progId:prog.id, progName:prog.name, chords };
-    if(type === "outro") transposeProg({ chords:[["V7","G7"],["I","C"]] }, key).forEach((c,j) => { chords[bars-2+j] = c; });
-    if(lift && i === lastChorus-1){ sec.pivot = true; chords[bars-1] = transposeProg({ chords:[["V7","G7"]] }, (keyPc+lift)%12)[0]; }
+    if(type === "outro") transposeProg({ chords:ending }, key).forEach((c,j) => { chords[bars-2+j] = c; });
+    if(lift && i === lastChorus-1){ sec.pivot = true; chords[bars-1] = transposeProg({ chords:[dominant] }, (keyPc+lift)%12)[0]; }
     sections.push(sec); bar += bars;
   });
   const motifBySection = sections.map(sec => motifOf[sec.type]), voiceEvents = [];
@@ -316,6 +325,7 @@ function buildTimeline2(req, res, prevMeta, gen){
   }
   const tl = { gen, seed:req.seed, genre_id:req.genre_id, bpm, keyPc, lift, scale_id:scale.id, formId, totalBars:bar, sections, motifBySection, voiceEvents, faceShift,
     progBySection:Object.fromEntries(sections.map(x=>[x.type, x.progId])) };
+  if(g.since){ tl.home = home; tl.waltz = waltz; }
   tl.hash = hashStr(JSON.stringify([gen, tl.seed, tl.genre_id, bpm, keyPc, lift, formId, sections.map(x=>x.progId), motifBySection, voiceEvents]));
   return tl;
 }
@@ -327,7 +337,7 @@ function buildTimeline2(req, res, prevMeta, gen){
    recomputing them against the current adopted song would change the result. */
 function newSong(seed, genreId, slots, adopted){
   return {
-    gen:4, seed, genre_id:genreId, slots,
+    gen:5, seed, genre_id:genreId, slots,
     delta:deltaFromPrev(slots, adopted ? adopted.slots : null),
     prevProgs:adopted ? { ...adopted.meta } : null
   };
@@ -359,7 +369,7 @@ function encodeSong(song){
 }
 function decodeSong(text){
   const parts = String(text).trim().split("_");
-  if(!["A1","A2","A3","A4"].includes(parts[0]) || (parts.length !== 2 && parts.length !== 4)) return null;
+  if(!["A1","A2","A3","A4","A5"].includes(parts[0]) || (parts.length !== 2 && parts.length !== 4)) return null;
   const nums = (str, count) => {
     const list = str.split(".");
     return list.length === count && list.every(x=>/^-?[0-9a-z]+$/.test(x)) ? list.map(x=>parseInt(x,36)) : null;
@@ -367,6 +377,7 @@ function decodeSong(text){
   const a = nums(parts[1], 10); if(!a) return null;
   const genreId = Object.keys(GENRES)[a[0]], scale = SCALES[a[3]], style = MOTION_STYLES[a[6]], voice = VOICE_MODES[a[9]];
   if(!genreId || !scale || !style || !voice || a[1] < 0) return null;
+  if(+parts[0][1] < (GENRES[genreId].since || 1)) return null;
   const g = GENRES[genreId];
   if(a[2] < g.bpm[0] || a[2] > g.bpm[1]) return null;
   if([a[4],a[5],a[7],a[8]].some(x=>x < 0 || x > 1000)) return null;
