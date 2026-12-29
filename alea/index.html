@@ -23,12 +23,12 @@
   .menu button.secondary{background:#23262e;color:#e8eaf0;border:1px solid #3a3f4d}
   .ver{text-align:center;color:#5c6474;font-size:12px;margin-top:20px}
   /* ---- main screen ---- */
-  #mainScreen{display:none;padding:calc(env(safe-area-inset-top) + 32px) 20px 40px;max-width:560px;margin:0 auto}
+  #mainScreen{display:none;padding:calc(env(safe-area-inset-top) + 16px) 20px 40px;max-width:560px;margin:0 auto}
   h2{font-size:15px;letter-spacing:.1em;color:#9aa3b5;margin:14px 0 8px}
   .genres{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
   .genres button{padding:12px 4px;background:#23262e;color:#e8eaf0;border:1px solid #3a3f4d;font-size:13px;font-weight:700}
   .genres button.on{background:#2b6cb0;border-color:#2b6cb0;color:#fff}
-  #tempos{display:flex;align-items:center;gap:8px;padding-left:13px;margin:6px 0 -4px}
+  #tempos{display:flex;align-items:center;gap:8px;padding-left:13px;margin:2px 0 -4px}
   #tempos span{width:68px;font-weight:800;font-size:13px;letter-spacing:.06em;white-space:nowrap}
   /* no frame: the marks under each word are beats, their spacing is the speed */
   #tempos button{flex:1;height:44px;padding:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;background:none;color:#9aa3b5;font-size:13px;font-weight:700;line-height:1.2;white-space:nowrap;transition:color .15s}
@@ -36,7 +36,7 @@
   #tempos button.on{color:#fff}
   #tempos button.on svg{stroke:#5fb0ff;filter:drop-shadow(0 0 3px #3b9bff)}
   #tempos button:active{color:#fff}
-  .slot{display:flex;align-items:center;gap:10px;background:#1a1d24;border:1px solid #2c303c;border-radius:12px;padding:1px 12px;margin-bottom:4px;line-height:1.35}
+  .slot{display:flex;align-items:center;gap:10px;background:#1a1d24;border:1px solid #2c303c;border-radius:12px;padding:1px 12px;margin-bottom:8px;line-height:1.35}
   .slot .name{width:76px;font-weight:800;font-size:13px;letter-spacing:.06em}
   .slot .val{flex:1;font-size:15px}
   .slot .sub{color:#9aa3b5;font-size:12px}
@@ -76,7 +76,7 @@
     <button id="btnNew">はじめから</button>
     <button id="btnContinue" class="secondary" style="display:none">つづきから</button>
   </div>
-  <p class="ver">ALEA prototype v0.7.1</p>
+  <p class="ver">ALEA prototype v0.7.2</p>
 </div>
 
 <div id="mainScreen">
@@ -119,14 +119,14 @@
   <div class="row"><button id="btnBackTitle" class="ghost">タイトルへ戻る</button></div>
 </div>
 
-<script src="alea-core.js?v=0.7.1"></script>
-<script src="alea-bank.js?v=0.7.1"></script>
-<script src="alea-band.js?v=0.7.1"></script>
-<script src="alea-ai-weights.js?v=0.7.1"></script>
-<script src="alea-ai.js?v=0.7.1"></script>
-<script src="alea-band2.js?v=0.7.1"></script>
-<script src="alea-audio.js?v=0.7.1"></script>
-<script src="nono-sfx.js?v=0.7.1"></script>
+<script src="alea-core.js?v=0.7.2"></script>
+<script src="alea-bank.js?v=0.7.2"></script>
+<script src="alea-band.js?v=0.7.2"></script>
+<script src="alea-ai-weights.js?v=0.7.2"></script>
+<script src="alea-ai.js?v=0.7.2"></script>
+<script src="alea-band2.js?v=0.7.2"></script>
+<script src="alea-audio.js?v=0.7.2"></script>
+<script src="nono-sfx.js?v=0.7.2"></script>
 <script>
 "use strict";
 const A = window.ALEA;
@@ -292,7 +292,7 @@ function runSelfTests(){
 }
 
 /* ---------- audio (AudioContext only inside click/touchend) ---------- */
-const VERSION = "0.7.1";
+const VERSION = "0.7.2";
 Object.assign(SFX_FILES, { tap:["click_001.mp3"], lock:["toggle_001.mp3"], roll:["select_001.mp3"], apply:["confirmation_001.mp3"], back:["back_001.mp3"] });
 let actx=null, master=null, player=null, playToken=0;
 function ensureAudio(){
