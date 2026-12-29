@@ -68,7 +68,7 @@
     <button id="btnNew">はじめから</button>
     <button id="btnContinue" class="secondary" style="display:none">つづきから</button>
   </div>
-  <p class="ver">ALEA prototype v0.6.0</p>
+  <p class="ver">ALEA prototype v0.6.1</p>
 </div>
 
 <div id="mainScreen">
@@ -102,21 +102,22 @@
   <div id="voiceLog">—</div>
 
   <details>
-    <summary>推論AI 入出力JSON（監査用）と単体検証</summary>
+    <summary>曲の設計値（ルール計算）JSONと単体検証</summary>
+    <p style="font-size:12px;opacity:.75">新しい曲（A5_ のコード）のメロディは、学習した小型AIが作曲しています。下のJSONは人が決めた式で計算した値で、AIの出力ではありません。</p>
     <pre id="jsonView"></pre>
     <pre id="testView"></pre>
   </details>
   <div class="row"><button id="btnBackTitle" class="ghost">タイトルへ戻る</button></div>
 </div>
 
-<script src="alea-core.js?v=0.6.0"></script>
-<script src="alea-bank.js?v=0.6.0"></script>
-<script src="alea-band.js?v=0.6.0"></script>
-<script src="alea-ai-weights.js?v=0.6.0"></script>
-<script src="alea-ai.js?v=0.6.0"></script>
-<script src="alea-band2.js?v=0.6.0"></script>
-<script src="alea-audio.js?v=0.6.0"></script>
-<script src="nono-sfx.js?v=0.6.0"></script>
+<script src="alea-core.js?v=0.6.1"></script>
+<script src="alea-bank.js?v=0.6.1"></script>
+<script src="alea-band.js?v=0.6.1"></script>
+<script src="alea-ai-weights.js?v=0.6.1"></script>
+<script src="alea-ai.js?v=0.6.1"></script>
+<script src="alea-band2.js?v=0.6.1"></script>
+<script src="alea-audio.js?v=0.6.1"></script>
+<script src="nono-sfx.js?v=0.6.1"></script>
 <script>
 "use strict";
 const A = window.ALEA;
@@ -269,7 +270,7 @@ function runSelfTests(){
 }
 
 /* ---------- audio (AudioContext only inside click/touchend) ---------- */
-const VERSION = "0.6.0";
+const VERSION = "0.6.1";
 Object.assign(SFX_FILES, { tap:["click_001.mp3"], lock:["toggle_001.mp3"], roll:["select_001.mp3"], apply:["confirmation_001.mp3"], back:["back_001.mp3"] });
 let actx=null, master=null, player=null, playToken=0;
 function ensureAudio(){
