@@ -407,6 +407,7 @@ function arrange2(song, made){
   /* VOICE: only where the plan put an event */
   const VT = { vowel:"ooh", call:"choir", radio:"choir", breath:"breath" };
   for(const v of tl.voiceEvents){
+    if(v.position === "intro_head") continue;   // v0.6.2: no VOICE at the very start (it sounded like a breath)
     const si = tl.sections.findIndex(s => v.bar >= s.startBar && v.bar < s.startBar+s.bars), sec = tl.sections[si], before = v.position === "pre_chorus", src = before ? tl.sections[si-1] : sec;
     const ch = chordInfo(before ? src.chords[src.bars-1] : sec.chords[v.bar-sec.startBar], src.keyPc, S, false);
     const b = v.bar*4 - (before ? Math.min(2, Math.ceil(bps)) : 0), len = clamp(2.2*bps, 1.5, 4);

@@ -68,7 +68,7 @@
     <button id="btnNew">はじめから</button>
     <button id="btnContinue" class="secondary" style="display:none">つづきから</button>
   </div>
-  <p class="ver">ALEA prototype v0.6.1</p>
+  <p class="ver">ALEA prototype v0.6.2</p>
 </div>
 
 <div id="mainScreen">
@@ -110,14 +110,14 @@
   <div class="row"><button id="btnBackTitle" class="ghost">タイトルへ戻る</button></div>
 </div>
 
-<script src="alea-core.js?v=0.6.1"></script>
-<script src="alea-bank.js?v=0.6.1"></script>
-<script src="alea-band.js?v=0.6.1"></script>
-<script src="alea-ai-weights.js?v=0.6.1"></script>
-<script src="alea-ai.js?v=0.6.1"></script>
-<script src="alea-band2.js?v=0.6.1"></script>
-<script src="alea-audio.js?v=0.6.1"></script>
-<script src="nono-sfx.js?v=0.6.1"></script>
+<script src="alea-core.js?v=0.6.2"></script>
+<script src="alea-bank.js?v=0.6.2"></script>
+<script src="alea-band.js?v=0.6.2"></script>
+<script src="alea-ai-weights.js?v=0.6.2"></script>
+<script src="alea-ai.js?v=0.6.2"></script>
+<script src="alea-band2.js?v=0.6.2"></script>
+<script src="alea-audio.js?v=0.6.2"></script>
+<script src="nono-sfx.js?v=0.6.2"></script>
 <script>
 "use strict";
 const A = window.ALEA;
@@ -207,7 +207,8 @@ function renderAll(){
     `Seed ${tl.seed} / ${tl.genre_id} / ${tl.bpm} BPM / Key ${keyName} / ${tl.scale_id} / ${tl.formId}（全${tl.totalBars}小節）${tl.faceShift?" / 差分フェイスシフト適用":""}${tl.waltz?" / 3拍子":""}${tl.gen>=2?"":" / v0.2までの作り方の曲"}\n` +
     tl.sections.map((sec,i)=>`${sectionName(sec, tl)}（${sec.bars}小節）: ${sec.progName}［${sec.chords.map(c=>c.symbol).join("–")}］ motif=${tl.motifBySection[i]}`).join("\n") +
     `\n編曲: ${state.plan.layout.map(x=>`${x.type}=${x.theme}/${x.tier}`).join(" ")}\nTimeline hash: ${tl.hash}`;
-  $("voiceLog").textContent = tl.voiceEvents.length ? tl.voiceEvents.map(ev=>`${ev.position} / ${ev.section} ${ev.bar+1}小節目 / ${ev.type}「${ev.syllable}」`).join("\n") : "発火なし（Mute、または抽選で発火しませんでした）";
+  const heard = tl.voiceEvents.filter(ev=>ev.position !== "intro_head");
+  $("voiceLog").textContent = heard.length ? heard.map(ev=>`${ev.position} / ${ev.section} ${ev.bar+1}小節目 / ${ev.type}「${ev.syllable}」`).join("\n") : "鳴る箇所なし（Mute、または抽選の結果）";
   $("btnCompare").disabled = !state.applied; $("btnUndo").disabled = !state.applied;
   $("jsonView").textContent = "InferenceRequest:\n" + JSON.stringify(state.request,null,2) + "\n\nInferenceResponse:\n" + JSON.stringify(state.response,null,2);
   runSelfTests();
@@ -270,7 +271,7 @@ function runSelfTests(){
 }
 
 /* ---------- audio (AudioContext only inside click/touchend) ---------- */
-const VERSION = "0.6.1";
+const VERSION = "0.6.2";
 Object.assign(SFX_FILES, { tap:["click_001.mp3"], lock:["toggle_001.mp3"], roll:["select_001.mp3"], apply:["confirmation_001.mp3"], back:["back_001.mp3"] });
 let actx=null, master=null, player=null, playToken=0;
 function ensureAudio(){

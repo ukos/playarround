@@ -242,6 +242,7 @@ function arrange(song, made){
   /* VOICE: recorded choir / breath, only where the plan put an event */
   const VT = { vowel:"ooh", call:"choir", radio:"choir", breath:"breath" };
   for(const v of tl.voiceEvents){
+    if(v.position === "intro_head") continue;   // v0.6.2: no VOICE at the very start (it sounded like a breath)
     const sec = tl.sections.find(s => v.bar >= s.startBar && v.bar < s.startBar+s.bars), ch = chordInfo(sec.chords[v.bar-sec.startBar], tl.keyPc, S, false);
     const lead1 = v.position === "pre_chorus", b = v.bar*4 - (lead1 ? Math.min(2, 1.0*Math.ceil(bps)) : 0), len = clamp(2.2*bps, 1.5, 4);
     const chNow = lead1 ? chordInfo(tl.sections[tl.sections.indexOf(sec)-1].chords.slice(-1)[0], tl.keyPc, S, false) : ch;
