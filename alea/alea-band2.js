@@ -35,6 +35,33 @@ const BOOK = { ...BOOK1,
       basic:{ kick:"6...5...6...5...", hat:".43..43..43..43." },
       full: { kick:"7...6...7...6...", snare:".43..43..43..43.", ride:"4.3.4.3.4.3.4.3.", tamb:"3...3...3...3..." } } } }
 };
+/* fast songs (v0.7.0, tl.fast): eighths instead of sixteenths, a pulse the ear can follow */
+const FAST = {
+  SYNTHWAVE:{ bassStyle:"octave", compStyle:"push", arpStyle:"broken8", drums:{
+      light:{ kick:"9...7...9...7...", hat:"..6...6...6...6." },
+      basic:{ kick:"9...9...9...9...", snare:"....9.......9...", hat:"5...5...5...5...", open:"..5...5...5...5." },
+      full: { kick:"9...9...9...9...", snare:"....9.......9...", clap:"....6.......6...", hat:"6.4.6.4.6.4.6.4.", open:"..6...6...6...6." } } },
+  RETROWAVE:{ bassStyle:"octave", drums:{
+      light:{ kick:"9.......8.......", hat:"5...5...5...5..." },
+      basic:{ kick:"9...7...9.7.....", clap:"....9.......9...", hat:"6.4.6.4.6.4.6.4." },
+      full: { kick:"9...8...9.7.8...", snare:"....7.......7...", clap:"....9.......9...", hat:"6.4.6.4.6.4.6.4.", tamb:"..5...5...5...5." } } },
+  CITY_POP:{ bassStyle:"octave", arpStyle:"cut8", drums:{
+      light:{ kick:"9...6...8...6...", rim:"....7.......7...", hat:"5.3.5.3.5.3.5.3." },
+      basic:{ kick:"9...8...9...8...", snare:"....9.......9...", hat:"5...5...5...5...", open:"..5...5...5...5." },
+      full: { kick:"9...8...9...8...", snare:"....9.......9..2", hat:"6.4.6.4.6.4.6.4.", open:"..6...6...6...6.", tamb:"....5.......5..." } } },
+  JAZZ_FUSION:{ swingBase:.62, walkAll:true, drums:{
+      light:{ ride:"7...6...7...6...", pedal:"....6.......6..." },
+      basic:{ ride:"7...7.5.7...7.5.", pedal:"....7.......7...", kick:"3...3...3...3..." },
+      full: { ride:"8...8.6.8...8.6.", pedal:"....7.......7...", kick:"4...3...4...3...", snare:"......3.......4." } } },
+  KAYOKYOKU:{ kit:"kit_jazz", bassStyle:"boogie", compStyle:"boogie", swingBase:.66, drums:{   /* 昭和のブギ */
+      light:{ ride:"6...5...6...5...", pedal:"....5.......5..." },
+      basic:{ kick:"7...4...7...4...", snare:"....7.......7...", ride:"6...6.4.6...6.4." },
+      full: { kick:"8...5...8...5...", snare:"....8.......8.3.", ride:"7...7.5.7...7.5.", clap:"....5.......5..." } } },
+  GOSPEL:{ bassStyle:"walk", walkAll:true, compStyle:"shout", swingBase:.30, drums:{
+      light:{ clap:"....8.......8...", tamb:"5.3.6.3.5.3.6.3." },
+      basic:{ kick:"8...6...8...6...", clap:"....9.......9...", hat:"5.4.5.4.5.4.5.4.", tamb:"..5...5...5...5." },
+      full: { kick:"9...7...9...7...", snare:"....9.......9...", clap:"..5.9.5...5.9.5.", hat:"6.4.6.4.6.4.6.4.", tamb:"5.6.7.6.5.6.7.6." } } }
+};
 const ANSWERS = ["CITY_POP","KAYOKYOKU","GOSPEL"];                                      /* somebody replies when the melody comes to rest */
 const DUCK = { SYNTHWAVE:.62 };                                                        /* how far the harmony dips at each kick */
 const SLOWING = { SYNTHWAVE:0, RETROWAVE:.5, CITY_POP:.6, ANIME:.8, AMBIENT:1, JAZZ_FUSION:1, KAYOKYOKU:.8, GOSPEL:1, CHANSON:1 };  /* ritardando of the last two bars */
@@ -236,7 +263,7 @@ function solo(rng, sec, infoAt, keyAt, scaleId, lo, hi, add){
 const RIFF = [ [[2.5,.22,0],[2.75,.22,0],[3.5,.42,1]], [[2.25,.22,0],[2.5,.22,1],[3,.75,2]], [[2.5,.45,1],[3,.22,0],[3.5,.42,1]], [[2.25,.22,0],[2.5,.22,0],[3.25,.22,1],[3.5,.42,2]] ];
 
 function arrange2(song, made){
-  const { timeline:tl, response:res } = made, S = song.slots, genre = song.genre_id, bk = tl.waltz ? { ...BOOK[genre], ...BOOK[genre].waltz } : BOOK[genre], homeAt = tl.home||0, five = fiveNotes(genre, homeAt), colour = genre === "KAYOKYOKU" ? "major" : S.color.scale_id;
+  const { timeline:tl, response:res } = made, S = song.slots, genre = song.genre_id, bk = tl.waltz ? { ...BOOK[genre], ...BOOK[genre].waltz } : tl.fast ? { ...BOOK[genre], ...FAST[genre] } : BOOK[genre], homeAt = tl.home||0, five = fiveNotes(genre, homeAt), colour = genre === "KAYOKYOKU" ? "major" : S.color.scale_id;
   const rng = core.mulberry32((song.seed ^ 0x5bd1e995) >>> 0), human = core.mulberry32((song.seed ^ 0x2545f491) >>> 0), mrng = core.mulberry32((song.seed ^ 0x3c6ef372) >>> 0);
   const ev = [], act = res.track_activity, jazzy = genre === "JAZZ_FUSION" || genre === "CITY_POP", total = tl.totalBars*4;
   const M = S.motion, swing = clamp((bk.swingBase||0) + (M.style === "swing" ? .15 + M.amount*.45 : 0), 0, .66), unit = genre === "CITY_POP" ? .5 : 1;
@@ -295,7 +322,7 @@ function arrange2(song, made){
       /* bass */
       const lo = nearest([ch.root], 34, 28, 40), lo5 = nearest([ch.fifth], lo+5, 28, 47), nx = nearest([nextRoot], lo, 28, 43), appr = nx + (nx > lo ? -1 : nx < lo ? 1 : (rng()<.5?-1:2));
       if(on.bass || final){
-        const busy = pr.bass > .62 || sec.solo, inst = bk.bassSoft && !busy ? bk.bassSoft : bk.bass, v = .80*dyn, P = (b,n,d,x) => add("bass", inst, n, b0+b, d, v*(x||1), 0);
+        const busy = pr.bass > .62 || sec.solo || bk.walkAll, inst = bk.bassSoft && !busy ? bk.bassSoft : bk.bass, v = .80*dyn, P = (b,n,d,x) => add("bass", inst, n, b0+b, d, v*(x||1), 0);
         if(final || pr.bass < .44) P(0, lo, 3.8);
         else if(bk.bassStyle === "pulse8") for(let i=0;i<8;i++) P(i/2, busy && i%4 === 3 ? lo+12 : lo, .42, i%2 ? .82 : 1);
         else if(bk.bassStyle === "octave"){ for(let i=0;i<8;i++) if(busy || i%4 !== 1) P(i/2, i%2 ? lo+12 : lo, .4, i%2 ? .75 : 1); }
@@ -308,6 +335,8 @@ function arrange2(song, made){
           const G = busy ? [[0,0,.7],[.75,12,.2],[1.5,0,.4],[1.75,7,.2],[2.5,0,.45],[3,12,.3],[3.5,"a",.4]] : [[0,0,1.3],[1.5,7,.45],[2.5,0,.8],[3.5,"a",.4]];
           G.forEach(([b,o,d]) => P(b, o === "a" ? appr : o === 7 ? lo5 : lo+o, d, b%1 ? .84 : 1));
         }
+        else if(bk.bassStyle === "boogie"){ const m3 = ch.third === 3, W = k%2 ? [12,m3 ? 10 : 9,7,ch.third] : [0,ch.third,7,m3 ? 10 : 9];
+          W.forEach((o,i) => { P(i, lo+o, .55, i%2 ? .92 : 1); if(pr.bass > .62) P(i+.5, lo+o, .35, .68); }); }
         else if(bk.bassStyle === "twobeat"){ P(0, lo, .9); P(2, lo5, .9, .92); if(busy){ P(3, lo, .45, .7); P(3.5, appr, .45, .75); } }
         else if(bk.bassStyle === "waltz") for(let i=0;i<4;i++) P(i, i === 3 && busy && nextCh && nextRoot !== ch.root ? appr : i%2 ? lo5 : lo, .30, i ? .9 : 1);
         else if(bk.bassStyle === "gospel"){ const t3 = nearest([mod(ch.root+ch.third,12)], lo+4, 28, 48);
@@ -328,6 +357,8 @@ function arrange2(song, made){
         case "jazz":  C(pick(rng, full && !sec.solo ? [[[0,.7,.8],[1.5,.5,.8],[3.5,.5,.7]],[[.5,.5,.8],[2,.8,.8],[3.5,.4,.7]],[[1,.4,.7],[2.5,1.3,.85]]] : [[[0,1.4,.8],[2.5,1.2,.7]],[[.5,2.8,.75]]]), sec.solo ? .50 : .62); break;
         case "piano8": if(full) for(let i=0;i<8;i++) C([[i/2,.46,i%2?.6:.85]], .56); else C([[0,1.9,.85],[2,1.9,.75]], .62); break;
         case "chop":  C(full ? [[1,.32,.9],[1.5,.2,.5],[3,.32,.9],[3.5,.2,.5]] : [[1,.36,.85],[3,.36,.8]], .74); break;
+        case "boogie":C(full ? [[.5,.25,.6],[1.5,.25,.85],[2.5,.25,.6],[3.5,.25,.85]] : [[1,.3,.85],[3,.3,.8]], .74); break;
+        case "shout": C(full ? [[0,.4,.8],[.5,.35,.9],[1.5,.35,.9],[2.5,.35,.9],[3.5,.35,.9]] : [[0,.9,.85],[1.5,.4,.7],[2.5,.9,.8]], .60); break;
         case "church":C(full ? [[0,.9,.9],[1,.45,.7],[1.5,.4,.75],[2,.9,.85],[3,.45,.75],[3.5,.42,.8]] : [[0,1.4,.85],[1.5,.45,.6],[2,1.9,.75]], .60); break;
         case "musette":for(let i=0;i<4;i++) C([...(full ? [[i,.2,.45]] : []),[i+.25,.2,.85],[i+.5,.2,full ? .75 : .6]], .66); break;
         default: { const seq = full ? [0,1,2,3,2,1,2,3] : [0,2,1,2]; const step = 4/seq.length; seq.forEach((x,i)=>add("chord", bk.comp, vv[x%vv.length] + (x >= vv.length ? 12 : 0), b0+i*step, step*1.9, .62*dyn*(i?.8:1), -.2+.12*(x%4))); }
@@ -343,6 +374,7 @@ function arrange2(song, made){
         if(bk.arpStyle === "up16") for(let i=0;i<16;i++) add("arp", bk.arp, up[[0,1,2,3,4,3,2,1][i%8] % up.length]+12, b0+i/4, .2, g*.30*(i%4?.75:1), i%2?.45:-.45, true);
         else if(bk.arpStyle === "broken8") for(let i=0;i<8;i++) add("arp", bk.arp, up[[0,2,1,3,2,4,1,3][i] % up.length]+12, b0+i/2, .6, g*.30*(i%2?.75:1), i%2?.4:-.4);
         else if(bk.arpStyle === "cutting") "7.24..7.2.74..7.".split("").forEach((c,i)=>{ if(c !== ".") voicing.slice(-3).forEach((n,j)=>add("arp", bk.arp, n+12 > 81 ? n : n+12, b0+i/4+j*.012, c > 4 ? .22 : .08, g*.34*(+c/7), .5)); });
+        else if(bk.arpStyle === "cut8") "..7...7.3.7...7.".split("").forEach((c,i)=>{ if(c !== ".") voicing.slice(-3).forEach((n,j)=>add("arp", bk.arp, n+12 > 81 ? n : n+12, b0+i/4+j*.012, c > 4 ? .3 : .1, g*.34*(+c/7), .5)); });
         else if(bk.arpStyle === "power8"){ const p = nearest([ch.root], 45, 40, 51); for(let i=0;i<8;i++){ const longer = chorus && i%4 === 0; if(chorus && i%4 === 1) continue;
           [[p,-.6],[p+7,.6],[p+12,0]].forEach(([n,pan])=>{ if(n <= 66) add("arp", bk.arp, n, b0+i/2, longer ? .95 : .36, g*.36*(i%2?.8:1), pan); }); } }
         else if(bk.arpStyle === "backbeat") [1,3].forEach(b => voicing.slice(-3).forEach(n => add("arp", bk.arp, n < 58 ? n+12 : n, b0+b, .16, g*.42, .45)));

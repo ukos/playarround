@@ -23,12 +23,20 @@
   .menu button.secondary{background:#23262e;color:#e8eaf0;border:1px solid #3a3f4d}
   .ver{text-align:center;color:#5c6474;font-size:12px;margin-top:20px}
   /* ---- main screen ---- */
-  #mainScreen{display:none;padding:calc(env(safe-area-inset-top) + 20px) 20px 40px;max-width:560px;margin:0 auto}
+  #mainScreen{display:none;padding:calc(env(safe-area-inset-top) + 5px) 20px 40px;max-width:560px;margin:0 auto}
   h2{font-size:15px;letter-spacing:.1em;color:#9aa3b5;margin:14px 0 8px}
   .genres{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
   .genres button{padding:12px 4px;background:#23262e;color:#e8eaf0;border:1px solid #3a3f4d;font-size:13px;font-weight:700}
   .genres button.on{background:#2b6cb0;border-color:#2b6cb0;color:#fff}
-  .slot{display:flex;align-items:center;gap:10px;background:#1a1d24;border:1px solid #2c303c;border-radius:12px;padding:3px 12px;margin-bottom:6px;line-height:1.35}
+  #tempos{display:flex;align-items:center;gap:8px;padding-left:13px;margin:6px 0 -4px}
+  #tempos span{width:68px;font-weight:800;font-size:13px;letter-spacing:.06em;white-space:nowrap}
+  /* no frame: the marks under each word are beats, their spacing is the speed */
+  #tempos button{flex:1;height:44px;padding:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;background:none;color:#9aa3b5;font-size:13px;font-weight:700;line-height:1.2;white-space:nowrap;transition:color .15s}
+  #tempos svg{stroke:#5a6274;stroke-width:2;stroke-linecap:round;fill:none;overflow:visible;transition:stroke .15s}
+  #tempos button.on{color:#fff}
+  #tempos button.on svg{stroke:#5fb0ff;filter:drop-shadow(0 0 3px #3b9bff)}
+  #tempos button:active{color:#fff}
+  .slot{display:flex;align-items:center;gap:10px;background:#1a1d24;border:1px solid #2c303c;border-radius:12px;padding:1px 12px;margin-bottom:4px;line-height:1.35}
   .slot .name{width:76px;font-weight:800;font-size:13px;letter-spacing:.06em}
   .slot .val{flex:1;font-size:15px}
   .slot .sub{color:#9aa3b5;font-size:12px}
@@ -68,7 +76,7 @@
     <button id="btnNew">はじめから</button>
     <button id="btnContinue" class="secondary" style="display:none">つづきから</button>
   </div>
-  <p class="ver">ALEA prototype v0.6.2</p>
+  <p class="ver">ALEA prototype v0.7.0</p>
 </div>
 
 <div id="mainScreen">
@@ -77,6 +85,7 @@
 
   <h2>6スロット（ロック中は再抽選されません）</h2>
   <div id="slots"></div>
+  <div id="tempos" role="group" aria-label="テンポ"><span>テンポ</span><button data-t="auto">おまかせ<svg width="66" height="10" viewBox="0 0 66 10" aria-hidden="true"><path d="M1 10v-5M13 10v-7M21 10v-10M39 10v-7M46 10v-5M65 10v-8"/></svg></button><button data-t="slow">ゆったり<svg width="66" height="10" viewBox="0 0 66 10" aria-hidden="true"><path d="M1.0 10v-10M33.0 10v-7M65.0 10v-7"/></svg></button><button data-t="fast">速い<svg width="66" height="10" viewBox="0 0 66 10" aria-hidden="true"><path d="M1.0 10v-10M6.8 10v-7M12.6 10v-7M18.5 10v-7M24.3 10v-7M30.1 10v-7M35.9 10v-7M41.7 10v-7M47.5 10v-7M53.4 10v-7M59.2 10v-7M65.0 10v-7"/></svg></button></div>
   <div class="row">
     <button id="btnReroll">🎲 再抽選</button>
     <button id="btnApply" class="ghost">この曲をキープ</button>
@@ -110,14 +119,14 @@
   <div class="row"><button id="btnBackTitle" class="ghost">タイトルへ戻る</button></div>
 </div>
 
-<script src="alea-core.js?v=0.6.2"></script>
-<script src="alea-bank.js?v=0.6.2"></script>
-<script src="alea-band.js?v=0.6.2"></script>
-<script src="alea-ai-weights.js?v=0.6.2"></script>
-<script src="alea-ai.js?v=0.6.2"></script>
-<script src="alea-band2.js?v=0.6.2"></script>
-<script src="alea-audio.js?v=0.6.2"></script>
-<script src="nono-sfx.js?v=0.6.2"></script>
+<script src="alea-core.js?v=0.7.0"></script>
+<script src="alea-bank.js?v=0.7.0"></script>
+<script src="alea-band.js?v=0.7.0"></script>
+<script src="alea-ai-weights.js?v=0.7.0"></script>
+<script src="alea-ai.js?v=0.7.0"></script>
+<script src="alea-band2.js?v=0.7.0"></script>
+<script src="alea-audio.js?v=0.7.0"></script>
+<script src="nono-sfx.js?v=0.7.0"></script>
 <script>
 "use strict";
 const A = window.ALEA;
@@ -127,6 +136,10 @@ const SAVE_KEY = "alea_save_v1";
 let state = { song:null, applied:null, history:[], request:null, response:null, timeline:null };
 const HISTORY_MAX = 20;
 const clone = x => JSON.parse(JSON.stringify(x));
+/* tempo setting: a taste of the listener, kept apart from the songs (a song code already holds its own BPM) */
+const TEMPO_KEY = "alea_tempo_v1", TEMPO_LABEL = { auto:"おまかせ", slow:"ゆったり", fast:"速い" };
+let tempo = "auto"; try{ const t = localStorage.getItem(TEMPO_KEY); if(A.TEMPOS.includes(t)) tempo = t; }catch(e){}
+const setTempo = t => { tempo = t; try{ localStorage.setItem(TEMPO_KEY, t); }catch(e){} };
 const randomSeed = () => Math.floor(Math.random()*9000000)+1;
 
 /* ---------- save ---------- */
@@ -179,7 +192,7 @@ function sectionName(sec, tl){
   const many = tl.gen >= 2 && tl.sections.filter(x=>x.type===sec.type).length > 1;
   return sec.solo ? "ソロ" : sec.final ? `最後のサビ${sec.lift ? `・半音${sec.lift}つ上` : ""}` : SECTION_NAMES[sec.type] + (many ? sec.no : "");
 }
-function rollSong(seed, genreId){ state.song = A.newSong(seed, genreId, A.rollSlots(A.mulberry32(seed), genreId), state.applied); }
+function rollSong(seed, genreId){ state.song = A.newSong(seed, genreId, A.rollSlots(A.mulberry32(seed), genreId, tempo), state.applied); }
 function regenerate(){ stopPlayback(); Object.assign(state, A.makeSong(state.song)); state.plan = ALEA_BAND.arrange(state.song, state); preload(); }
 function setStatus(msg){ $("statusMsg").textContent = msg; }
 function slotDisplay(){
@@ -196,6 +209,7 @@ function slotDisplay(){
 function renderAll(){
   $("genres").innerHTML = Object.keys(A.GENRES).map(g=>`<button data-g="${g}" class="${g===state.song.genre_id?"on":""}">${A.GENRES[g].label}</button>`).join("");
   document.querySelectorAll("#genres button").forEach(b=>b.addEventListener("click",()=>{ rollSong(state.song.seed, b.dataset.g); regenerate(); setStatus(""); renderAll(); sfx("tap"); }));
+  document.querySelectorAll("#tempos button").forEach(b=>{ b.classList.toggle("on", b.dataset.t === tempo); b.setAttribute("aria-pressed", b.dataset.t === tempo); });
   $("slots").innerHTML = slotDisplay().map(([key,name,val,sub])=>`
     <div class="slot"><div class="name">${name}</div><div class="val">${val}<div class="sub">${sub}</div></div>
     <button class="lock ${state.song.slots[key].locked?"on":""}" data-k="${key}">${state.song.slots[key].locked?"🔒 ロック中":"🔓 ロック"}</button></div>`).join("");
@@ -204,7 +218,7 @@ function renderAll(){
   const tl = state.timeline;
   const keyName = ["C","C#","D","D#","E","F","F#","G","G#","A","A#","B"][tl.keyPc];
   $("nowPlaying").textContent =
-    `Seed ${tl.seed} / ${tl.genre_id} / ${tl.bpm} BPM / Key ${keyName} / ${tl.scale_id} / ${tl.formId}（全${tl.totalBars}小節）${tl.faceShift?" / 差分フェイスシフト適用":""}${tl.waltz?" / 3拍子":""}${tl.gen>=2?"":" / v0.2までの作り方の曲"}\n` +
+    `Seed ${tl.seed} / ${tl.genre_id} / ${tl.bpm} BPM / Key ${keyName} / ${tl.scale_id} / ${tl.formId}（全${tl.totalBars}小節）${tl.faceShift?" / 差分フェイスシフト適用":""}${tl.waltz?" / 3拍子":""}${tl.fast?" / 速い曲の伴奏":""}${tl.gen>=2?"":" / v0.2までの作り方の曲"}\n` +
     tl.sections.map((sec,i)=>`${sectionName(sec, tl)}（${sec.bars}小節）: ${sec.progName}［${sec.chords.map(c=>c.symbol).join("–")}］ motif=${tl.motifBySection[i]}`).join("\n") +
     `\n編曲: ${state.plan.layout.map(x=>`${x.type}=${x.theme}/${x.tier}`).join(" ")}\nTimeline hash: ${tl.hash}`;
   const heard = tl.voiceEvents.filter(ev=>ev.position !== "intro_head");
@@ -213,9 +227,16 @@ function renderAll(){
   $("jsonView").textContent = "InferenceRequest:\n" + JSON.stringify(state.request,null,2) + "\n\nInferenceResponse:\n" + JSON.stringify(state.response,null,2);
   runSelfTests();
 }
+/* choosing a tempo keeps the dice: only PULSE is drawn again, from the same seed */
+document.querySelectorAll("#tempos button").forEach(b=>b.addEventListener("click", ()=>{
+  setTempo(b.dataset.t);
+  const s = state.song, slots = clone(s.slots); slots.pulse = A.pulseFor(A.tempoOf(A.mulberry32(s.seed), s.genre_id, tempo), s.genre_id, slots.pulse.locked);
+  state.song = A.newSong(s.seed, s.genre_id, slots, state.applied);
+  regenerate(); setStatus(tempo === "fast" && !A.GENRES[s.genre_id].fast ? `${A.GENRES[s.genre_id].label} は、ゆったりした持ち味を残した範囲で速めにします。` : ""); renderAll(); sfx("tap");
+}));
 $("btnReroll").addEventListener("click", ()=>{
   const seed = randomSeed();
-  state.song = A.newSong(seed, state.song.genre_id, A.rerollSlots(A.mulberry32(seed), state.song.genre_id, clone(state.song.slots)), state.applied);
+  state.song = A.newSong(seed, state.song.genre_id, A.rerollSlots(A.mulberry32(seed), state.song.genre_id, clone(state.song.slots), tempo), state.applied);
   regenerate(); setStatus(""); renderAll(); sfx("roll");
 });
 $("btnSeedLoad").addEventListener("click", ()=>{
@@ -223,8 +244,8 @@ $("btnSeedLoad").addEventListener("click", ()=>{
   if(/^\d+$/.test(text) && Number(text) <= 4294967295){
     /* plain seed: always the same song for the same genre, so no adopted-song delta */
     const seed = Number(text), g = state.song.genre_id;
-    state.song = A.newSong(seed, g, A.rollSlots(A.mulberry32(seed), g), null);
-    setStatus(`シード ${seed} から ${A.GENRES[g].label} の曲を作りました（ロックは外れます）。`);
+    state.song = A.newSong(seed, g, A.rollSlots(A.mulberry32(seed), g, tempo), null);
+    setStatus(`シード ${seed} から ${A.GENRES[g].label}（テンポ：${TEMPO_LABEL[tempo]}）の曲を作りました（ロックは外れます）。`);
   } else {
     const song = A.decodeSong(text);
     if(!song){ alert("曲コードを読み取れませんでした。「A5_」のように「A」と数字で始まる文字列を最後まで入れるか、シードの数値を入れてください。"); return; }
@@ -271,7 +292,7 @@ function runSelfTests(){
 }
 
 /* ---------- audio (AudioContext only inside click/touchend) ---------- */
-const VERSION = "0.6.2";
+const VERSION = "0.7.0";
 Object.assign(SFX_FILES, { tap:["click_001.mp3"], lock:["toggle_001.mp3"], roll:["select_001.mp3"], apply:["confirmation_001.mp3"], back:["back_001.mp3"] });
 let actx=null, master=null, player=null, playToken=0;
 function ensureAudio(){

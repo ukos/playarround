@@ -15,18 +15,19 @@ function mulberry32(seed){
 }
 function hashStr(s){ let h = 2166136261; for(let i=0;i<s.length;i++){ h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); } return (h>>>0).toString(16); }
 
-/* ---------- genres (guardrails) ---------- */
+/* ---------- genres (guardrails) ----------
+   bpm = the genre's own range; fast = range of the 速い setting (v0.7.0). A song above its genre's own range is played by the fast band (tl.fast) */
 const GENRES = {
-  SYNTHWAVE: { label:"SYNTHWAVE", bpm:[84,122],  keys:[9,2,4],  progBias:{prog_komuro:1.6,prog_andalusia:1.3,prog_oudou:1.1} },
-  RETROWAVE: { label:"RETROWAVE", bpm:[76,112],  keys:[0,7,9],  progBias:{prog_50s:1.5,prog_canon:1.3,prog_poppunk:1.1} },
-  CITY_POP:  { label:"CITY POP",  bpm:[92,124],  keys:[5,0,10], progBias:{prog_marusa:1.8,prog_cliche:1.4,prog_secdom:1.3} },
-  ANIME:     { label:"ANIME",     bpm:[120,168], keys:[0,2,7],  progBias:{prog_oudou:1.7,prog_canon:1.4,prog_poppunk:1.3} },
+  SYNTHWAVE: { label:"SYNTHWAVE", bpm:[84,122], fast:[136,172],  keys:[9,2,4],  progBias:{prog_komuro:1.6,prog_andalusia:1.3,prog_oudou:1.1} },
+  RETROWAVE: { label:"RETROWAVE", bpm:[76,112], fast:[136,172],  keys:[0,7,9],  progBias:{prog_50s:1.5,prog_canon:1.3,prog_poppunk:1.1} },
+  CITY_POP:  { label:"CITY POP",  bpm:[92,124], fast:[136,172],  keys:[5,0,10], progBias:{prog_marusa:1.8,prog_cliche:1.4,prog_secdom:1.3} },
+  ANIME:     { label:"ANIME",     bpm:[120,168], fast:[144,168], keys:[0,2,7],  progBias:{prog_oudou:1.7,prog_canon:1.4,prog_poppunk:1.3} },
   AMBIENT:   { label:"AMBIENT",   bpm:[56,88],   keys:[0,5,9],  progBias:{prog_cliche:1.5,prog_1625:1.3,prog_canon:1.2} },
-  JAZZ_FUSION:{ label:"JAZZ FUSION", bpm:[88,132], keys:[5,10,3], progBias:{prog_251:1.7,prog_minor251:1.6,prog_1625:1.5,prog_marusa:1.3} },
+  JAZZ_FUSION:{ label:"JAZZ FUSION", bpm:[88,132], fast:[136,172], keys:[5,10,3], progBias:{prog_251:1.7,prog_minor251:1.6,prog_1625:1.5,prog_marusa:1.3} },
   /* v0.6.0. since = first generation that knows the genre; minor = share of songs that live on the VIm (their ending is III7 -> VIm);
      waltz = share of slow songs in three: each beat of the bar is then one waltz bar, so the 4-beat grid stays */
-  KAYOKYOKU: { label:"KAYOKYOKU", bpm:[72,116],  keys:[0,5,7],  progBias:{prog_andalusia:1.4,prog_minor251:1.4,prog_komuro:1.2}, since:5, minor:.70, waltz:0 },
-  GOSPEL:    { label:"GOSPEL",    bpm:[76,128],  keys:[5,10,8], progBias:{prog_50s:1.4,prog_cliche:1.4,prog_secdom:1.3}, since:5, minor:0, waltz:0, end:[["IV","F"],["I","C"]] },
+  KAYOKYOKU: { label:"KAYOKYOKU", bpm:[72,116], fast:[136,172],  keys:[0,5,7],  progBias:{prog_andalusia:1.4,prog_minor251:1.4,prog_komuro:1.2}, since:5, minor:.70, waltz:0 },
+  GOSPEL:    { label:"GOSPEL",    bpm:[76,128], fast:[136,172],  keys:[5,10,8], progBias:{prog_50s:1.4,prog_cliche:1.4,prog_secdom:1.3}, since:5, minor:0, waltz:0, end:[["IV","F"],["I","C"]] },
   CHANSON:   { label:"CHANSON",   bpm:[56,84],   keys:[0,5,7],  progBias:{prog_minor251:1.4,prog_1625:1.3,prog_andalusia:1.3}, since:5, minor:.50, waltz:.85 }
 };
 const MINOR_LOOPS = ["prog_komuro","prog_andalusia","prog_minor251","prog_marusa"];
@@ -82,13 +83,21 @@ function weightedPick(rng, items, weightOf){
   for(const it of items){ r -= weightOf(it); if(r <= 0) return it; }
   return items[items.length-1];
 }
-function rollSlots(rng, genreId, prevSlots){
-  const g = GENRES[genreId];
-  const bpm = Math.round(g.bpm[0] + rng() * (g.bpm[1]-g.bpm[0]));
+/* tempo setting: auto = whole range, slow = its lower 40 %, fast = g.fast or, for genres that live on calm, the upper third */
+const TEMPOS = ["auto","slow","fast"];
+function tempoRange(genreId, tempo){
+  const g = GENRES[genreId], [a,b] = g.bpm;
+  return tempo === "fast" ? g.fast || [Math.round(b-(b-a)/3), b] : tempo === "slow" ? [a, Math.round(a+(b-a)*.4)] : [a,b];
+}
+function pulseFor(bpm, genreId, locked){ return { norm:pulseNorm(bpm, GENRES[genreId]), bpm_resolved:bpm, locked:!!locked }; }
+/* the tempo a seed gives under a setting (first draw of rollSlots) */
+function tempoOf(rng, genreId, tempo){ const [a,b] = tempoRange(genreId, tempo); return Math.round(a + rng() * (b-a)); }
+function rollSlots(rng, genreId, tempo){
+  const bpm = tempoOf(rng, genreId, tempo);
   const scale = SCALES[Math.floor(rng()*SCALES.length)];
   const voice = weightedPick(rng, VOICE_MODES, v => v.weight);
   return {
-    pulse:  { norm:pulseNorm(bpm, g), bpm_resolved:bpm, locked:false },
+    pulse:  pulseFor(bpm, genreId),
     color:  { scale_id:scale.id, tension:round3(rng()), locked:false },
     density:{ value:round3(rng()), locked:false },
     motion: { style:MOTION_STYLES[Math.floor(rng()*MOTION_STYLES.length)], amount:round3(rng()), locked:false },
@@ -96,13 +105,13 @@ function rollSlots(rng, genreId, prevSlots){
     voice:  { mode:voice.id, trigger_prob:voice.trigger_prob, wet:voice.wet, locked:false }
   };
 }
-function rerollSlots(rng, genreId, current){
-  const fresh = rollSlots(rng, genreId);
+function rerollSlots(rng, genreId, current, tempo){
+  const fresh = rollSlots(rng, genreId, tempo);
   const out = {};
   for(const k of Object.keys(current)) out[k] = current[k].locked ? current[k] : fresh[k];
   return out;
 }
-function pulseNorm(bpm, g){ return round3((bpm-g.bpm[0])/(g.bpm[1]-g.bpm[0])); }
+function pulseNorm(bpm, g){ return round3(clamp01((bpm-g.bpm[0])/(g.bpm[1]-g.bpm[0]))); }
 function round3(x){ return Math.round(x*1000)/1000; }
 function deltaFromPrev(slots, prev){
   if(!prev) return { pulse:0, tension:0, density:0, motion:0, grit:0, voice:0 };
@@ -326,6 +335,7 @@ function buildTimeline2(req, res, prevMeta, gen){
   const tl = { gen, seed:req.seed, genre_id:req.genre_id, bpm, keyPc, lift, scale_id:scale.id, formId, totalBars:bar, sections, motifBySection, voiceEvents, faceShift,
     progBySection:Object.fromEntries(sections.map(x=>[x.type, x.progId])) };
   if(g.since){ tl.home = home; tl.waltz = waltz; }
+  if(gen >= 5 && bpm > g.bpm[1]) tl.fast = true;
   tl.hash = hashStr(JSON.stringify([gen, tl.seed, tl.genre_id, bpm, keyPc, lift, formId, sections.map(x=>x.progId), motifBySection, voiceEvents]));
   return tl;
 }
@@ -379,7 +389,7 @@ function decodeSong(text){
   if(!genreId || !scale || !style || !voice || a[1] < 0) return null;
   if(+parts[0][1] < (GENRES[genreId].since || 1)) return null;
   const g = GENRES[genreId];
-  if(a[2] < g.bpm[0] || a[2] > g.bpm[1]) return null;
+  if((a[2] < g.bpm[0] || a[2] > g.bpm[1]) && !(+parts[0][1] >= 5 && g.fast && a[2] >= g.fast[0] && a[2] <= g.fast[1])) return null;
   if([a[4],a[5],a[7],a[8]].some(x=>x < 0 || x > 1000)) return null;
   const song = { gen:+parts[0][1], seed:a[1], genre_id:genreId, delta:null, prevProgs:null, slots:{
     pulse:{ norm:pulseNorm(a[2], g), bpm_resolved:a[2], locked:false },
@@ -399,6 +409,6 @@ function decodeSong(text){
   return song;
 }
 
-const ALEA = { newSong, makeSong, encodeSong, decodeSong, mulberry32, GENRES, SCALES, PROGRESSIONS, CARTRIDGE, VOICE_MODES, rollSlots, rerollSlots, deltaFromPrev, infer, buildTimeline, hashStr };
+const ALEA = { newSong, makeSong, encodeSong, decodeSong, mulberry32, GENRES, SCALES, PROGRESSIONS, CARTRIDGE, VOICE_MODES, TEMPOS, tempoRange, tempoOf, pulseFor, rollSlots, rerollSlots, deltaFromPrev, infer, buildTimeline, hashStr };
 if(typeof module !== "undefined" && module.exports) module.exports = ALEA;
 if(typeof window !== "undefined") window.ALEA = ALEA;
