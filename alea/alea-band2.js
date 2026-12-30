@@ -46,7 +46,7 @@ const BOOK = { ...BOOK1,
       light:{ rim:"........7.......", hat:"5.4.5.4.5.4.5.4." },
       basic:{ kick:"........9.......", rim:"........8.....3.", hat:"6.4.6.4.6.4.6.4." },
       full: { kick:"........9.......", snare:"........6.......", rim:"......3.8..4..4.", hat:"6.4.6.5.6.4.6.4.", open:"..............4." } } },
-  CHIPTUNE:{ kit:"kit_chip", drumGain:.70, bass:"chiptri", comp:"pulse12", pad:"pulse12", arp:"pulse12", leads:["pulse25","pulse25"], bassStyle:"chip", compStyle:"chiparp", arpStyle:"none", room:"chip", acoustic:true, plainLead:true, orn:"chip", four:true, mix:{ bass:1.25, chord:.62, lead:.72 },
+  CHIPTUNE:{ kit:"kit_chip", drumGain:.70, bass:"chiptri", comp:"pulse12", pad:"pulse12", arp:"pulse12", leads:["pulse25","pulse25"], bassStyle:"chip", compStyle:"chiparp", arpStyle:"none", room:"chip", acoustic:true, plainLead:true, orn:"chip", four:true, clean:true, mix:{ bass:1.25, chord:.62, lead:.72 },
     drums:{
       light:{ hat:"5...3...5...3..." },
       basic:{ kick:"9.......9.......", snare:"....8.......8...", hat:"..5...5...5...5." },
@@ -400,7 +400,7 @@ function arrange2(song, made){
       const vv = ch.sus && !final ? voicing.map(n => mod(n,12) === mod(ch.root+4,12) ? n+1 : n) : voicing;
       const C = (list, x) => list.forEach(([b,d,v]) => (b < 2 ? vv : voicing).forEach((n,i) => add("chord", bk.comp, n, b0+b + (bk.comp === "piano" ? 0 : i*.006), d, (v||.8)*dyn*x*(i === 0 ? .9 : 1), -.18+.1*i)));
       const full = pr.chord > .55, soft = pr.chord < .34;
-      if(bk.compStyle === "chiparp"){ const up = [...voicing.slice(-3), voicing[voicing.length-3]+12], n = final ? 16 : 32; for(let i=0;i<n;i++) if(full || final || i%16 < (soft ? 6 : 12)) add("chord", bk.comp, up[i%(full ? 4 : 3)]+(chorus ? 12 : 0), b0+i/8, .115, .55*(final ? 1-i/18 : 1), i%2 ? .25 : -.25, true, { raw:1 }); if(final) add("chord", bk.comp, voicing[1], b0+2, 1.5, .5, 0, true, { raw:1 }); }
+      if(bk.compStyle === "chiparp"){ const up = [...voicing.slice(-3), voicing[voicing.length-3]+12], n = final ? 16 : 32; if(!full && !final){ const n8 = soft ? 8 : 16, o = [0,1,2,3,2,1,2,1]; for(let i=0;i<n8;i++) add("chord", bk.comp, [...voicing.slice(-3), voicing[voicing.length-3]+12][o[i%8]]+(chorus ? 12 : 0), b0+i*4/n8, 3.68/n8, soft ? .42 : .48, i%2 ? .25 : -.25, true, { raw:1 }); } else for(let i=0;i<n;i++) add("chord", bk.comp, up[i%(full ? 4 : 3)]+(chorus ? 12 : 0), b0+i/8, .115, .55*(final ? 1-i/18 : 1), i%2 ? .25 : -.25, true, { raw:1 }); if(final) add("chord", bk.comp, voicing[1], b0+2, 1.5, .5, 0, true, { raw:1 }); }
       else if(final) C([[0,3.95,.85]], .70);
       else if(dub && k%4 === 2 && full){ add("chord", bk.comp, voicing[1], b0+.5, .12, .7, .2, false, { echo:1 }); voicing.slice(-2).forEach(n => add("chord", bk.comp, n, b0+.5, .12, .7, .2, false, { echo:1 })); }
       else if(soft) C([[0,3.9,.7]], .62);
@@ -514,7 +514,7 @@ function arrange2(song, made){
   const r0 = total-8, amt = .16*SLOWING[genre], T = b => { if(b <= r0) return b; const x = b-r0; return r0 + (x <= 4 ? x + amt*x*x/4 : 4+4*amt + (x-4)*(1+2*amt)); };
   if(amt) for(const x of ev){ const end = T(x.b+x.d); x.b = T(x.b); x.d = end-x.b; }
   ev.sort((x,y) => x.b - y.b || (x.tr < y.tr ? -1 : 1));
-  return { events:ev, layout, bpm:tl.bpm, beats:T(total), slowFrom:r0, slow:amt, instruments:[...new Set(ev.map(x=>x.i))], room:bk.room, gain:(bk.gain||1)*(genre === "ANIME" ? .78 : 1), drumGain:bk.drumGain||1, lead, duck:DUCK[genre]||0, ...(bk.mix ? { mix:bk.mix } : {}), ...(bk.echo ? { echo:bk.echo } : {}), voiceWet:tl.voiceEvents.length ? S.voice.wet : 0 };
+  return { events:ev, layout, bpm:tl.bpm, beats:T(total), slowFrom:r0, slow:amt, instruments:[...new Set(ev.map(x=>x.i))], room:bk.room, gain:(bk.gain||1)*(genre === "ANIME" ? .78 : 1), drumGain:bk.drumGain||1, lead, duck:DUCK[genre]||0, ...(bk.mix ? { mix:bk.mix } : {}), ...(bk.echo ? { echo:bk.echo } : {}), ...(bk.clean ? { clean:true } : {}), voiceWet:tl.voiceEvents.length ? S.voice.wet : 0 };
 }
 const arrange = (song, made) => made.timeline.gen >= 2 ? arrange2(song, made) : V1.arrange(song, made);
 const API = { ...V1, BOOK, arrange };

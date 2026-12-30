@@ -44,6 +44,8 @@ function buildGraph(ctx, dest, plan, dsp, grit){
   const shaper = (f, over) => { const w = ctx.createWaveShaper(); w.curve = curve(f); w.oversample = over || "2x"; return w; };
   const lfos = [], lfo = (rate, depth, param) => { const o = ctx.createOscillator(), g = G(depth); o.frequency.value = rate; o.connect(g); g.connect(param); lfos.push(o); };
   const spb = 60/plan.bpm;
+  /* CHIPTUNE: no processing at all, whatever GRIT and VOICE say */
+  if(plan.clean){ dsp = {}; grit = 0; }
 
   /* output: glue compressor -> safety limiter -> soft ceiling. Nothing can pass 0.98 */
   const out = G(1), glue = ctx.createDynamicsCompressor(), lim = ctx.createDynamicsCompressor(), ceiling = shaper(x => { const a = Math.abs(x)*1.0; return Math.sign(x)*(a < .8 ? a : .8 + .18*Math.tanh((a-.8)/.18)); }, "none");
@@ -92,7 +94,7 @@ function buildGraph(ctx, dest, plan, dsp, grit){
   for(const k in plan.mix||{}) if(bus[k]) bus[k].gain.value *= plan.mix[k];
   bus.fx = G(LEVEL.fx); bus.fx.connect(mix);
   /* VOICE bus (spec 5.4): low cut + gentle high cut, then sends tied to GRIT and wet */
-  const vw = plan.voiceWet || 0; bus.voice = G(LEVEL.voice); const vEq = chain(bus.voice, F("highpass",300,.7), F("lowpass",6500,.5), F("peaking",2600,.9,-3)), vSat = shaper(x => Math.tanh(x*(1+4*grit))/Math.tanh(1+4*grit));
+  const vw = plan.clean ? 0 : plan.voiceWet || 0; bus.voice = G(LEVEL.voice); const vEq = chain(bus.voice, F("highpass",300,.7), F("lowpass",6500,.5), F("peaking",2600,.9,-3)), vSat = shaper(x => Math.tanh(x*(1+4*grit))/Math.tanh(1+4*grit));
   vEq.connect(vSat); vSat.connect(mix);
   if(vw > 0){ const d = ctx.createDelay(2), fb = G(.2+.25*vw); d.delayTime.value = Math.min(1.9, spb*.75); chain(vSat, G((.15+.35*grit)*vw), d, mix); d.connect(fb); fb.connect(d);
     const c = ctx.createDelay(.1); c.delayTime.value = .017; lfo(.5, .003, c.delayTime); chain(vSat, c, G((.2+.4*grit)*vw), mix); }
