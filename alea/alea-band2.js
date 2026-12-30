@@ -33,8 +33,39 @@ const BOOK = { ...BOOK1,
     waltz:{ bassStyle:"waltz", compStyle:"musette", drums:{
       light:{ hat:".33..33..33..33." },
       basic:{ kick:"6...5...6...5...", hat:".43..43..43..43." },
-      full: { kick:"7...6...7...6...", snare:".43..43..43..43.", ride:"4.3.4.3.4.3.4.3.", tamb:"3...3...3...3..." } } } }
+      full: { kick:"7...6...7...6...", snare:".43..43..43..43.", ride:"4.3.4.3.4.3.4.3.", tamb:"3...3...3...3..." } } } },
+  /* v0.8.0. orn = how the lead sings; by = what changes in one kind of section; mix = bus levels */
+  PARAPARA:{ kit:"kit_electronic", drumGain:1, bass:"synbass1", comp:"synbrass", pad:"synstr", padGain:1.2, arp:"poly", leads:["saw","supersaw"], bassStyle:"gallop", compStyle:"stabs", arpStyle:"up16", room:"plate", riff:"supersaw", riffLow:"synbrass", roll:true, mix:{ chord:1.2, bass:1.0, arp:1.4, pad:1.2, lead:.95 },
+    by:{ pre_chorus:{ bassStyle:"pulse8", compStyle:"push" } },
+    drums:{
+      light:{ kick:"9...9...9...9...", hat:"..6...6...6...6." },
+      basic:{ kick:"9...9...9...9...", clap:"....8.......8...", hat:"4.4.4.4.4.4.4.4.", open:"..7...7...7...7." },
+      full: { kick:"9...9...9...9...", snare:"....8.......8...", clap:"....9.......9..4", hat:"535.535.535.535.", open:"..8...8...8...8.", tamb:"..4...4...4...4." } } },
+  REGGAE:{ kit:"kit_standard", drumGain:.95, bass:"fingerbass", comp:"cleangtr", pad:"organ", padGain:.35, arp:"organ", leads:["harmonica","trumpet"], answer:"brass", bassStyle:"riddim", compStyle:"skank", arpStyle:"bubble", room:"dub", swingBase:.34, acoustic:true, echo:.62, plainLead:true, orn:"soft", mix:{ bass:1.7, chord:1.2, arp:1.0, pad:.6 },
+    drums:{
+      light:{ rim:"........7.......", hat:"5.4.5.4.5.4.5.4." },
+      basic:{ kick:"........9.......", rim:"........8.....3.", hat:"6.4.6.4.6.4.6.4." },
+      full: { kick:"........9.......", snare:"........6.......", rim:"......3.8..4..4.", hat:"6.4.6.5.6.4.6.4.", open:"..............4." } } },
+  CHIPTUNE:{ kit:"kit_chip", drumGain:.70, bass:"chiptri", comp:"pulse12", pad:"pulse12", arp:"pulse12", leads:["pulse25","pulse25"], bassStyle:"chip", compStyle:"chiparp", arpStyle:"none", room:"chip", acoustic:true, plainLead:true, orn:"chip", four:true, mix:{ bass:1.25, chord:.62, lead:.72 },
+    drums:{
+      light:{ hat:"5...3...5...3..." },
+      basic:{ kick:"9.......9.......", snare:"....8.......8...", hat:"..5...5...5...5." },
+      full: { kick:"9.....7.9.......", snare:"....9.......9..5", hat:"5.35..355.35..35" } } }
 };
+/* v0.8.0 material */
+const FIGURE = {   /* replies in chords: [beat, length, 1 = one inversion up] */
+  REGGAE:[ [[2.5,.3,0],[3,.3,0],[3.5,.4,1]], [[2,.25,1],[2.5,.25,1],[3.5,.4,0]], [[2.5,.8,1],[3.5,.35,0]], [[2,.25,0],[2.25,.25,0],[3,.6,1]] ]
+
+};
+const RIDDIM = [ [[0,"r",.9],[1.5,"r",.4],[2,"t",.45],[2.5,"f",.9]], [[.5,"r",.45],[1,"r",.45],[1.5,"f",.9],[3,"t",.45],[3.5,"r",.4]], [[0,"r",.45],[.5,"r",.45],[1.5,"o",.45],[2,"f",.9],[3.5,"f",.4]], [[0,"r",1.4],[2,"f",.45],[2.5,"t",.45],[3,"r",.9]], [[1,"r",.45],[1.5,"r",.45],[2,"f",.45],[2.5,"o",.9]] ];
+/* PARAPARA riff: two bars, the same every time so the arms can follow. [beat, length, step on the ladder of chord notes; .5 = the scale note above it] */
+const EURO = [
+  [ [[0,.4,2],[.75,.4,2],[1.5,.4,3],[2,.2,2],[2.5,.4,1],[3,.4,2],[3.5,.4,0]], [[0,.4,1],[.75,.4,1],[1.5,.4,2],[2,.2,3],[2.5,.4,2],[3,.7,1]] ],
+  [ [[0,.2,0],[.25,.2,1],[.5,.4,2],[1,.2,2],[1.5,.4,1],[2,.2,2],[2.25,.2,2.5],[2.5,.4,3],[3.25,.2,2.5],[3.5,.4,2]], [[0,.2,3],[.25,.2,2.5],[.5,.4,2],[1.25,.2,1],[1.5,.4,2],[2.5,.2,1],[2.75,.2,1.5],[3,.7,2]] ],
+  [ [[0,.7,4],[.75,.7,3],[1.5,.4,2],[2,.7,3],[2.75,.7,2],[3.5,.4,1]], [[0,.7,2],[.75,.7,1],[1.5,.4,2],[2,.2,1],[2.25,.2,1.5],[2.5,1.2,2]] ],
+  [ [[.5,.2,2],[.75,.2,2],[1,.4,3],[1.5,.2,2],[1.75,.2,1],[2.5,.2,2],[2.75,.2,2],[3,.4,4],[3.5,.4,3]], [[.5,.2,3],[.75,.2,3],[1,.4,2],[1.5,.2,1],[1.75,.2,2],[2.5,.4,2.5],[3,.8,2]] ]
+];
+const PLAIN_COLOUR = ["KAYOKYOKU","REGGAE"];   /* their tunes stay in the plain key; COLOR moves the chords only */
 /* fast songs (v0.7.0, tl.fast): eighths instead of sixteenths, a pulse the ear can follow */
 const FAST = {
   SYNTHWAVE:{ bassStyle:"octave", compStyle:"push", arpStyle:"broken8", drums:{
@@ -60,11 +91,15 @@ const FAST = {
   GOSPEL:{ bassStyle:"walk", walkAll:true, compStyle:"shout", swingBase:.30, drums:{
       light:{ clap:"....8.......8...", tamb:"5.3.6.3.5.3.6.3." },
       basic:{ kick:"8...6...8...6...", clap:"....9.......9...", hat:"5.4.5.4.5.4.5.4.", tamb:"..5...5...5...5." },
-      full: { kick:"9...7...9...7...", snare:"....9.......9...", clap:"..5.9.5...5.9.5.", hat:"6.4.6.4.6.4.6.4.", tamb:"5.6.7.6.5.6.7.6." } } }
+      full: { kick:"9...7...9...7...", snare:"....9.......9...", clap:"..5.9.5...5.9.5.", hat:"6.4.6.4.6.4.6.4.", tamb:"5.6.7.6.5.6.7.6." } } },
+  REGGAE:{ bassStyle:"walk", walkAll:true, arpStyle:"none", swingBase:.2, echo:0, drums:{   /* ska */
+      light:{ rim:"....7.......7...", hat:"..6...6...6...6." },
+      basic:{ kick:"8.......8.......", snare:"....8.......8...", hat:"4.6.4.6.4.6.4.6." },
+      full: { kick:"9.......9.....5.", snare:"....9.......9...", hat:"4.7.4.7.4.7.4.7.", tamb:"..4...4...4...4." } } }
 };
-const ANSWERS = ["CITY_POP","KAYOKYOKU","GOSPEL"];                                      /* somebody replies when the melody comes to rest */
-const DUCK = { SYNTHWAVE:.62 };                                                        /* how far the harmony dips at each kick */
-const SLOWING = { SYNTHWAVE:0, RETROWAVE:.5, CITY_POP:.6, ANIME:.8, AMBIENT:1, JAZZ_FUSION:1, KAYOKYOKU:.8, GOSPEL:1, CHANSON:1 };  /* ritardando of the last two bars */
+const ANSWERS = ["CITY_POP","KAYOKYOKU","GOSPEL","REGGAE"];                                      /* somebody replies when the melody comes to rest */
+const DUCK = { SYNTHWAVE:.62, PARAPARA:.45 };                                                        /* how far the harmony dips at each kick */
+const SLOWING = { SYNTHWAVE:0, RETROWAVE:.5, CITY_POP:.6, ANIME:.8, AMBIENT:1, JAZZ_FUSION:1, KAYOKYOKU:.8, GOSPEL:1, CHANSON:1, PARAPARA:0, REGGAE:.4, CHIPTUNE:0 };  /* ritardando of the last two bars */
 const energyOf = sec => ({ intro:.32, verse:sec.no > 1 ? .62 : .50, pre_chorus:.74, chorus:sec.final ? 1 : .90, bridge:sec.solo ? .66 : .44, outro:.46 })[sec.type];
 
 /* ---------- melody material ----------
@@ -123,7 +158,7 @@ const PEAK4 = [ [[0,.5,2],[.5,.5,3],[1,1,4],[2,1.5,6,"peak"],[3.5,.5,4]], [[0,1,
   [[0,2,6,"peak"],[2,1,4],[3,1,3]], [[0,1.5,6,"peak"],[1.5,.5,5],[2,.5,4],[2.5,1.5,2]], [[0,.5,4],[.5,2,6,"peak"],[2.5,.5,4],[3,1,3]], [[.5,.5,2],[1,.5,4],[1.5,.5,5],[2,2,6,"peak"]],
   [[0,1,2],[1,1,4],[2,1,5],[3,1,6,"peak"]], [[0,.5,3],[.5,.5,3],[1,.5,4],[1.5,.5,4],[2,1,6,"peak"],[3,1,5]], [[0,3,6,"peak"],[3,1,4]] ];
 const PRE_HOLD = [ [[0,1,3],[1,2.6,4,"open"]], [[0,3.4,4,"open"]], [[0,.5,2],[.5,.5,3],[1,2.4,4,"open"]], [[0,1.5,5],[1.5,2,4,"open"]], [[1,1,3],[2,1.5,4,"open"]] ];
-const NOTES_PER_BAR = { SYNTHWAVE:4.5, RETROWAVE:4, CITY_POP:5, ANIME:5.5, AMBIENT:2.5, JAZZ_FUSION:5, KAYOKYOKU:4, GOSPEL:4.6, CHANSON:4.6 };   /* a light genre accent on the choice of rhythm */
+const NOTES_PER_BAR = { SYNTHWAVE:4.5, RETROWAVE:4, CITY_POP:5, ANIME:5.5, AMBIENT:2.5, JAZZ_FUSION:5, KAYOKYOKU:4, GOSPEL:4.6, CHANSON:4.6, PARAPARA:5.4, REGGAE:3.8, CHIPTUNE:5.6 };   /* a light genre accent on the choice of rhythm */
 function makeMelody4(rng, verseMotif, chorusMotif, genre){
   const brass = genre === "CITY_POP", stop = brass ? 2 : 3.4, taken = [];
   const rhythm = list => { const free = list.filter(r => !taken.includes(JSON.stringify(r))), w = free.map(r => 1/(1.5+Math.abs(r.length-NOTES_PER_BAR[genre]))); let x = rng()*w.reduce((a,b)=>a+b,0), i = 0; while(i < w.length-1 && (x -= w[i]) > 0) i++; taken.push(JSON.stringify(free[i])); return free[i]; };
@@ -160,7 +195,7 @@ function cellAt4(mel, sec, k){
 /* ---------- generation 5 (v0.5.0): the trained network writes the tune ----------
    The plan (which bar repeats what) and the rails (range, chord clashes, landing notes, one peak) stay with the engine.
    Rhythm and pitch of every note are drawn from the network's probabilities. alea-ai.js holds the network. */
-const STYLE_OF = { SYNTHWAVE:[0,0,1,2], RETROWAVE:[0,0,3,1], CITY_POP:[1,1,0,2], ANIME:[0,2,4,0], AMBIENT:[2,2,3,0], JAZZ_FUSION:[1,1,1,3], KAYOKYOKU:[0,0,2], GOSPEL:[3], CHANSON:[2,2,2,4] };   /* popular song, jazz, chanson, gospel, opera */
+const STYLE_OF = { SYNTHWAVE:[0,0,1,2], RETROWAVE:[0,0,3,1], CITY_POP:[1,1,0,2], ANIME:[0,2,4,0], AMBIENT:[2,2,3,0], JAZZ_FUSION:[1,1,1,3], KAYOKYOKU:[0,0,2], GOSPEL:[3], CHANSON:[2,2,2,4], PARAPARA:[0], REGGAE:[0,3], CHIPTUNE:[0,0,4] };   /* popular song, jazz, chanson, gospel, opera */
 const PRE_PLAN = ["HUUO","HRUO","LLUO","HHRO","HNUO","LRLO","NHUO","LULO"];
 const DEG = [0,0,1,1,2,3,3,4,4,5,5,6], stepNo = (n, key) => Math.floor((n-key)/12)*7 + DEG[mod(n-key,12)];
 function sing(rng, o){
@@ -215,7 +250,8 @@ function sing(rng, o){
   return cells;
 }
 /* five-note scales, counted from the major key: [notes, how strongly the tune keeps to them]. KAYOKYOKU = ヨナ抜き */
-const fiveNotes = (genre, home) => genre === "KAYOKYOKU" ? [home ? [9,11,0,4,5] : [0,2,4,7,9], 4] : genre === "GOSPEL" ? [[0,2,4,7,9], 1.2] : null;
+const PENTA = { PARAPARA:.5, REGGAE:1.4 };
+const fiveNotes = (genre, home) => PENTA[genre] ? [[0,2,4,7,9], PENTA[genre]] : genre === "KAYOKYOKU" ? [home ? [9,11,0,4,5] : [0,2,4,7,9], 4] : genre === "GOSPEL" ? [[0,2,4,7,9], 1.2] : null;
 /* one theme per section kind, written on the chords of its first appearance */
 function makeMelody5(rng, tl, S, genre, jazzy, L){
   const brass = ANSWERS.includes(genre), five = fiveNotes(genre, tl.home), style = pick(rng, STYLE_OF[genre]), lively = rng()*1.2-.6, out = {};
@@ -223,7 +259,7 @@ function makeMelody5(rng, tl, S, genre, jazzy, L){
   const write = (type, plan, center, lo, hi) => {
     const i = tl.sections.findIndex(s => s.type === type); if(i < 0 || tl.sections[i].solo) return null;
     const sec = tl.sections[i], n = Math.min(8, sec.bars), p = plan.length > n ? plan.slice(0, n-1)+"C" : plan;
-    return sing(rng, { plan:p, infos:sec.chords.slice(0, n).map((c,k) => chordInfo(c, sec.keyPc, S, jazzy)), key:sec.keyPc, lo, hi, center, peakHi:L+20, style, motif:tl.motifBySection[i], scaleId:genre === "KAYOKYOKU" ? "major" : S.color.scale_id, five, home:tl.home, brass:brass && type !== "bridge", busy:(NOTES_PER_BAR[genre]+lively-2.6)*.35, minNotes:genre === "AMBIENT" ? 2 : 3 });
+    return sing(rng, { plan:p, infos:sec.chords.slice(0, n).map((c,k) => chordInfo(c, sec.keyPc, S, jazzy)), key:sec.keyPc, lo, hi, center, peakHi:L+20, style, motif:tl.motifBySection[i], scaleId:PLAIN_COLOUR.includes(genre) ? "major" : S.color.scale_id, five, home:tl.home, brass:brass && type !== "bridge", busy:(NOTES_PER_BAR[genre]+lively-2.6)*.35, minNotes:genre === "AMBIENT" ? 2 : 3 });
   };
   out.chorus = write("chorus", plans(CHORUS_PLAN), L+11, L+4, L+16); out.verse = write("verse", plans(VERSE_PLAN), L+4, L-2, L+11);
   out.pre = write("pre_chorus", pick(rng, PRE_PLAN), L+7, L, L+14); out.a2 = write("bridge", pick(rng, VERSE_PLAN), L+6, L-2, L+14);
@@ -262,8 +298,15 @@ function solo(rng, sec, infoAt, keyAt, scaleId, lo, hi, add){
 /* CITY_POP brass: [beat, length, step up the voicing]; played only while the singer holds or rests */
 const RIFF = [ [[2.5,.22,0],[2.75,.22,0],[3.5,.42,1]], [[2.25,.22,0],[2.5,.22,1],[3,.75,2]], [[2.5,.45,1],[3,.22,0],[3.5,.42,1]], [[2.25,.22,0],[2.5,.22,0],[3.25,.22,1],[3.5,.42,2]] ];
 
+/* ---------- how a note is sung (v0.8.0): pitch curves in seconds and cents. chip = the bare tone with a late, fast vibrato; soft = a small scoop (REGGAE) ---------- */
+function ornament(kind, sec, c1){
+  if(kind === "chip") return { raw:1, ...(sec > .3 ? { vib:[26,6.2,.16] } : {}) };
+  if(kind === "soft" && sec > .5) return { bend:c1 < .4 ? [[0,-110],[.10,0]] : [[0,0]], vib:[16,5,.25] };
+  return null;
+}
+
 function arrange2(song, made){
-  const { timeline:tl, response:res } = made, S = song.slots, genre = song.genre_id, bk = tl.waltz ? { ...BOOK[genre], ...BOOK[genre].waltz } : tl.fast ? { ...BOOK[genre], ...FAST[genre] } : BOOK[genre], homeAt = tl.home||0, five = fiveNotes(genre, homeAt), colour = genre === "KAYOKYOKU" ? "major" : S.color.scale_id;
+  const { timeline:tl, response:res } = made, S = song.slots, genre = song.genre_id, bk = tl.waltz ? { ...BOOK[genre], ...BOOK[genre].waltz } : tl.fast ? { ...BOOK[genre], ...FAST[genre] } : BOOK[genre], bk0 = bk, homeAt = tl.home||0, five = fiveNotes(genre, homeAt), colour = PLAIN_COLOUR.includes(genre) ? "major" : S.color.scale_id;
   const rng = core.mulberry32((song.seed ^ 0x5bd1e995) >>> 0), human = core.mulberry32((song.seed ^ 0x2545f491) >>> 0), mrng = core.mulberry32((song.seed ^ 0x3c6ef372) >>> 0);
   const ev = [], act = res.track_activity, jazzy = genre === "JAZZ_FUSION" || genre === "CITY_POP", total = tl.totalBars*4;
   const M = S.motion, swing = clamp((bk.swingBase||0) + (M.style === "swing" ? .15 + M.amount*.45 : 0), 0, .66), unit = genre === "CITY_POP" ? .5 : 1;
@@ -271,30 +314,35 @@ function arrange2(song, made){
   const warp = b => { const f = mod(b,unit)/unit, k = tl.waltz ? 2/3 : .5 + swing/6; return Math.floor(b/unit+1e-9)*unit + unit*(f < .5 ? f/.5*k : k + (f-.5)/.5*(1-k)); };
   const add = (tr, i, n, b, d, v, p, tight, x) => {
     if(b >= total - 1e-6 || n === null || n === undefined) return;
-    const jit = tight ? 0 : (human()*2-1)*loose*bps, w = warp(b), end = warp(b+d);
+    const jit = tight || bk0.four ? 0 : (human()*2-1)*loose*bps, w = warp(b), end = warp(b+d);
     ev.push({ b:Math.max(0, w+jit), d:Math.max(.05, end-w), tr, i, n, v:clamp(v*(1+(human()*2-1)*velVar), .03, 1), p:p||0, ...x });
   };
-  const lead = pick(rng, bk.leads), second = bk.leads.find(x => x !== lead), lowOf = i => i === "tenorsax" ? 55 : i === "altosax" ? 60 : i === "vibes" ? 62 : { accordion:62, violin:64, clarinet:60 }[i] || 64;
+  const lead = pick(rng, bk.leads), second = bk.leads.find(x => x !== lead) || lead, lowOf = i => i === "tenorsax" ? 55 : i === "altosax" ? 60 : i === "vibes" ? 62 : { accordion:62, violin:64, clarinet:60, harmonica:60 }[i] || 64;
   const motifOf = t => tl.motifBySection[tl.sections.findIndex(s=>s.type===t)], mel = tl.gen >= 5 ? makeMelody5(mrng, tl, S, genre, jazzy, lowOf(lead)) : (tl.gen >= 4 ? makeMelody4 : makeMelody)(mrng, motifOf("verse"), motifOf("chorus"), genre);
   const riffQ = pick(mrng, RIFF), riffA = pick(mrng, RIFF.filter(r => r !== riffQ));
   const layout = []; let voicing = null, prevLead = null;
   /* replies of v0.6.0: GOSPEL = the choir calls back in chords, KAYOKYOKU = 合いの手, a short five-note line on the shamisen */
   const shout = [ [[2,.9,0],[3,.9,1]], [[2.5,.45,0],[3,.9,1]], [[2,.45,0],[2.5,.45,0],[3,.9,1]], [[2,.45,1],[2.5,.45,1],[3,.9,0]] ], twang = [ [[2,4],[2.5,3],[3,2],[3.5,0]], [[2.5,2],[2.75,3],[3,4],[3.5,2]], [[2,0],[2.5,2],[3,3],[3.25,2],[3.5,0]], [[2,4],[2.25,4],[2.5,3],[3,2]] ];
-  const mine = bk.answer ? (list => { const q = pick(mrng, list); return [q, pick(mrng, list.filter(x => x !== q))]; })(genre === "GOSPEL" ? shout : twang) : null;
+  const mine = bk.answer ? (list => { const q = pick(mrng, list); return [q, pick(mrng, list.filter(x => x !== q))]; })(FIGURE[genre] || (genre === "GOSPEL" ? shout : twang)) : null;
+  const riddim = bk.bassStyle === "riddim" ? [pick(mrng, RIDDIM), pick(mrng, RIDDIM)] : null, euro = bk.riff ? pick(mrng, EURO) : null;
   const reply = (i, b0, ch, key, dyn, voicing) => {
     if(genre === "GOSPEL") return mine[i].forEach(([b,d,s]) => { const v3 = voicing.slice(-3), up = s ? [v3[1],v3[2],v3[0]+12] : v3; up.forEach((n,j) => add("arp", bk.answer, n, b0+b, d, .52*dyn, [-.4,.1,.4][j], false, { answer:1 })); });
+    if(FIGURE[genre]) return mine[i].forEach(([b,d,s],q) => { const v3 = voicing.slice(-3), up = s ? [v3[1],v3[2],v3[0]+12] : v3; up.forEach((n,j) => add("arp", bk.answer, n, b0+b, d, (genre === "REGGAE" ? .42 : .62)*dyn, [-.4,.1,.4][j], false, { answer:1, echo:genre === "REGGAE" && q === mine[i].length-1 ? 1 : undefined })); });
     const line = []; for(let n=66;n<=86;n++) if(five[0].includes(mod(n-key,12)) && !ch.pcs.includes(mod(n-1,12))) line.push(n);
+
     mine[i].forEach(([b,s]) => add("arp", bk.answer, line[s], b0+b, .24, .85*dyn, .3, false, { answer:1 }));
   };
   const chance = (type, k, i) => core.mulberry32((song.seed ^ (0x6a09e667 + type.length*7919 + (k%8)*131 + i*17)) >>> 0)();   /* same ornament each time the section returns */
 
   tl.sections.forEach((sec, si) => {
-    const e = energyOf(sec), next = tl.sections[si+1], last = !next, chorus = sec.type === "chorus";
+    const bk = bk0.by && bk0.by[sec.type] ? { ...bk0, ...bk0.by[sec.type] } : bk0, riffs = !!bk.riff && ["intro","bridge","outro"].includes(sec.type), dub = bk.echo && (sec.type === "bridge" || sec.type === "verse" && sec.no > 1);
+    const e = riffs && sec.type !== "outro" ? .95 : energyOf(sec), next = tl.sections[si+1], last = !next, chorus = sec.type === "chorus";
     const pr = {}; for(const k in act) pr[k] = act[k]*(.40 + .72*e);
     const tier = pr.drum < .30 ? null : pr.drum < .50 ? "light" : pr.drum < .80 ? "basic" : "full";
     const on = { drum:!!tier, bass:pr.bass > .32, chord:true, pad:pr.pad > .34 || sec.final, arp:pr.chord > .56, hits:chorus && pr.chord > .66 && !!bk.hits && genre !== "CITY_POP",
-      brass:!!bk.answer && (chorus || sec.type === "verse") || genre === "CITY_POP" && (chorus || sec.type === "verse" && sec.no > 1), lead:sec.type === "intro" ? sec.bars >= 4 : chorus || last || sec.solo || pr.lead > .20 };
+      brass:!!bk.answer && (chorus || sec.type === "verse") || genre === "CITY_POP" && (chorus || sec.type === "verse" && sec.no > 1), lead:riffs ? false : sec.type === "intro" ? sec.bars >= 4 : chorus || last || sec.solo || pr.lead > .20 };
     const keyAt = k => sec.pivot && k === sec.bars-1 ? next.keyPc : sec.keyPc, infoAt = k => { const c = chordInfo(sec.chords[k], keyAt(k), S, jazzy); return last && k === sec.bars-1 && !jazzy ? { ...c, pcs:c.basic } : c; };   /* plain last chord, so the tune can land on the key note */
+    if(bk.four) on.pad = on.arp = false;
     layout.push({ type:sec.type, theme:sec.solo ? "solo" : { intro:"hook", verse:"A", pre_chorus:"up", chorus:"B", bridge:"A'", outro:"hook" }[sec.type], tier:tier||"none", lift:sec.lift, layers:Object.keys(on).filter(k=>on[k]) });
 
     let topSoFar = 0, peakAt = 0;
@@ -309,15 +357,16 @@ function arrange2(song, made){
       const drumsIn = on.drum && !final && !(sec.type === "intro" && k < sec.bars/2 && tier === "light");
       if(drumsIn){
         const rows = bk.drums[tier], half = k%8 === 3 && sec.bars > 4, fill = !bk.noFill && tier !== "light" && (lastBar && next || half), fillFrom = !fill ? 16 : lastBar && next.type === "chorus" ? 8 : 12;
-        for(const h in rows) for(let s=0;s<16;s++){ const c = rows[h][s]; if(c === "." || (s >= fillFrom && !["kick","hat","ride"].includes(h))) continue;
-          add("drum", bk.kit, h, b0+s/4, .25, DRUM_MIX[h]*(+c/9)*(.72+.28*e), DRUM_PAN[h], h === "kick"); }
+        for(const h in rows) for(let s=0;s<16;s++){ const c = rows[h][s]; if(c === "." || bk.four && ["snare","kick","hat"].some(q => q !== h && rows[q] && rows[q][s] !== "." && ["snare","kick","hat"].indexOf(q) < ["snare","kick","hat"].indexOf(h)) || (s >= fillFrom && !["kick","hat","ride"].includes(h))) continue;
+          add("drum", bk.kit, h, b0+s/4, .25, DRUM_MIX[h]*(+c/9)*(.72+.28*e), DRUM_PAN[h], h === "kick", bk.echo && h === "rim" && k%4 === 3 && s > 8 || dub && h === "rim" && k%2 ? { echo:1 } : undefined); }
+        if(bk.roll && lastBar && next && next.type === "chorus") for(let s=0;s<16;s++) add("drum", bk.kit, "snare", b0+s/4, .2, .20+.45*s/16, 0, true);
         if(fill && genre !== "AMBIENT" && !bk.noFill){
           const seq = fillFrom === 8 ? ["snare","snare","tom1","tom1","tom2","tom2","tom3","tom3"] : pick(rng,[["snare","tom1","tom2","tom3"],["snare","snare","tom2","tom3"],["snare",null,"snare","snare"]]);
           seq.forEach((h,i) => h && add("drum", bk.kit, h, b0+(fillFrom+i)/4, .25, DRUM_MIX[h]*(.55+.4*i/seq.length)*(half ? .8 : 1), DRUM_PAN[h]));
         }
-        if(!bk.noFill && tier !== "light" && (k === 0 && si > 0 || chorus && k === 8)) add("fx", bk.kit, "crash", b0, 2, DRUM_MIX.crash*(.7+.3*e), DRUM_PAN.crash, true);
+        if(!bk.noFill && !bk.four && tier !== "light" && (k === 0 && si > 0 || chorus && k === 8)) add("fx", bk.kit, "crash", b0, 2, DRUM_MIX.crash*(.7+.3*e), DRUM_PAN.crash, true);
       }
-      if(final && act.drum > .5){ add("drum", bk.kit, "kick", b0, .5, .8, 0, true); if(!bk.noFill) add("fx", bk.kit, "crash", b0, 4, .3, -.3, true); }
+      if(final && act.drum > .5){ add("drum", bk.kit, "kick", b0, .5, .8, 0, true); if(!bk.noFill && !bk.four) add("fx", bk.kit, "crash", b0, 4, .3, -.3, true); }
 
       /* bass */
       const lo = nearest([ch.root], 34, 28, 40), lo5 = nearest([ch.fifth], lo+5, 28, 47), nx = nearest([nextRoot], lo, 28, 43), appr = nx + (nx > lo ? -1 : nx < lo ? 1 : (rng()<.5?-1:2));
@@ -338,6 +387,9 @@ function arrange2(song, made){
         else if(bk.bassStyle === "boogie"){ const m3 = ch.third === 3, W = k%2 ? [12,m3 ? 10 : 9,7,ch.third] : [0,ch.third,7,m3 ? 10 : 9];
           W.forEach((o,i) => { P(i, lo+o, .55, i%2 ? .92 : 1); if(pr.bass > .62) P(i+.5, lo+o, .35, .68); }); }
         else if(bk.bassStyle === "twobeat"){ P(0, lo, .9); P(2, lo5, .9, .92); if(busy){ P(3, lo, .45, .7); P(3.5, appr, .45, .75); } }
+        else if(bk.bassStyle === "gallop") for(let i=0;i<4;i++){ P(i+.25, lo, .2, .8); P(i+.5, lo+12, .2, 1); P(i+.75, lo, .2, .85); }
+        else if(bk.bassStyle === "riddim"){ const t3 = nearest([mod(ch.root+ch.third,12)], lo+4, 28, 48), hi8 = lo+12 > 48 ? lo : lo+12; (busy ? riddim[k%2] : riddim[0]).forEach(([b,w,d]) => P(b, { r:lo, t:t3, f:lo5, o:hi8 }[w], d, b === 0 ? 1.05 : 1)); }
+        else if(bk.bassStyle === "chip"){ const l = lo+12, f5 = l+(ch.fifth === mod(ch.root+7,12) ? 7 : 6); (busy ? [[0,l],[.5,l],[1,l+12],[1.5,l],[2,f5],[2.5,l],[3,l+12],[3.5,f5]] : [[0,l],[1,f5],[2,l],[3,f5]]).forEach(([b,n]) => add("bass", bk.bass, n > 62 ? n-12 : n, b0+b, busy ? .42 : .8, .8, 0, true, { raw:1 })); }
         else if(bk.bassStyle === "waltz") for(let i=0;i<4;i++) P(i, i === 3 && busy && nextCh && nextRoot !== ch.root ? appr : i%2 ? lo5 : lo, .30, i ? .9 : 1);
         else if(bk.bassStyle === "gospel"){ const t3 = nearest([mod(ch.root+ch.third,12)], lo+4, 28, 48);
           (busy ? [[0,lo,.9],[1,lo,.45],[1.5,t3,.4],[2,lo5,.9],[3,nextRoot === ch.root ? t3 : appr-1,.45],[3.5,appr,.42]] : [[0,lo,1.4],[1.5,lo,.4],[2,lo5,1.3],[3.5,appr,.42]]).forEach(([b,n,d]) => P(b, n, d, b%1 ? .82 : 1)); }
@@ -348,7 +400,9 @@ function arrange2(song, made){
       const vv = ch.sus && !final ? voicing.map(n => mod(n,12) === mod(ch.root+4,12) ? n+1 : n) : voicing;
       const C = (list, x) => list.forEach(([b,d,v]) => (b < 2 ? vv : voicing).forEach((n,i) => add("chord", bk.comp, n, b0+b + (bk.comp === "piano" ? 0 : i*.006), d, (v||.8)*dyn*x*(i === 0 ? .9 : 1), -.18+.1*i)));
       const full = pr.chord > .55, soft = pr.chord < .34;
-      if(final) C([[0,3.95,.85]], .70);
+      if(bk.compStyle === "chiparp"){ const up = [...voicing.slice(-3), voicing[voicing.length-3]+12], n = final ? 16 : 32; for(let i=0;i<n;i++) if(full || final || i%16 < (soft ? 6 : 12)) add("chord", bk.comp, up[i%(full ? 4 : 3)]+(chorus ? 12 : 0), b0+i/8, .115, .55*(final ? 1-i/18 : 1), i%2 ? .25 : -.25, true, { raw:1 }); if(final) add("chord", bk.comp, voicing[1], b0+2, 1.5, .5, 0, true, { raw:1 }); }
+      else if(final) C([[0,3.95,.85]], .70);
+      else if(dub && k%4 === 2 && full){ add("chord", bk.comp, voicing[1], b0+.5, .12, .7, .2, false, { echo:1 }); voicing.slice(-2).forEach(n => add("chord", bk.comp, n, b0+.5, .12, .7, .2, false, { echo:1 })); }
       else if(soft) C([[0,3.9,.7]], .62);
       else switch(bk.compStyle){
         case "stabs": C(full ? [[0,.4,.9],[.75,.3,.7],[1.5,.4,.8],[2.5,.4,.8],[3.25,.3,.7]] : [[0,1.4,.8],[1.5,2.3,.7]], .50); break;
@@ -356,6 +410,7 @@ function arrange2(song, made){
         case "city":  C(full ? [[0,.7,.9],[1.5,.4,.7],[2.25,.25,.6],[2.75,.9,.85]] : [[0,1.4,.8],[1.75,2,.75]], .62); break;
         case "jazz":  C(pick(rng, full && !sec.solo ? [[[0,.7,.8],[1.5,.5,.8],[3.5,.5,.7]],[[.5,.5,.8],[2,.8,.8],[3.5,.4,.7]],[[1,.4,.7],[2.5,1.3,.85]]] : [[[0,1.4,.8],[2.5,1.2,.7]],[[.5,2.8,.75]]]), sec.solo ? .50 : .62); break;
         case "piano8": if(full) for(let i=0;i<8;i++) C([[i/2,.46,i%2?.6:.85]], .56); else C([[0,1.9,.85],[2,1.9,.75]], .62); break;
+        case "skank": [.5,1.5,2.5,3.5].forEach((b,i) => voicing.slice(-3).forEach((n,j) => add("chord", bk.comp, n < 57 ? n+12 : n, b0+b+j*.008, .11, (i%2 ? .85 : .75)*dyn, .3, false, k%4 === 3 && i === 3 ? { echo:1 } : undefined))); if(full && !tl.fast) [.75,2.75].forEach(b => voicing.slice(-2).forEach(n => add("chord", bk.comp, n, b0+b, .08, .38*dyn, .3))); break;
         case "chop":  C(full ? [[1,.32,.9],[1.5,.2,.5],[3,.32,.9],[3.5,.2,.5]] : [[1,.36,.85],[3,.36,.8]], .74); break;
         case "boogie":C(full ? [[.5,.25,.6],[1.5,.25,.85],[2.5,.25,.6],[3.5,.25,.85]] : [[1,.3,.85],[3,.3,.8]], .74); break;
         case "shout": C(full ? [[0,.4,.8],[.5,.35,.9],[1.5,.35,.9],[2.5,.35,.9],[3.5,.35,.9]] : [[0,.9,.85],[1.5,.4,.7],[2.5,.9,.8]], .60); break;
@@ -365,7 +420,7 @@ function arrange2(song, made){
       }
 
       /* pad; the last chorus adds its top note an octave up */
-      if(on.pad || final){ const pv = (bk.padGain||1)*.40*(.6+.4*e)*(.75+.35*pr.pad); voicing.slice(-3).forEach((n,i) => add("pad", bk.pad, n < 60 ? n+12 : n, b0, 4.02, pv, [-.5,.05,.5][i], true));
+      if((on.pad || final) && !bk.four){ const pv = (bk.padGain||1)*.40*(.6+.4*e)*(.75+.35*pr.pad); voicing.slice(-3).forEach((n,i) => add("pad", bk.pad, n < 60 ? n+12 : n, b0, 4.02, pv, [-.5,.05,.5][i], true));
         if(sec.final){ const t = voicing[voicing.length-1]+12; add("pad", bk.pad, t > 84 ? t-12 : t, b0, 4.02, pv*.8, .3, true); } }
 
       /* second harmony part */
@@ -380,8 +435,15 @@ function arrange2(song, made){
         else if(bk.arpStyle === "backbeat") [1,3].forEach(b => voicing.slice(-3).forEach(n => add("arp", bk.arp, n < 58 ? n+12 : n, b0+b, .16, g*.42, .45)));
         else if(bk.arpStyle === "counter"){ const inst = bk.arp === lead ? bk.arpAlt : bk.arp, v3 = voicing.slice(-3); (k%2 ? [[0,1.9,1],[2,1.9,0]] : [[0,1.9,2],[2,1.9,1]]).forEach(([b,d,j]) => add("arp", inst, v3[j], b0+b, d, g*.74, .4)); }
         else if(bk.arpStyle === "offbeat") [[1.5,.3],[3.5,.3]].forEach(([b,d])=>voicing.slice(-3).forEach(n=>add("arp", bk.arp, n, b0+b, d, g*(bk.answer ? .58 : .40), .45)));
+        else if(bk.arpStyle === "bubble") [.25,.5,.75].forEach((o,j) => { for(let i=0;i<4;i++) voicing.slice(j === 1 ? -3 : -2).forEach(n => add("arp", bk.arp, j === 1 ? n : n-12 < 48 ? n : n-12, b0+i+o, .14, g*(j === 1 ? .40 : .24), -.35)); });
+        else if(bk.arpStyle === "none"){}
         else for(let i=0;i<4;i++) add("arp", bk.arp, up[(i*2+k)%up.length]+12, b0+i+.5, 1.4, g*.42, i%2?.5:-.5);
       }
+      /* PARAPARA: the riff between the sung parts */
+      if(riffs){ const Q = nearest(ch.basic, 69, 64, 74), lad = []; for(let n=Q-1;n<=92;n++) if(ch.basic.includes(mod(n,12))) lad.push(n);
+        const sc = scaleFor(ch.pcs, key, colour), note = s => { const n = lad[Math.floor(s)]; if(s%1 === 0) return n; for(let q=n+1;q<n+5;q++) if(sc.includes(mod(q,12))) return q; return n; };
+        if(final){ const T = nearest([mod(key+homeAt,12)], 81, 76, 87), u = nearest(ch.basic, T-4, T-7, T-3), l = nearest(ch.basic, u-4, u-7, u-3); [l,u,T].forEach(n => add("lead", bk.riff, n, b0, 1.2, .8, 0, true, { riff:1, role:n === T ? "close" : undefined })); }
+        else euro[k%2].forEach(([b,d,s]) => { const n = note(s); add("lead", bk.riff, n, b0+b, d, .80, 0, true, { riff:1 }); add("lead", bk.riff, n+(n > 80 ? -12 : 12), b0+b, d, .34, .35, true, { riff:1, double:1 }); add("arp", bk.riffLow, n-12, b0+b, d, .50, -.3, true); }); }
       if(on.hits && k%2 === 1 && !lastBar) [[2.5,.4],[3,.35],[3.5,.45]].forEach(([b,d],i)=>voicing.slice(-3).forEach((n,j)=>add("arp", bk.hits, n, b0+b, d, .40*dyn*(i===2?1.1:.9), [-.35,.1,.35][j])));
       /* CITY_POP brass answers in the bars where the melody comes to rest */
       if(bk.answer){ if(on.brass && k%4 === 3 && !final) reply(k%8 === 3 ? 0 : 1, b0, ch, key, dyn, voicing); }
@@ -416,11 +478,12 @@ function arrange2(song, made){
           topSoFar = Math.max(topSoFar, n); prevLead = n;
           /* CHANSON in three: a turn of three quick notes; KAYOKYOKU: a short grace note from above */
           const near = up => { for(let q=1;q<=4;q++){ const x = n+(up ? q : -q); if((five ? five[0].includes(mod(x-key,12)) : scale.includes(mod(x,12))) && !rub(mod(x,12))) return x; } return null; };
-          const turn = tl.waltz && d >= 1 && b%1 === 0 && !role && chance(sec.type, k, i) < .40 ? near(!chorus) : null, grace = bk.plainLead && d >= 1.5 && !role && chance(sec.type, k, i) < .40 ? near(!chorus) : null;
+          const turn = tl.waltz && d >= 1 && b%1 === 0 && !role && chance(sec.type, k, i) < .40 ? near(!chorus) : null, grace = bk.plainLead && !bk.orn && d >= 1.5 && !role && chance(sec.type, k, i) < .40 ? near(!chorus) : null;
           if(turn !== null){ add("lead", inst, n, b0+b, .24, level); add("lead", inst, turn, b0+b+.25, .24, level*.86); add("lead", inst, n, b0+b+.5, (d-.5)*.94, level*.94); return; }
           if(grace !== null){ add("lead", inst, grace, b0+b, .11, level*.8); add("lead", inst, n, b0+b+.12, (d-.12)*.94, level); return; }
+          const sung2 = ornament(bk.orn, d/bps, chance(sec.type, k, i));
           if(bk.choir && chorus) add("lead", "choir", n, b0+b, d*.94, level*.55, -.32, false, { double:1 });
-          add("lead", inst, n, b0+b, d*.94, level*(b%1 ? .88 : 1)*(role === "peak" ? 1.12 : 1), 0, false, role ? { role } : undefined);
+          add("lead", inst, n, b0+b, d*.94, level*(b%1 ? .88 : 1)*(role === "peak" ? 1.12 : 1), 0, false, role || sung2 ? { ...(role ? { role } : {}), ...sung2 } : undefined);
           if(chorus && !bk.plainLead && (sec.final || pr.lead > .62) && d >= .5){ const h = nearest(basic, n-4, L-9, n-3); if(h) add("lead", bk.choir ? "choir" : inst, h, b0+b, d*.9, .34*dyn, .35); }
         });
         /* pick-up into the chorus */
@@ -451,7 +514,7 @@ function arrange2(song, made){
   const r0 = total-8, amt = .16*SLOWING[genre], T = b => { if(b <= r0) return b; const x = b-r0; return r0 + (x <= 4 ? x + amt*x*x/4 : 4+4*amt + (x-4)*(1+2*amt)); };
   if(amt) for(const x of ev){ const end = T(x.b+x.d); x.b = T(x.b); x.d = end-x.b; }
   ev.sort((x,y) => x.b - y.b || (x.tr < y.tr ? -1 : 1));
-  return { events:ev, layout, bpm:tl.bpm, beats:T(total), slowFrom:r0, slow:amt, instruments:[...new Set(ev.map(x=>x.i))], room:bk.room, gain:(bk.gain||1)*(genre === "ANIME" ? .78 : 1), drumGain:bk.drumGain||1, lead, duck:DUCK[genre]||0, voiceWet:tl.voiceEvents.length ? S.voice.wet : 0 };
+  return { events:ev, layout, bpm:tl.bpm, beats:T(total), slowFrom:r0, slow:amt, instruments:[...new Set(ev.map(x=>x.i))], room:bk.room, gain:(bk.gain||1)*(genre === "ANIME" ? .78 : 1), drumGain:bk.drumGain||1, lead, duck:DUCK[genre]||0, ...(bk.mix ? { mix:bk.mix } : {}), ...(bk.echo ? { echo:bk.echo } : {}), voiceWet:tl.voiceEvents.length ? S.voice.wet : 0 };
 }
 const arrange = (song, made) => made.timeline.gen >= 2 ? arrange2(song, made) : V1.arrange(song, made);
 const API = { ...V1, BOOK, arrange };

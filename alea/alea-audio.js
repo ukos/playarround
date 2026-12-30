@@ -5,7 +5,7 @@
 const BASE = "assets/inst/", BANK = root.ALEA_BANK, SPRITES = new Map();   /* instrument -> decoded sprite + offset */
 const LEVEL = { drum:1.0, bass:.47, chord:.40, pad:.30, arp:.95, lead:1.12, fx:.80, voice:.34 };
 const SEND  = { drum:.10, bass:.02, chord:.20, pad:.34, arp:.26, lead:.28, fx:.30, voice:.60 };
-const ROOM = { plate:[1.8,.9], studio:[1.1,.75], hall:[2.2,.9], cathedral:[3.6,1.25] };      /* seconds, wet */
+const ROOM = { plate:[1.8,.9], studio:[1.1,.75], hall:[2.2,.9], cathedral:[3.6,1.25], chip:[.5,.12], dub:[1.6,.7] };      /* seconds, wet */
 const RELEASE = { piano:.25, rhodes:.18, ep:.18, harp:.6, vibes:.5, crystal:.5, strings:.35, synstr:.35, warmpad:.6, choir:.5, ooh:.5, upright:.10, fretless:.15 };
 
 /* ---------- bank ---------- */
@@ -87,13 +87,16 @@ function buildGraph(ctx, dest, plan, dsp, grit){
     for(const k of ["chord","pad"]){ chain(bus[k], F("highpass",300,.6), G(.38), pl, harm.inp); chain(bus[k], F("highpass",300,.6), d); } chain(d, G(.38), pr2, harm.inp); }   /* width */
   bus.lead = G(LEVEL.lead); chain(bus.lead, F("highpass",200,.6), F("peaking",2600,.8,2), leadRack.inp);
   { const d = ctx.createDelay(2), fb = G(.25); d.delayTime.value = Math.min(1.9, spb*.75); chain(bus.lead, G(.13), d, F("lowpass",3500,.5), mix); d.connect(fb); fb.connect(d); }   /* house echo, NONO BGM template */
+  /* dub echo (REGGAE): notes marked echo are thrown into a long, darkening repeat */
+  if(plan.echo){ const inp = bus.echo = G(plan.echo), d = ctx.createDelay(2), fb = G(.58); d.delayTime.value = Math.min(1.9, spb*.75); chain(inp, F("highpass",380,.5), d, F("lowpass",2300,.5), mix); chain(d, F("lowpass",2100,.4), fb, d); d.connect(revIn); }
+  for(const k in plan.mix||{}) if(bus[k]) bus[k].gain.value *= plan.mix[k];
   bus.fx = G(LEVEL.fx); bus.fx.connect(mix);
   /* VOICE bus (spec 5.4): low cut + gentle high cut, then sends tied to GRIT and wet */
   const vw = plan.voiceWet || 0; bus.voice = G(LEVEL.voice); const vEq = chain(bus.voice, F("highpass",300,.7), F("lowpass",6500,.5), F("peaking",2600,.9,-3)), vSat = shaper(x => Math.tanh(x*(1+4*grit))/Math.tanh(1+4*grit));
   vEq.connect(vSat); vSat.connect(mix);
   if(vw > 0){ const d = ctx.createDelay(2), fb = G(.2+.25*vw); d.delayTime.value = Math.min(1.9, spb*.75); chain(vSat, G((.15+.35*grit)*vw), d, mix); d.connect(fb); fb.connect(d);
     const c = ctx.createDelay(.1); c.delayTime.value = .017; lfo(.5, .003, c.delayTime); chain(vSat, c, G((.2+.4*grit)*vw), mix); }
-  for(const k in bus){ const s = G(k === "voice" ? SEND.voice*(.5+vw) : SEND[k]); bus[k].connect(s); s.connect(revIn); }
+  for(const k in bus){ if(k === "echo") continue; const s = G(k === "voice" ? SEND.voice*(.5+vw) : SEND[k]); bus[k].connect(s); s.connect(revIn); }
   lfos.forEach(o => o.start());
   return { bus, out, duck:duck && duck.gain, depth:plan.duck||0, stop(){ lfos.forEach(o => { try{ o.stop(); }catch(e){} }); out.disconnect(); } };
 }
@@ -105,16 +108,21 @@ function playEvent(ctx, graph, sprites, e, when, spb){
   else { clip = inst.notes.reduce((a,b) => Math.abs(b[0]-e.n) < Math.abs(a[0]-e.n) ? b : a); rate = Math.pow(2, (e.n-clip[0])/12); }
   const max = clip[2]/rate, hold = inst.hits ? max : Math.min(max, e.d*spb), rel = inst.hits ? .01 : Math.min(RELEASE[e.i] || .08, Math.max(.02, max-hold+.02));
   const src = ctx.createBufferSource(), g = ctx.createGain(), pan = ctx.createStereoPanner(); src.buffer = sp.buffer; src.playbackRate.value = rate;
+  /* singing: e.bend = [[second, cents] ...], e.vib = [cents, Hz, starts at second]. The speed of the sample follows one curve, which every browser can do */
+  if(e.bend || e.vib){ const len = hold+rel, n = Math.max(8, Math.ceil(len*120)), c = new Float32Array(n), B = e.bend || [[0,0]], [vd,vr,vs] = e.vib || [0,1,0]; let j = 0;
+    for(let i=0;i<n;i++){ const t = i/(n-1)*len; while(j < B.length-1 && t >= B[j+1][0]) j++; const p = B[j], q = B[j+1], x = !q || t < p[0] ? 0 : (t-p[0])/(q[0]-p[0]); let ct = p[1] + (q ? (q[1]-p[1])*x*x*(3-2*x) : 0);
+      if(t > vs) ct += vd*Math.min(1, (t-vs)/.35)*Math.sin(2*Math.PI*vr*(t-vs)); c[i] = rate*Math.pow(2, ct/1200); }
+    src.playbackRate.setValueCurveAtTime(c, when, len); }
   const peak = e.v*e.v*.45 + e.v*.55;
   let head = src;
-  if(e.tr === "lead" || e.tr === "bass" || e.tr === "chord"){ const f = ctx.createBiquadFilter(); f.type = "lowpass"; f.frequency.value = (e.tr === "bass" ? 1500 : 3000) + 9000*e.v*e.v; f.Q.value = .4; src.connect(f); head = f; }   /* softer = darker */
+  if(!e.raw && (e.tr === "lead" || e.tr === "bass" || e.tr === "chord")){ const f = ctx.createBiquadFilter(); f.type = "lowpass"; f.frequency.value = (e.tr === "bass" ? 1500 : 3000) + 9000*e.v*e.v; f.Q.value = .4; src.connect(f); head = f; }   /* softer = darker */
   if(e.vt === "radio"){ const f = ctx.createBiquadFilter(); f.type = "bandpass"; f.frequency.value = 1500; f.Q.value = 1.8; head.connect(f); head = f; }
   if(e.vt === "call"){ src.detune && src.detune.setValueAtTime(-180, when); src.detune && src.detune.linearRampToValueAtTime(0, when+.14); }
   const boost = e.vt === "radio" ? 1.5 : 1;
-  g.gain.setValueAtTime(peak*boost, when); g.gain.setValueAtTime(peak*boost, when+hold); g.gain.linearRampToValueAtTime(0, when+hold+rel);
-  pan.pan.value = e.p; head.connect(g); g.connect(pan); pan.connect(graph.bus[e.tr]);
+  if(e.atk){ g.gain.setValueAtTime(0, when); g.gain.linearRampToValueAtTime(peak*boost, when+Math.min(e.atk, hold*.6)); } else g.gain.setValueAtTime(peak*boost, when); g.gain.setValueAtTime(peak*boost, when+hold); g.gain.linearRampToValueAtTime(0, when+hold+rel);
+  pan.pan.value = e.p; head.connect(g); g.connect(pan); pan.connect(graph.bus[e.tr]); if(e.echo && graph.bus.echo) pan.connect(graph.bus.echo);
   if(graph.duck && e.n === "kick"){ graph.duck.setTargetAtTime(1-graph.depth*e.v, when, .006); graph.duck.setTargetAtTime(1, when+.05, spb*.22); }
-  src.start(when, clip[1]+sp.shift, Math.min(clip[2], (hold+rel+.02)*rate)); src.stop(when+hold+rel+.05);
+  src.start(when, clip[1]+sp.shift, Math.min(clip[2], (hold+rel+.02)*rate*(e.bend ? 1.03 : 1))); src.stop(when+hold+rel+.05);
 }
 const lengthOf = plan => plan.beats*60/plan.bpm;
 

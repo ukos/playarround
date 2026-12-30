@@ -28,9 +28,14 @@ const GENRES = {
      waltz = share of slow songs in three: each beat of the bar is then one waltz bar, so the 4-beat grid stays */
   KAYOKYOKU: { label:"KAYOKYOKU", bpm:[72,116], fast:[136,172],  keys:[0,5,7],  progBias:{prog_andalusia:1.4,prog_minor251:1.4,prog_komuro:1.2}, since:5, minor:.70, waltz:0 },
   GOSPEL:    { label:"GOSPEL",    bpm:[76,128], fast:[136,172],  keys:[5,10,8], progBias:{prog_50s:1.4,prog_cliche:1.4,prog_secdom:1.3}, since:5, minor:0, waltz:0, end:[["IV","F"],["I","C"]] },
-  CHANSON:   { label:"CHANSON",   bpm:[56,84],   keys:[0,5,7],  progBias:{prog_minor251:1.4,prog_1625:1.3,prog_andalusia:1.3}, since:5, minor:.50, waltz:.85 }
+  CHANSON:   { label:"CHANSON",   bpm:[56,84],   keys:[0,5,7],  progBias:{prog_minor251:1.4,prog_1625:1.3,prog_andalusia:1.3}, since:5, minor:.50, waltz:.85 },
+  /* v0.8.0. progs = the genre draws from this list only; form = own section plan; they are appended after the nine of before */
+  PARAPARA:  { label:"PARAPARA",  bpm:[146,162], keys:[0,2,10,5], progBias:{prog_euro:1.8,prog_oudou:1.3,prog_komuro:1.3}, since:5, minor:1, waltz:0, progs:["prog_euro","prog_oudou","prog_komuro","prog_andalusia","prog_euro_long","prog_minor_plain"],
+    form:[["intro",8],["verse",8],["pre_chorus",4],["chorus",8],["bridge",8],["verse",8],["pre_chorus",4],["chorus",16],["outro",8]] },
+  REGGAE:    { label:"REGGAE",    bpm:[68,92],   fast:[136,168], keys:[7,9,0,2], progBias:{prog_onedrop:1.6,prog_reggae_three:1.5}, since:5, minor:.35, waltz:0, progs:["prog_onedrop","prog_reggae_three","prog_reggae_ii","prog_steppers","prog_poppunk","prog_50s"] },
+  CHIPTUNE:  { label:"CHIPTUNE",  bpm:[120,170], keys:[0,2,7,9], progBias:{prog_euro:1.4,prog_canon:1.4}, since:5, minor:.45, waltz:0, progs:["prog_euro","prog_canon","prog_oudou","prog_poppunk","prog_andalusia","prog_quest","prog_komuro"] }
 };
-const MINOR_LOOPS = ["prog_komuro","prog_andalusia","prog_minor251","prog_marusa"];
+const MINOR_LOOPS = ["prog_komuro","prog_andalusia","prog_minor251","prog_marusa","prog_euro","prog_euro_long","prog_minor_plain","prog_steppers"];
 const SCALES = [
   { id:"major",  label:"Major / Ionian",  intervals:[0,2,4,5,7,9,11] },
   { id:"dorian", label:"Minor / Dorian",  intervals:[0,2,3,5,7,9,10] },
@@ -60,8 +65,18 @@ const PROGRESSIONS = [
   { id:"prog_andalusia", name:"アンダルシア進行",       tags:["modal"],             chords:[["VIm","Am"],["V","G"],["IV","F"],["III7","E7"]] },
   { id:"prog_secdom",    name:"セカンダリードミナント進行", tags:["modal","suspended"], chords:[["I","C"],["III7","E7"],["VIm","Am"],["IV","F"]] },
   { id:"prog_cliche",    name:"クリシェ進行",           tags:["suspended"],         chords:[["I","C"],["IM7","CM7"],["I7","C7"],["IV","F"]] },
-  { id:"prog_minor251",  name:"マイナー251進行",        tags:["modal"],             chords:[["IIm7","Dm7"],["V7","G7"],["VIm","Am"]] }
+  { id:"prog_minor251",  name:"マイナー251進行",        tags:["modal"],             chords:[["IIm7","Dm7"],["V7","G7"],["VIm","Am"]] },
+  /* v0.8.0, only for the genres that list them in progs */
+  { id:"prog_minor_plain",name:"短調の三和音進行",   tags:["modal"],  chords:[["VIm","Am"],["VIm","Am"],["IIm","Dm"],["III7","E7"]] },
+  { id:"prog_euro",       name:"ユーロビート進行",   tags:["modal"],  chords:[["VIm","Am"],["IV","F"],["V","G"],["VIm","Am"]] },
+  { id:"prog_euro_long",  name:"ユーロビート哀愁進行",tags:["modal"], chords:[["IV","F"],["V","G"],["III7","E7"],["VIm","Am"]] },
+  { id:"prog_onedrop",    name:"ワンドロップ進行",   tags:["stable"], chords:[["I","C"],["IV","F"]] },
+  { id:"prog_reggae_three",name:"レゲエ三和音進行",  tags:["stable"], chords:[["I","C"],["V","G"],["IV","F"],["IV","F"]] },
+  { id:"prog_reggae_ii",  name:"レゲエ2番進行",      tags:["stable"], chords:[["I","C"],["IIm","Dm"]] },
+  { id:"prog_steppers",   name:"ステッパー進行",     tags:["modal"],  chords:[["VIm","Am"],["IIm","Dm"]] },
+  { id:"prog_quest",      name:"冒険進行",           tags:["modal"],  chords:[["I","C"],["bVII","A#"],["IV","F"],["I","C"]] }
 ];
+const poolOf = g => g.progs ? PROGRESSIONS.filter(p => g.progs.includes(p.id)) : PROGRESSIONS.slice(0, 12);
 
 /* ---------- weight cartridge (JSON, auditable) ---------- */
 const CARTRIDGE = {
@@ -215,9 +230,9 @@ function buildTimeline(req, res, prevMeta, gen){
   const sections = []; let bar = 0; const usedProgs = [];
   for(const [type, bars] of sectionsDef){
     const progWeight = p => (Math.max(...p.tags.map(tagWeight)) + 0.15) * (g.progBias[p.id] || 1);
-    let prog = weightedPick(rng, PROGRESSIONS, progWeight);
+    let prog = weightedPick(rng, poolOf(g), progWeight);
     if(faceShift && prevMeta && prevMeta.progBySection && prevMeta.progBySection[type] === prog.id){
-      const alt = PROGRESSIONS.filter(p=>p.id!==prog.id);
+      const alt = poolOf(g).filter(p=>p.id!==prog.id);
       prog = weightedPick(rng, alt, progWeight);
     }
     usedProgs.push(prog.id);
@@ -270,7 +285,7 @@ const FORMS2 = {
   fast:{ form_16_simple:[I4,V8,P4,C8,B8,C8,O4], form_24_standard:[I4,V8,P4,C8,V8,P4,C8,B8,C8,O4], form_32_extended:[I4,V8,P4,C8,V8,P4,C8,B8,["chorus",16],O4] }
 };
 const CHORUS_LEAN = { prog_komuro:3.2, prog_oudou:3.2 };
-const LIFT_PROB = { SYNTHWAVE:.70, RETROWAVE:.60, CITY_POP:.75, ANIME:.90, AMBIENT:.20, JAZZ_FUSION:.40, KAYOKYOKU:.35, GOSPEL:.95, CHANSON:.50 };
+const LIFT_PROB = { SYNTHWAVE:.70, RETROWAVE:.60, CITY_POP:.75, ANIME:.90, AMBIENT:.20, JAZZ_FUSION:.40, KAYOKYOKU:.35, GOSPEL:.95, CHANSON:.50, PARAPARA:.60, REGGAE:.10, CHIPTUNE:.35 };
 const SOLO_GENRES = ["JAZZ_FUSION"];
 /* generation 3 (v0.3.1): progressions are spread evenly from the intro on. Genre and COLOR only nudge the draw,
    and no two sections of a song share a progression (the outro still looks back at the chorus). */
@@ -278,7 +293,7 @@ function spreadProgs(rng, def, g, tagWeight, avoid, home){
   const out = {}, used = new Set();
   for(const type of ["chorus","intro","verse","pre_chorus","bridge"]){
     const bars = (def.find(x=>x[0]===type) || [0,8])[1];
-    const prog = weightedPick(rng, PROGRESSIONS.filter(p => !used.has(p.id) && p.id !== avoid[type]),
+    const prog = weightedPick(rng, poolOf(g).filter(p => !used.has(p.id) && p.id !== avoid[type]),
       p => Math.pow((Math.max(...p.tags.map(tagWeight)) + 0.5) * (g.progBias[p.id] || 1), 0.5) * (p.chords.length > bars ? 0.7 : 1) * (home && MINOR_LOOPS.includes(p.id) ? 3 : 1));
     out[type] = prog; used.add(prog.id);
   }
@@ -292,7 +307,7 @@ function buildTimeline2(req, res, prevMeta, gen){
   const scale = SCALES.find(x=>x.id===s.color.scale_id) || SCALES[0];
   const formId = weightedPick(rng, Object.keys(res.form_probs), k=>res.form_probs[k]);
   const solo = SOLO_GENRES.includes(req.genre_id);
-  const def = FORMS2[bpm < 92 ? "slow" : bpm < 130 ? "mid" : "fast"][formId].map(([t,n]) => t === "bridge" && solo ? [t,8] : [t,n]);
+  const def = (g.form || FORMS2[bpm < 92 ? "slow" : bpm < 130 ? "mid" : "fast"][formId]).map(([t,n]) => t === "bridge" && solo ? [t,8] : [t,n]);
   const tagWeight = t => t==="stable" ? res.harmony_weights.diatonic_stable : t==="modal" ? res.harmony_weights.modal_interchange : res.harmony_weights.suspended_tension;
   /* genres of v0.6.0: own draws from an own generator, so the first six genres are untouched */
   const frng = mulberry32((req.seed ^ 0x2b7e1516) >>> 0), home = g.since && frng() < g.minor ? 9 : 0, waltz = !!g.since && frng() < g.waltz && bpm <= 78;
@@ -301,10 +316,10 @@ function buildTimeline2(req, res, prevMeta, gen){
   for(const type of SECTION_KEYS){
     const bars = (def.find(x=>x[0]===type) || [0,8])[1];
     const w = p => (Math.max(...p.tags.map(tagWeight)) + 0.15) * (g.progBias[p.id] || 1) * (type === "chorus" ? CHORUS_LEAN[p.id] || 1 : 1) * (p.chords.length > bars ? 0.25 : 1);
-    const pool = faceShift && prevMeta.progBySection && prevMeta.progBySection[type] ? PROGRESSIONS.filter(p => p.id !== prevMeta.progBySection[type]) : PROGRESSIONS;
+    const pool = faceShift && prevMeta.progBySection && prevMeta.progBySection[type] ? poolOf(g).filter(p => p.id !== prevMeta.progBySection[type]) : poolOf(g);
     let prog = weightedPick(rng, pool, w);
     /* verse and chorus on the same loop would hide the chorus: draw the verse again once */
-    if(type === "chorus" && progOf.verse === prog){ const alt = pool.filter(p => p !== prog); if(faceShift || rng() < .5) prog = weightedPick(rng, alt, w); else { const vp = prevMeta && faceShift ? pool : PROGRESSIONS; progOf.verse = weightedPick(rng, vp.filter(p => p !== prog), p => (Math.max(...p.tags.map(tagWeight)) + 0.15) * (g.progBias[p.id] || 1)); } }
+    if(type === "chorus" && progOf.verse === prog){ const alt = pool.filter(p => p !== prog); if(faceShift || rng() < .5) prog = weightedPick(rng, alt, w); else { const vp = prevMeta && faceShift ? pool : poolOf(g); progOf.verse = weightedPick(rng, vp.filter(p => p !== prog), p => (Math.max(...p.tags.map(tagWeight)) + 0.15) * (g.progBias[p.id] || 1)); } }
     progOf[type] = prog;
     motifOf[type] = weightedPick(rng, Object.keys(res.motif_weights), k=>res.motif_weights[k] + (faceShift && k==="cell_syncopated" ? 0.2 : 0));
   }
