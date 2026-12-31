@@ -1,0 +1,929 @@
+{
+ "meta": {
+  "id": "alice",
+  "title": "不思議の国のアリス ―名前のない裁判―",
+  "original": "Lewis Carroll, Alice’s Adventures in Wonderland（原著・著作権消滅）",
+  "adaptation": "free",
+  "format": "v3",
+  "minutes": 22,
+  "synopsis": "白うさぎを追って穴に落ちたアリスは、理屈がさかさまの国をめぐり、最後は判決が先に出る裁判に立たされる。観客は、アリスがどう言い返すかを選ぶ。",
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "アリス",
+   "actor": "yui",
+   "costume": "default"
+  },
+  {
+   "role": "白うさぎ",
+   "actor": "shiro",
+   "costume": "default"
+  },
+  {
+   "role": "チェシャ猫",
+   "actor": "yoru",
+   "costume": "default"
+  },
+  {
+   "role": "帽子屋",
+   "actor": "tanurio",
+   "costume": "default"
+  },
+  {
+   "role": "ハートの女王",
+   "actor": "mei",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "rabbit_hole": "bg/rabbit_hole-2048x1152.webp",
+  "doors": "bg/doors-2048x1152.webp",
+  "teaparty": "bg/teaparty-2048x1152.webp",
+  "croquet": "bg/croquet-2048x1152.webp",
+  "trial": "bg/trial-2048x1152.webp",
+  "awakening": "bg/awakening-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "夏の午後、川辺の土手で、退屈していた女の子がいました。名前はアリス。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "そこへ、チョッキを着て懐中時計を持った白うさぎが、大慌てで走っていきます。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "ルイス・キャロルの『不思議の国のアリス』。大きくなったり、小さくなったり、理屈がさかさまの国です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "最後は、なぜか裁判になります。被告は誰で、何の罪なのか。どうぞお楽しみに。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "rabbit_hole",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "rabbit_hole"
+  },
+  {
+   "op": "nar",
+   "text": "川辺の土手。姉さんの読む本には、絵も会話もない。アリスは、あくびをかみ殺している。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "絵も会話もない本なんて、何の役に立つのかしら。ひなぎくの花輪でも作ろうかな。"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "大変だ、大変だ！　遅刻しちゃう！　公爵夫人がかんかんだ！",
+   "eyes": "surprise",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "うさぎが、しゃべった……。それに、チョッキのポケットから、時計を出した！",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "耳もひげも、もうおしまいだ！"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "待って！　どこへ行くの？　……生け垣の下の、うさぎ穴に飛び込んだ。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "私も行っちゃえ。後のことは、あとで考えればいいわ。"
+  },
+  {
+   "op": "nar",
+   "text": "アリスが穴に飛び込むと、穴は井戸のように深く、どこまでもゆっくり落ちていった。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "戸棚、本棚、地図、絵。壁を通り過ぎていく。……ずいぶん長く落ちるのね。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "このまま地球の反対側まで落ちたら、逆立ちして歩く人たちに会えるかしら。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "猫のダイナは、今夜のミルクをもらえたかしら。コウモリって、猫は食べるのかしら。",
+   "eyes": "closed"
+  },
+  {
+   "op": "nar",
+   "text": "どすん。アリスは、枯れ葉の山の上に着地した。けがひとつなかった。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "bg",
+   "src": "doors",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "doors"
+  },
+  {
+   "op": "nar",
+   "text": "長い廊下。両側に扉がずらりと並んでいるが、どれも鍵がかかっている。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "ガラスのテーブルの上に、小さな金の鍵。……でも、どの扉にも合わない。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "カーテンの陰に、小さな扉。鍵が合った！　向こうに、すてきな庭が見える。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "でも、頭も通らない。望遠鏡みたいに、ちぢめたらいいのに。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "nar",
+   "text": "テーブルに、「わたしをのんで」と書かれた小瓶が置かれていた。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "毒じゃないかどうか、ちゃんと確かめなきゃ。……毒って書いてない。飲んじゃえ。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "縮んだ！　ろうそくの火が消えるみたいに、どんどん小さく。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "しまった。鍵をテーブルの上に置いたまま。今度は、テーブルの脚がのぼれない。"
+  },
+  {
+   "op": "nar",
+   "text": "テーブルの下に、「わたしをたべて」と書かれた小さなケーキがあった。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "ケーキで大きくなるのか、小さくなるのか。どっちでも、扉か鍵のどちらかには届くわ。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "大きくなった！　天井に頭がつかえる！　足が、遠すぎて見えない！",
+   "eyes": "surprise",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "さよなら、私の足。靴下は、自分で履いてね。……もう、泣いちゃう。",
+   "eyes": "crying"
+  },
+  {
+   "op": "nar",
+   "text": "アリスの大粒の涙が、廊下に池を作った。白うさぎが、扇と手袋を持って通りかかった。"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "メアリー・アン！　何をしてる、扇と手袋を取ってこい！"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "私はメアリー・アンじゃないわ。……でも、私は誰なのかしら。今朝起きたときは、アリスだった気がするけど。"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "扇であおいでいたら、また縮んだ。自分の涙の池で、泳ぐはめになるなんて。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "池の中には、ねずみも、アヒルも、ドードー鳥も泳いでる。皆、私の涙で、びしょ濡れ。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "あんなに泣かなきゃよかった。泣きすぎると、自分の涙で溺れるって、本当なのね。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "九九を言ってみよう。四五の十二、四六の十三……。だめだわ、頭の中まで、さかさまになってる。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "bg",
+   "src": "teaparty",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "teaparty"
+  },
+  {
+   "op": "nar",
+   "text": "森の中のテーブル。帽子屋と三月うさぎとヤマネが、果てしないお茶会を開いている。"
+  },
+  {
+   "op": "show",
+   "actor": "tanurio",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "席はない！　席はない！"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "たくさん空いてるじゃない。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "ワインをどうぞ。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "どこにもワインなんて見当たらないけど。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "そうだ、ない。ないものを勧めるのは、失礼だったかな。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "招かれてもいないのに座るのも、失礼だったかもね。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "問題だ。カラスと書き物机は、どこが似ている？"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "なぞなぞね。分かる気がする。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "分かる気がするというのは、答えを知っているということか？"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "そう。言ったことの意味を、ちゃんと分かってる。同じことでしょう。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "全然違う。「食べるものが見える」と「見えるものを食べる」が、同じだと言うのかね。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……じゃあ、答えは何？"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "さっぱり分からん。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "答えのないなぞなぞで、時間を無駄にしないで。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "時間なら、もう喧嘩してしまった。それ以来、ずっと六時。お茶の時間のまま、止まっている。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "だから、片づける暇もない。カップが汚れたら、隣の席へずれる。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "一周して、最初の席に戻ったら、どうするの。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "話題を変えよう。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "このヤマネ、さっきから、ずっと眠ってる。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "起こしてやろう。ほら、ポットに頭を突っ込め。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "こんな失礼なお茶会、二度と来るもんですか。",
+   "eyes": "anger"
+  },
+  {
+   "op": "hide",
+   "actor": "tanurio"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "show",
+   "actor": "yoru",
+   "pos": "center"
+  },
+  {
+   "op": "nar",
+   "text": "木の枝の上に、にやにや笑いが浮かんでいた。少しずつ、猫の体が現れてくる。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "やあ、迷子のお嬢さん。どこへ行きたいのかな。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "ここから、どっちへ行けばいいか、教えてくれる？"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "それは、どこへ行きたいかによるね。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "どこでもいいの。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "なら、どっちへ行っても同じさ。歩き続ければ、どこかには着く。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "この辺には、どんな人が住んでいるの。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "あっちには帽子屋、こっちには三月うさぎ。どっちを訪ねても、頭がおかしい。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "頭のおかしい人のところへなんて、行きたくない。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "しかたないさ。ここでは、皆おかしい。僕も、君もね。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "どうして私が、おかしいって分かるの。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "でなけりゃ、ここに来るはずがない。"
+  },
+  {
+   "op": "nar",
+   "text": "猫は、しっぽの先から消えていき、最後に、にやにや笑いだけが、しばらく枝に残った。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "笑いのない猫は見たことあるけど、猫のない笑いなんて、初めて。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "この国の人たちは、意地悪じゃないのに、話がちっとも通じない。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "yoru"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "bg",
+   "src": "croquet",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "croquet"
+  },
+  {
+   "op": "nar",
+   "text": "ハートの女王の庭。あの小さな扉の向こうに見えた、すてきな庭だ。"
+  },
+  {
+   "op": "nar",
+   "text": "白いバラを、トランプの兵隊たちが、慌てて赤いペンキで塗っている。"
+  },
+  {
+   "op": "show",
+   "actor": "mei",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "mei",
+   "text": "首をはねよ！　白いバラを植えたのは誰じゃ！　首をはねよ！",
+   "eyes": "anger",
+   "mouth": "open"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "こんにちは、女王さま。"
+  },
+  {
+   "op": "say",
+   "actor": "mei",
+   "text": "お前は誰じゃ。クロッケーはできるか。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "たぶん、できます。"
+  },
+  {
+   "op": "nar",
+   "text": "木槌はフラミンゴ、ボールはハリネズミ、門はトランプの兵隊。皆が順番も守らず、勝手に打ち始めた。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "フラミンゴの首が、くるっと曲がって、私の顔を見るの。ハリネズミは、勝手に歩いて逃げちゃうし。"
+  },
+  {
+   "op": "say",
+   "actor": "mei",
+   "text": "お前の番ではない！　首をはねよ！",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "この国では、誰も本当に首をはねられていないみたい。王さまが、こっそり許しているんだわ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "女王さま、裁判の時間でございます！　ハートのジャックが、タルトを盗みました！"
+  },
+  {
+   "op": "say",
+   "actor": "mei",
+   "text": "裁判じゃ！　皆、来るがよい！",
+   "eyes": "joy"
+  },
+  {
+   "op": "hide",
+   "actor": "mei"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "bg",
+   "src": "trial",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "trial"
+  },
+  {
+   "op": "nar",
+   "text": "法廷。王と女王が玉座に座り、陪審員の動物たちが石板に何かを書いている。"
+  },
+  {
+   "op": "show",
+   "actor": "mei",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "訴え状を読み上げます。ハートの女王が、夏の日に、タルトを作った。ハートのジャックが、それを盗んで逃げた。"
+  },
+  {
+   "op": "say",
+   "actor": "mei",
+   "text": "判決を下せ！"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "女王さま、その前に、証拠調べを。"
+  },
+  {
+   "op": "nar",
+   "text": "帽子屋が、ティーカップとパンを持ったまま、証人として呼ばれた。白うさぎは、証人台を空けて脇へ下がった。"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "show",
+   "actor": "tanurio",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "お茶を飲み始めたばかりで……時間とは喧嘩中で……。"
+  },
+  {
+   "op": "say",
+   "actor": "mei",
+   "text": "震えるのをやめよ。でないと、首をはねるぞ。",
+   "eyes": "anger"
+  },
+  {
+   "op": "hide",
+   "actor": "tanurio"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "center"
+  },
+  {
+   "op": "nar",
+   "text": "アリスは、自分の体が、また少しずつ大きくなっているのに気づいた。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "次の証人、アリス！"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "私、何も知らないわ。"
+  },
+  {
+   "op": "say",
+   "actor": "mei",
+   "text": "何も、まったく、知らぬのか。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "何も、まったく。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "これは重要な証言だ。……いや、重要でない、と言うべきか。"
+  },
+  {
+   "op": "nar",
+   "text": "白うさぎは、新しい証拠の手紙を読み上げた。宛名も署名もない、意味の分からない詩だった。"
+  },
+  {
+   "op": "say",
+   "actor": "mei",
+   "text": "これで決まりじゃ。署名がないのは、やましい証拠！"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "そんなの、めちゃくちゃよ。意味のない手紙で、何が分かるの。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "mei",
+   "text": "判決が先、評決はあとじゃ！",
+   "eyes": "anger",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "ばかばかしい。判決を先に言うなんて。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "mei",
+   "text": "口を慎め！"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "慎むものですか。"
+  },
+  {
+   "op": "say",
+   "actor": "mei",
+   "text": "首をはねよ！",
+   "eyes": "anger",
+   "mouth": "open"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "アリスは、元の大きさで立ち上がって言い返す",
+     "jump": "m_stand"
+    },
+    {
+     "text": "アリスは、トランプたちを笑い飛ばす",
+     "jump": "m_laugh"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "m_stand"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "誰があなたたちなんか怖がるもんですか。あなたたちなんて、ただのトランプのくせに！"
+  },
+  {
+   "op": "jump",
+   "to": "m_wake"
+  },
+  {
+   "op": "label",
+   "id": "m_laugh"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "首をはねるですって？　あなたたち、厚みが紙一枚しかないじゃない！",
+   "eyes": "joy"
+  },
+  {
+   "op": "label",
+   "id": "m_wake"
+  },
+  {
+   "op": "nar",
+   "text": "トランプたちが一斉に舞い上がり、アリスの顔めがけて降ってきた。アリスは、手で払いのけた。"
+  },
+  {
+   "op": "hide",
+   "actor": "mei"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "bg",
+   "src": "awakening",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "awakening"
+  },
+  {
+   "op": "nar",
+   "text": "川辺の土手。アリスは、姉さんの膝枕で目を覚ました。顔に落ち葉が、ひらひらと落ちている。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……トランプじゃなくて、落ち葉。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "お姉さん、とっても不思議な夢を見たの。白うさぎと、帽子屋と、にやにや笑う猫と、首をはねたがる女王さま。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "体の大きさが、ケーキと小瓶で、ころころ変わるの。自分が誰だか、何度も分からなくなった。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "でも、最後に、ちゃんと言い返せた。判決が先なんて、おかしいって。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "夢の中でも、自分の考えは、自分の口で言えたわ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "お姉さん、今度、絵と会話のある本を、一緒に読みましょう。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "『不思議の国のアリス』、これにて幕です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "理屈がさかさまの国で、アリスは何度も、自分が誰なのか分からなくなりました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "それでも最後には、おかしいことを、おかしいと言いました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "皆さんの周りに、判決が先の裁判があったら、アリスのように、言い返してみてください。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

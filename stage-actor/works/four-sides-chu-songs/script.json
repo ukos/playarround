@@ -1,0 +1,727 @@
+{
+ "meta": {
+  "id": "four-sides-chu-songs",
+  "title": "史記・四面楚歌 ―歌に囲まれた夜―",
+  "original": "『史記』項羽本紀「垓下・四面楚歌」（古典・著作権消滅）",
+  "adaptation": "moderate",
+  "format": "v3",
+  "minutes": 19,
+  "synopsis": "垓下で包囲された項羽軍へ、漢軍が楚の歌を四方から響かせる。項羽は故郷がすでに失われたと思い、虞美人と別れる。少数で脱出して東城へ至り、烏江の渡し守に再起を勧められるが渡らず、最後の戦いを選ぶ。",
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "虞美人",
+   "actor": "rei_kimono",
+   "costume": "default"
+  },
+  {
+   "role": "項羽",
+   "actor": "iwao",
+   "costume": "default"
+  },
+  {
+   "role": "漢王劉邦",
+   "actor": "yui",
+   "costume": "default"
+  },
+  {
+   "role": "韓信",
+   "actor": "shiro",
+   "costume": "default"
+  },
+  {
+   "role": "烏江の亭長",
+   "actor": "extra_elder",
+   "costume": "default"
+  },
+  {
+   "role": "楚兵",
+   "actor": "kurogane",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "gaixia": "bg/gaixia-camp-night-2048x1152.webp",
+  "songs": "bg/chu-songs-darkness-2048x1152.webp",
+  "farewell": "bg/yuji-farewell-tent-2048x1152.webp",
+  "flight": "bg/east-city-field-2048x1152.webp",
+  "river": "bg/wu-river-bank-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "「四面楚歌」という言葉、聞いたことはありますか。まわりが敵ばかりで、味方がいない様子です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "その言葉が生まれた夜を、今夜は舞台にします。紀元前二〇二年、垓下という土地です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "天下を争った二人の英雄。楚の項羽と、漢の劉邦。勝負は、ほとんどついていました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "剣ではなく、歌が、ひとりの英雄の心を折ります。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "gaixia",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "gaixia"
+  },
+  {
+   "op": "nar",
+   "text": "垓下の陣。楚の兵は減り、兵糧も尽きかけ、篝火はところどころ消えている。"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "敵が十重二十重に取り囲んでいる。だが、まだ負けたわけではない。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "わしは七十を超える戦に出て、一度も敗れたことがない。今度も、この腕で囲みを破る。"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "大王さま、兵は二万を切りました。馬の飼い葉も、あと三日分です。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "三日あれば足りる。明日、夜明けとともに打って出る。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "……はっ。皆に伝えます。"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "韓信、項羽はまだ戦う気だ。あの男の突撃は、十万の兵でも止めきれぬ。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "戦わせなければよいのです、殿。剣ではなく、心を攻めましょう。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "心を、どうやって。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "我が軍には、楚から降ってきた兵が大勢います。彼らに、故郷の歌を歌わせるのです。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "四方から、夜通し。楚の兵たちは思うでしょう。故郷の者が皆、漢についたのだと。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……残酷な策だな。だが、血が流れずに済むなら。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "bg",
+   "src": "songs",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "songs"
+  },
+  {
+   "op": "nar",
+   "text": "夜。四方の闇から、懐かしい節回しの歌が、静かに、しかし絶え間なく聞こえてくる。"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "この歌……村の祭りの歌だ。母が麦を刈りながら歌っていた。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "東からも、西からも、南からも。漢の陣の中で、楚の言葉で歌っている。",
+   "eyes": "crying"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "故郷は、もう漢に取られたのか。帰る家は、もうないのか。"
+  },
+  {
+   "op": "nar",
+   "text": "楚の陣の中で、ひとり、またひとりと兵が闇に消えていった。"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "何の騒ぎだ。……歌か。楚の歌だ。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "漢はすでに、楚の地をすべて手に入れたのか。なぜ、これほど多くの楚人が敵の陣にいる。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "兵が逃げていく。わしに背を向けて、歌のするほうへ。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "囲まれていたのは、陣ではなかった。わしの心が、四方から囲まれていたのだ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "bg",
+   "src": "farewell",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "farewell"
+  },
+  {
+   "op": "nar",
+   "text": "幕舎の中。灯明がひとつ。項羽は酒を前にして、黙っている。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "right"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "大王さま、お酒が冷めてしまいます。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "虞よ。わしは天下をつかみかけた。力は山を抜き、気は世を覆うほどだった。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "なのに、時はわしに味方せず、愛馬の騅も、もう走ろうとしない。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "騅が進まねば、どうしよう。虞よ、虞よ、お前をどうしたらいい。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "大王さまの歌、悲しい調べです。でも、私は最後までお側におります。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "お側にいれば、お前も捕らえられる。漢の兵が、お前をどう扱うか。",
+   "eyes": "crying"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "ならば、大王さまの足手まといにならぬよう、私が先に参ります。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "何を言う。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "囲みを破るには、身軽でなければなりません。私のために、馬を止めないでください。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "この夜の歌を、私は大王さまへの歌として聞きます。故郷を思う歌ではなく。"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "項羽は、虞美人を止めようとする",
+     "jump": "m_stop"
+    },
+    {
+     "text": "項羽は、虞美人の手を握って黙る",
+     "jump": "m_hold"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "m_stop"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "ならぬ！　わしが生きている限り、お前を死なせはせぬ。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "大王さまが生きるために、私は行くのです。どうか、分かってください。"
+  },
+  {
+   "op": "jump",
+   "to": "m_part"
+  },
+  {
+   "op": "label",
+   "id": "m_hold"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "言葉は、もう出なかった。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "その手の温かさを、忘れません。"
+  },
+  {
+   "op": "label",
+   "id": "m_part"
+  },
+  {
+   "op": "nar",
+   "text": "虞美人は静かに剣をとり、幕舎の灯が、ふっと揺れた。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "左右の者も、皆、顔を上げられずに泣いていた。",
+   "eyes": "crying"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "bg",
+   "src": "flight",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "flight"
+  },
+  {
+   "op": "nar",
+   "text": "夜明け前。項羽は八百余騎を率いて囲みを破り、南へ駆けた。東城の原に着くと、残りは二十八騎。"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "大王さま、追っ手は数千騎。こちらは二十八騎です。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "よい。最後に、天がわしを滅ぼすのであって、戦の腕が劣ったからではないことを見せてやる。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "囲みを破り、敵将を斬り、旗を折る。その三つを、見ていろ。",
+   "eyes": "anger",
+   "mouth": "open"
+  },
+  {
+   "op": "nar",
+   "text": "項羽は、まっすぐ敵陣へ駆けた。囲みが、真っ二つに割れた。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "破った……。一度目を、破りました。"
+  },
+  {
+   "op": "nar",
+   "text": "二度目。項羽は馬首を返し、敵将の陣へ突っ込んでいった。"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "将の陣へ……まっすぐだ。"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "将は、討ち取った。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "旗です。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "三度目だ。"
+  },
+  {
+   "op": "nar",
+   "text": "漢の大旗が、音を立てて、倒れた。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "……倒れた。漢の大旗が。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "本当に……。二十八騎が、一騎も欠けていない。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "天が見放したのだ。わしの腕ではない。それだけは、皆に覚えておいてほしい。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "bg",
+   "src": "river",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "river"
+  },
+  {
+   "op": "nar",
+   "text": "烏江の岸。葦の間に、小舟が一艘つながれている。渡し守の老人が待っていた。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "大王さま。……この舟で、江東へお渡りください。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "江東は小さな地ですが、民は今も大王を慕っております。王として、もう一度立てます。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "江東へ渡れ、か。再び兵を集めて、天下を争えと。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "漢の兵が来ても、この川は渡れませぬ。舟は、この一艘だけです。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "さあ、舟へ。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "……渡らぬ。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "八年前、わしは江東の若者八千人を連れて、この川を西へ渡った。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "今、ひとりも連れて帰れぬ。その父や兄に、どの顔で会えというのか。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "彼らが何も言わなくても、わしの心が恥じる。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "老人よ、この馬を頼む。騅という。五年乗って、一日千里を走った。殺すには忍びない。"
+  },
+  {
+   "op": "nar",
+   "text": "老人は涙を流して、手綱を受け取った。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "……確かに、お預かりします。"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "項羽は、追っ手に背を向けずに待つ",
+     "jump": "m_wait"
+    },
+    {
+     "text": "項羽は、馬を降りて歩いて敵へ向かう",
+     "jump": "m_walk"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "m_wait"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "来い。ここで待っている。"
+  },
+  {
+   "op": "jump",
+   "to": "m_end"
+  },
+  {
+   "op": "label",
+   "id": "m_walk"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "最後は、自分の足で行こう。騅に、わしの最期を見せたくない。"
+  },
+  {
+   "op": "label",
+   "id": "m_end"
+  },
+  {
+   "op": "nar",
+   "text": "漢の兵が岸に押し寄せた。項羽は剣をとり、最後の戦いに向かった。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "……大王さま。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "項羽が死んだか。……四方の歌で、心を折ったのは我らだ。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "天下は手に入った。だが、あの夜の歌を、私は生涯忘れないだろう。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "『四面楚歌』、これにて幕です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "項羽を囲んだのは兵ではなく、故郷の歌でした。味方の心が離れたと信じた瞬間に、戦は終わったのです。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "川を渡らなかった英雄が、最後に守ったのは、恥を知る心でした。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "寂しい夜に故郷の歌が聞こえたら、歌っているのが誰なのか、少しだけ確かめてみてください。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

@@ -1,0 +1,1890 @@
+{
+ "version": 1,
+ "note": "tools/actors_import.py が src/actors と actors.json（受け渡し台帳）から作る。手で直さない",
+ "canvas": {
+  "bust": [
+   768,
+   1024
+  ],
+  "full": [
+   768,
+   1152
+  ],
+  "dot": 4,
+  "stored": "dots"
+ },
+ "eyes": [
+  "normal",
+  "joy",
+  "anger",
+  "sorrow",
+  "fun",
+  "surprise",
+  "crying",
+  "closed"
+ ],
+ "mouths": [
+  "normal",
+  "open"
+ ],
+ "actors": [
+  {
+   "id": "akane",
+   "name": "アカネ",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [],
+   "fixedFace": true,
+   "sources": [
+    {
+     "files": "*",
+     "from": "コンテンツ制作側 stage-actor-assets-2026-11-14.zip（src/actors/）",
+     "method": "tools/actors_import.py（plain を base、base＋目元＋口元を faces に合成）",
+     "date": "2026-11-14"
+    }
+   ]
+  },
+  {
+   "id": "extra_archer",
+   "name": "extra_archer",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [],
+   "fixedFace": true,
+   "sources": [
+    {
+     "files": "*",
+     "from": "コンテンツ制作側 stage-actor-assets-2026-11-14.zip（src/actors/）",
+     "method": "tools/actors_import.py（plain を base、base＋目元＋口元を faces に合成）",
+     "date": "2026-11-14"
+    }
+   ]
+  },
+  {
+   "id": "extra_craftsman",
+   "name": "extra_craftsman",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [
+    "normal_open",
+    "joy_normal",
+    "joy_open",
+    "anger_normal",
+    "anger_open",
+    "closed_normal",
+    "closed_open"
+   ],
+   "sources": [
+    {
+     "files": "*",
+     "from": "コンテンツ制作側 stage-actor-assets-2026-11-14.zip（src/actors/）",
+     "method": "tools/actors_import.py（plain を base、base＋目元＋口元を faces に合成）",
+     "date": "2026-11-14"
+    }
+   ]
+  },
+  {
+   "id": "extra_elder",
+   "name": "extra_elder",
+   "faceMode": "sheet",
+   "hasMouth": false,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [
+    "joy",
+    "anger",
+    "sorrow",
+    "fun",
+    "surprise",
+    "crying",
+    "closed"
+   ],
+   "sources": [
+    {
+     "files": "*",
+     "from": "コンテンツ制作側 stage-actor-assets-2026-11-14.zip（src/actors/）",
+     "method": "tools/actors_import.py（plain を base、base＋目元＋口元を faces に合成）",
+     "date": "2026-11-14"
+    }
+   ]
+  },
+  {
+   "id": "extra_elf",
+   "name": "extra_elf",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [],
+   "fixedFace": true,
+   "sources": [
+    {
+     "files": "*",
+     "from": "コンテンツ制作側 stage-actor-assets-2026-11-14.zip（src/actors/）",
+     "method": "tools/actors_import.py（plain を base、base＋目元＋口元を faces に合成）",
+     "date": "2026-11-14"
+    }
+   ]
+  },
+  {
+   "id": "extra_kappa",
+   "name": "extra_kappa",
+   "faceMode": "sheet",
+   "hasMouth": false,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [
+    "joy",
+    "anger",
+    "sorrow",
+    "fun",
+    "surprise",
+    "crying",
+    "closed"
+   ],
+   "sources": [
+    {
+     "files": "*",
+     "from": "コンテンツ制作側 stage-actor-assets-2026-11-14.zip（src/actors/）",
+     "method": "tools/actors_import.py（plain を base、base＋目元＋口元を faces に合成）",
+     "date": "2026-11-14"
+    }
+   ]
+  },
+  {
+   "id": "extra_lumberjack",
+   "name": "extra_lumberjack",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [
+    "normal_open",
+    "joy_normal",
+    "joy_open",
+    "anger_normal",
+    "anger_open",
+    "sorrow_normal",
+    "sorrow_open",
+    "fun_normal",
+    "fun_open",
+    "surprise_normal",
+    "surprise_open",
+    "crying_normal",
+    "crying_open",
+    "closed_normal",
+    "closed_open"
+   ],
+   "sources": [
+    {
+     "files": "*",
+     "from": "コンテンツ制作側 stage-actor-assets-2026-11-14.zip（src/actors/）",
+     "method": "tools/actors_import.py（plain を base、base＋目元＋口元を faces に合成）",
+     "date": "2026-11-14"
+    }
+   ]
+  },
+  {
+   "id": "extra_mermaid",
+   "name": "extra_mermaid",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [
+    "normal_open",
+    "anger_normal",
+    "anger_open",
+    "sorrow_normal",
+    "sorrow_open",
+    "fun_normal",
+    "fun_open",
+    "surprise_normal",
+    "surprise_open",
+    "crying_normal",
+    "crying_open",
+    "closed_normal",
+    "closed_open"
+   ],
+   "sources": [
+    {
+     "files": "*",
+     "from": "コンテンツ制作側 stage-actor-assets-2026-11-14.zip（src/actors/）",
+     "method": "tools/actors_import.py（plain を base、base＋目元＋口元を faces に合成）",
+     "date": "2026-11-14"
+    }
+   ]
+  },
+  {
+   "id": "extra_mummy",
+   "name": "extra_mummy",
+   "faceMode": "sheet",
+   "hasMouth": false,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [
+    "joy",
+    "anger",
+    "sorrow",
+    "fun",
+    "surprise",
+    "crying",
+    "closed"
+   ],
+   "sources": [
+    {
+     "files": "*",
+     "from": "コンテンツ制作側 stage-actor-assets-2026-11-14.zip（src/actors/）",
+     "method": "tools/actors_import.py（plain を base、base＋目元＋口元を faces に合成）",
+     "date": "2026-11-14"
+    }
+   ]
+  },
+  {
+   "id": "extra_oni",
+   "name": "extra_oni",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [],
+   "fixedFace": true,
+   "sources": [
+    {
+     "files": "*",
+     "from": "コンテンツ制作側 stage-actor-assets-2026-11-14.zip（src/actors/）",
+     "method": "tools/actors_import.py（plain を base、base＋目元＋口元を faces に合成）",
+     "date": "2026-11-14"
+    }
+   ]
+  },
+  {
+   "id": "extra_porter",
+   "name": "extra_porter",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [],
+   "fixedFace": true,
+   "sources": [
+    {
+     "files": "*",
+     "from": "コンテンツ制作側 stage-actor-assets-2026-11-14.zip（src/actors/）",
+     "method": "tools/actors_import.py（plain を base、base＋目元＋口元を faces に合成）",
+     "date": "2026-11-14"
+    }
+   ]
+  },
+  {
+   "id": "extra_skeleton",
+   "name": "extra_skeleton",
+   "faceMode": "sheet",
+   "hasMouth": false,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [
+    "joy",
+    "anger",
+    "sorrow",
+    "fun",
+    "surprise",
+    "crying",
+    "closed"
+   ],
+   "sources": [
+    {
+     "files": "*",
+     "from": "コンテンツ制作側 stage-actor-assets-2026-11-14.zip（src/actors/）",
+     "method": "tools/actors_import.py（plain を base、base＋目元＋口元を faces に合成）",
+     "date": "2026-11-14"
+    }
+   ]
+  },
+  {
+   "id": "extra_villager",
+   "name": "extra_villager",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [
+    "normal_open",
+    "joy_normal",
+    "joy_open",
+    "anger_normal",
+    "anger_open",
+    "sorrow_normal",
+    "sorrow_open",
+    "fun_normal",
+    "fun_open",
+    "surprise_normal",
+    "surprise_open",
+    "crying_normal",
+    "crying_open",
+    "closed_normal",
+    "closed_open"
+   ],
+   "sources": [
+    {
+     "files": "*",
+     "from": "コンテンツ制作側 stage-actor-assets-2026-11-14.zip（src/actors/）",
+     "method": "tools/actors_import.py（plain を base、base＋目元＋口元を faces に合成）",
+     "date": "2026-11-14"
+    }
+   ]
+  },
+  {
+   "id": "extra_wizard",
+   "name": "extra_wizard",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [],
+   "fixedFace": true,
+   "sources": [
+    {
+     "files": "*",
+     "from": "コンテンツ制作側 stage-actor-assets-2026-11-14.zip（src/actors/）",
+     "method": "tools/actors_import.py（plain を base、base＋目元＋口元を faces に合成）",
+     "date": "2026-11-14"
+    }
+   ]
+  },
+  {
+   "id": "gou",
+   "name": "gou",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [],
+   "fixedFace": true,
+   "sources": [
+    {
+     "files": "*",
+     "from": "コンテンツ制作側 stage-actor-assets-2026-11-14.zip（src/actors/）",
+     "method": "tools/actors_import.py（plain を base、base＋目元＋口元を faces に合成）",
+     "date": "2026-11-14"
+    }
+   ]
+  },
+  {
+   "id": "hayate",
+   "name": "hayate",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [],
+   "fixedFace": true,
+   "sources": [
+    {
+     "files": "*",
+     "from": "コンテンツ制作側 stage-actor-assets-2026-11-14.zip（src/actors/）",
+     "method": "tools/actors_import.py（plain を base、base＋目元＋口元を faces に合成）",
+     "date": "2026-11-14"
+    }
+   ]
+  },
+  {
+   "id": "homura",
+   "name": "ホムラ",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [],
+   "fixedFace": true,
+   "sources": [
+    {
+     "files": "*",
+     "from": "コンテンツ制作側 stage-actor-assets-2026-11-14.zip（src/actors/）",
+     "method": "tools/actors_import.py（plain を base、base＋目元＋口元を faces に合成）",
+     "date": "2026-11-14"
+    }
+   ]
+  },
+  {
+   "id": "iwao",
+   "name": "イワオ",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [],
+   "fixedFace": true,
+   "sources": [
+    {
+     "files": "*",
+     "from": "コンテンツ制作側 stage-actor-assets-2026-11-14.zip（src/actors/）",
+     "method": "tools/actors_import.py（plain を base、base＋目元＋口元を faces に合成）",
+     "date": "2026-11-14"
+    }
+   ]
+  },
+  {
+   "id": "kogane",
+   "name": "kogane",
+   "faceMode": "sheet",
+   "hasMouth": false,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [],
+   "fixedFace": true,
+   "sources": [
+    {
+     "files": "*",
+     "from": "コンテンツ制作側 stage-actor-assets-2026-11-14.zip（src/actors/）",
+     "method": "tools/actors_import.py（plain を base、base＋目元＋口元を faces に合成）",
+     "date": "2026-11-14"
+    }
+   ]
+  },
+  {
+   "id": "kotetsu",
+   "name": "kotetsu",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [],
+   "fixedFace": true,
+   "sources": [
+    {
+     "files": "*",
+     "from": "コンテンツ制作側 stage-actor-assets-2026-11-14.zip（src/actors/）",
+     "method": "tools/actors_import.py（plain を base、base＋目元＋口元を faces に合成）",
+     "date": "2026-11-14"
+    }
+   ]
+  },
+  {
+   "id": "kurogane",
+   "name": "クロガネ",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [],
+   "fixedFace": true,
+   "sources": [
+    {
+     "files": "*",
+     "from": "コンテンツ制作側 stage-actor-assets-2026-11-14.zip（src/actors/）",
+     "method": "tools/actors_import.py（plain を base、base＋目元＋口元を faces に合成）",
+     "date": "2026-11-14"
+    }
+   ]
+  },
+  {
+   "id": "mei",
+   "name": "メイ",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [
+    "normal_open",
+    "joy_normal",
+    "joy_open",
+    "anger_normal",
+    "anger_open",
+    "sorrow_normal",
+    "sorrow_open",
+    "fun_normal",
+    "fun_open",
+    "surprise_normal",
+    "surprise_open",
+    "crying_normal",
+    "crying_open",
+    "closed_normal",
+    "closed_open"
+   ],
+   "sources": [
+    {
+     "files": "*",
+     "from": "コンテンツ制作側 stage-actor-assets-2026-11-14.zip（src/actors/）",
+     "method": "tools/actors_import.py（plain を base、base＋目元＋口元を faces に合成）",
+     "date": "2026-11-14"
+    }
+   ]
+  },
+  {
+   "id": "mizuchi",
+   "name": "mizuchi",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [],
+   "fixedFace": true,
+   "sources": [
+    {
+     "files": "*",
+     "from": "コンテンツ制作側 stage-actor-assets-2026-11-14.zip（src/actors/）",
+     "method": "tools/actors_import.py（plain を base、base＋目元＋口元を faces に合成）",
+     "date": "2026-11-14"
+    }
+   ]
+  },
+  {
+   "id": "nibulus",
+   "name": "ニブルス",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [],
+   "fixedFace": true,
+   "sources": [
+    {
+     "files": "*",
+     "from": "コンテンツ制作側 stage-actor-assets-2026-11-14.zip（src/actors/）",
+     "method": "tools/actors_import.py（plain を base、base＋目元＋口元を faces に合成）",
+     "date": "2026-11-14"
+    }
+   ]
+  },
+  {
+   "id": "nono",
+   "name": "nono",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [],
+   "fixedFace": true,
+   "sources": [
+    {
+     "files": "*",
+     "from": "コンテンツ制作側 stage-actor-assets-2026-11-14.zip（src/actors/）",
+     "method": "tools/actors_import.py（plain を base、base＋目元＋口元を faces に合成）",
+     "date": "2026-11-14"
+    }
+   ]
+  },
+  {
+   "id": "nono_whitecat",
+   "name": "nono_whitecat",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [],
+   "fixedFace": true,
+   "sources": [
+    {
+     "files": "*",
+     "from": "コンテンツ制作側 stage-actor-assets-2026-11-14.zip（src/actors/）",
+     "method": "tools/actors_import.py（plain を base、base＋目元＋口元を faces に合成）",
+     "date": "2026-11-14"
+    }
+   ]
+  },
+  {
+   "id": "rei_rider",
+   "name": "rei_rider",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [
+    "normal_open",
+    "joy_normal",
+    "joy_open",
+    "anger_normal",
+    "anger_open",
+    "sorrow_normal",
+    "sorrow_open",
+    "fun_normal",
+    "fun_open",
+    "surprise_normal",
+    "surprise_open",
+    "crying_normal",
+    "crying_open",
+    "closed_normal",
+    "closed_open"
+   ],
+   "sources": [
+    {
+     "files": "*",
+     "from": "コンテンツ制作側 stage-actor-assets-2026-11-14.zip（src/actors/）",
+     "method": "tools/actors_import.py（plain を base、base＋目元＋口元を faces に合成）",
+     "date": "2026-11-14"
+    }
+   ]
+  },
+  {
+   "id": "rei_rider_red",
+   "name": "rei_rider_red",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [
+    "normal_open",
+    "joy_normal",
+    "joy_open",
+    "anger_normal",
+    "anger_open",
+    "sorrow_normal",
+    "sorrow_open",
+    "fun_normal",
+    "fun_open",
+    "surprise_normal",
+    "surprise_open",
+    "crying_normal",
+    "crying_open",
+    "closed_normal",
+    "closed_open"
+   ],
+   "sources": [
+    {
+     "files": "*",
+     "from": "コンテンツ制作側 stage-actor-assets-2026-11-14.zip（src/actors/）",
+     "method": "tools/actors_import.py（plain を base、base＋目元＋口元を faces に合成）",
+     "date": "2026-11-14"
+    }
+   ]
+  },
+  {
+   "id": "sasuke",
+   "name": "サスケ",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [
+    "normal_open",
+    "joy_normal",
+    "joy_open",
+    "anger_normal",
+    "anger_open",
+    "sorrow_normal",
+    "sorrow_open",
+    "fun_normal",
+    "fun_open",
+    "surprise_normal",
+    "surprise_open",
+    "crying_normal",
+    "crying_open",
+    "closed_normal",
+    "closed_open"
+   ],
+   "sources": [
+    {
+     "files": "*",
+     "from": "コンテンツ制作側 stage-actor-assets-2026-11-14.zip（src/actors/）",
+     "method": "tools/actors_import.py（plain を base、base＋目元＋口元を faces に合成）",
+     "date": "2026-11-14"
+    }
+   ]
+  },
+  {
+   "id": "shiro",
+   "name": "shiro",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [],
+   "fixedFace": true,
+   "sources": [
+    {
+     "files": "*",
+     "from": "コンテンツ制作側 stage-actor-assets-2026-11-14.zip（src/actors/）",
+     "method": "tools/actors_import.py（plain を base、base＋目元＋口元を faces に合成）",
+     "date": "2026-11-14"
+    }
+   ]
+  },
+  {
+   "id": "tanurio",
+   "name": "タヌリオ",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [
+    "normal_open",
+    "joy_normal",
+    "joy_open",
+    "anger_normal",
+    "anger_open",
+    "sorrow_normal",
+    "sorrow_open",
+    "fun_normal",
+    "fun_open",
+    "surprise_normal",
+    "surprise_open",
+    "crying_normal",
+    "crying_open",
+    "closed_normal",
+    "closed_open"
+   ],
+   "sources": [
+    {
+     "files": "*",
+     "from": "コンテンツ制作側 stage-actor-assets-2026-11-14.zip（src/actors/）",
+     "method": "tools/actors_import.py（plain を base、base＋目元＋口元を faces に合成）",
+     "date": "2026-11-14"
+    }
+   ]
+  },
+  {
+   "id": "yoru",
+   "name": "ヨル",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [],
+   "fixedFace": true,
+   "sources": [
+    {
+     "files": "*",
+     "from": "コンテンツ制作側 stage-actor-assets-2026-11-14.zip（src/actors/）",
+     "method": "tools/actors_import.py（plain を base、base＋目元＋口元を faces に合成）",
+     "date": "2026-11-14"
+    }
+   ]
+  },
+  {
+   "id": "yui",
+   "name": "ユイ",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [
+    "normal_open",
+    "anger_normal",
+    "anger_open",
+    "sorrow_normal",
+    "sorrow_open",
+    "fun_normal",
+    "fun_open"
+   ],
+   "sources": [
+    {
+     "files": "*",
+     "from": "コンテンツ制作側 stage-actor-assets-2026-11-14.zip（src/actors/）",
+     "method": "tools/actors_import.py（plain を base、base＋目元＋口元を faces に合成）",
+     "date": "2026-11-14"
+    }
+   ]
+  },
+  {
+   "id": "nono_jester",
+   "name": "nono",
+   "faceMode": "sheet",
+   "hasMouth": false,
+   "stored": "full",
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [],
+   "fixedFace": true,
+   "displayScale": 1.5,
+   "sources": [
+    {
+     "files": "*",
+     "from": "届いた絵 src/replacements/asis/nono_jester.jpg",
+     "method": "tools/asis_import.py（背景を抜いて比率そのまま）",
+     "date": "2026-11-15"
+    }
+   ]
+  },
+  {
+   "id": "rei",
+   "name": "レイ",
+   "faceMode": "sheet",
+   "hasMouth": false,
+   "stored": "full",
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [],
+   "fixedFace": true,
+   "sources": [
+    {
+     "files": "*",
+     "from": "届いた絵 src/replacements/asis/rei.jpg",
+     "method": "tools/asis_import.py（背景を抜いて比率そのまま）",
+     "date": "2026-11-15"
+    }
+   ]
+  },
+  {
+   "id": "rei_casual",
+   "name": "レイ",
+   "faceMode": "sheet",
+   "hasMouth": false,
+   "stored": "full",
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [],
+   "fixedFace": true,
+   "sources": [
+    {
+     "files": "*",
+     "from": "届いた絵 src/replacements/asis/rei_casual.jpg",
+     "method": "tools/asis_import.py（背景を抜いて比率そのまま）",
+     "date": "2026-11-15"
+    }
+   ]
+  },
+  {
+   "id": "rei_trackcape",
+   "name": "レイ",
+   "faceMode": "sheet",
+   "hasMouth": false,
+   "stored": "full",
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [],
+   "fixedFace": true,
+   "sources": [
+    {
+     "files": "*",
+     "from": "届いた絵 src/replacements/asis/rei_trackcape.jpg",
+     "method": "tools/asis_import.py（背景を抜いて比率そのまま）",
+     "date": "2026-11-15"
+    }
+   ]
+  },
+  {
+   "id": "rei_kimono",
+   "name": "レイ",
+   "faceMode": "sheet",
+   "hasMouth": false,
+   "stored": "full",
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [],
+   "fixedFace": true,
+   "sources": [
+    {
+     "files": "*",
+     "from": "届いた絵 src/replacements/asis/rei_kimono.jpg",
+     "method": "tools/asis_import.py（背景を抜いて比率そのまま）",
+     "date": "2026-11-15"
+    }
+   ]
+  },
+  {
+   "id": "rei_tracksuit",
+   "name": "レイ",
+   "faceMode": "sheet",
+   "hasMouth": false,
+   "stored": "full",
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [],
+   "fixedFace": true,
+   "sources": [
+    {
+     "files": "*",
+     "from": "届いた絵 src/replacements/asis/rei_tracksuit.jpg",
+     "method": "tools/asis_import.py（背景を抜いて比率そのまま）",
+     "date": "2026-11-15"
+    }
+   ]
+  },
+  {
+   "id": "rei_zip",
+   "name": "レイ",
+   "faceMode": "sheet",
+   "hasMouth": false,
+   "stored": "full",
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [],
+   "fixedFace": true,
+   "sources": [
+    {
+     "files": "*",
+     "from": "届いた絵 src/replacements/asis/rei_zip.jpg",
+     "method": "tools/asis_import.py（背景を抜いて比率そのまま）",
+     "date": "2026-11-15"
+    }
+   ]
+  },
+  {
+   "id": "rei_hakama",
+   "name": "レイ",
+   "faceMode": "sheet",
+   "hasMouth": false,
+   "stored": "full",
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [],
+   "fixedFace": true,
+   "sources": [
+    {
+     "files": "*",
+     "from": "届いた絵 src/replacements/asis/rei_hakama.jpg",
+     "method": "tools/asis_import.py（背景を抜いて比率そのまま）",
+     "date": "2026-11-15"
+    }
+   ]
+  },
+  {
+   "id": "rei_sweater",
+   "name": "レイ",
+   "faceMode": "sheet",
+   "hasMouth": false,
+   "stored": "full",
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [],
+   "fixedFace": true,
+   "sources": [
+    {
+     "files": "*",
+     "from": "届いた絵 src/replacements/asis/rei_sweater.jpg",
+     "method": "tools/asis_import.py（背景を抜いて比率そのまま）",
+     "date": "2026-11-15"
+    }
+   ]
+  },
+  {
+   "id": "rei_racesuit",
+   "name": "レイ",
+   "faceMode": "sheet",
+   "hasMouth": false,
+   "stored": "full",
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [],
+   "fixedFace": true,
+   "sources": [
+    {
+     "files": "*",
+     "from": "届いた絵 src/replacements/asis/rei_racesuit.jpg",
+     "method": "tools/asis_import.py（背景を抜いて比率そのまま）",
+     "date": "2026-11-15"
+    }
+   ]
+  },
+  {
+   "id": "rei_baseball",
+   "name": "レイ",
+   "faceMode": "sheet",
+   "hasMouth": false,
+   "stored": "full",
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [],
+   "fixedFace": true,
+   "sources": [
+    {
+     "files": "*",
+     "from": "届いた絵 src/replacements/asis/rei_baseball.jpg",
+     "method": "tools/asis_import.py（背景を抜いて比率そのまま）",
+     "date": "2026-11-15"
+    }
+   ]
+  },
+  {
+   "id": "rei_hero",
+   "name": "レイ",
+   "faceMode": "sheet",
+   "hasMouth": false,
+   "stored": "full",
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [],
+   "fixedFace": true,
+   "sources": [
+    {
+     "files": "*",
+     "from": "届いた絵 src/replacements/asis/rei_hero.jpg",
+     "method": "tools/asis_import.py（背景を抜いて比率そのまま）",
+     "date": "2026-11-15"
+    }
+   ]
+  },
+  {
+   "id": "yui_red",
+   "name": "ユイ",
+   "faceMode": "sheet",
+   "hasMouth": false,
+   "stored": "full",
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [],
+   "fixedFace": true,
+   "sources": [
+    {
+     "files": "*",
+     "from": "届いた絵 src/replacements/asis/yui_red.jpg",
+     "method": "tools/asis_import.py（背景を抜いて比率そのまま）",
+     "date": "2026-11-15"
+    }
+   ]
+  },
+  {
+   "id": "yui_wind",
+   "name": "ユイ",
+   "faceMode": "sheet",
+   "hasMouth": false,
+   "stored": "full",
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [],
+   "fixedFace": true,
+   "sources": [
+    {
+     "files": "*",
+     "from": "届いた絵 src/replacements/asis/yui_wind.jpg",
+     "method": "tools/asis_import.py（背景を抜いて比率そのまま）",
+     "date": "2026-11-15"
+    }
+   ]
+  },
+  {
+   "id": "yui_baseball",
+   "name": "ユイ",
+   "faceMode": "sheet",
+   "hasMouth": false,
+   "stored": "full",
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [],
+   "fixedFace": true,
+   "sources": [
+    {
+     "files": "*",
+     "from": "届いた絵 src/replacements/asis/yui_baseball.jpg",
+     "method": "tools/asis_import.py（背景を抜いて比率そのまま）",
+     "date": "2026-11-15"
+    }
+   ]
+  },
+  {
+   "id": "enemy_iwanushi",
+   "name": "山の主いわぬし",
+   "kind": "enemy",
+   "faceMode": "sheet",
+   "hasMouth": false,
+   "stored": "full",
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [],
+   "fixedFace": true,
+   "sources": [
+    {
+     "files": "*",
+     "from": "届いた絵 src/replacements/enemies/v2/enemy_iwanushi.jpg",
+     "method": "tools/asis_import.py（背景を抜いて比率そのまま）",
+     "date": "2026-11-15"
+    }
+   ]
+  },
+  {
+   "id": "enemy_giant_crab",
+   "name": "オオガニ",
+   "kind": "enemy",
+   "faceMode": "sheet",
+   "hasMouth": false,
+   "stored": "full",
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [],
+   "fixedFace": true,
+   "sources": [
+    {
+     "files": "*",
+     "from": "届いた絵 src/replacements/enemies/v2/enemy_giant_crab.webp",
+     "method": "tools/asis_import.py（背景を抜いて比率そのまま）",
+     "date": "2026-11-15"
+    }
+   ]
+  },
+  {
+   "id": "enemy_golem",
+   "name": "炎の神殿ゴーレム",
+   "kind": "enemy",
+   "faceMode": "sheet",
+   "hasMouth": false,
+   "stored": "full",
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [],
+   "fixedFace": true,
+   "sources": [
+    {
+     "files": "*",
+     "from": "届いた絵 src/replacements/enemies/v2/enemy_golem.jpg",
+     "method": "tools/asis_import.py（背景を抜いて比率そのまま）",
+     "date": "2026-11-15"
+    }
+   ]
+  },
+  {
+   "id": "enemy_oboromaru",
+   "name": "朧丸",
+   "kind": "enemy",
+   "faceMode": "sheet",
+   "hasMouth": false,
+   "stored": "full",
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [],
+   "fixedFace": true,
+   "sources": [
+    {
+     "files": "*",
+     "from": "届いた絵 src/replacements/enemies/v2/enemy_oboromaru.webp",
+     "method": "tools/asis_import.py（背景を抜いて比率そのまま）",
+     "date": "2026-11-15"
+    }
+   ]
+  },
+  {
+   "id": "enemy_sky_eagle",
+   "name": "天の大鷲",
+   "kind": "enemy",
+   "faceMode": "sheet",
+   "hasMouth": false,
+   "stored": "full",
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [],
+   "fixedFace": true,
+   "sources": [
+    {
+     "files": "*",
+     "from": "届いた絵 src/replacements/enemies/v2/enemy_sky_eagle.webp",
+     "method": "tools/asis_import.py（背景を抜いて比率そのまま）",
+     "date": "2026-11-15"
+    }
+   ]
+  },
+  {
+   "id": "enemy_wind_dragon",
+   "name": "風の龍",
+   "kind": "enemy",
+   "faceMode": "sheet",
+   "hasMouth": false,
+   "stored": "full",
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [
+    "anger"
+   ],
+   "fixedFace": false,
+   "sources": [
+    {
+     "files": "*",
+     "from": "届いた絵 src/replacements/enemies/v2/enemy_wind_dragon.webp",
+     "method": "tools/asis_import.py（背景を抜いて比率そのまま）",
+     "date": "2026-11-15"
+    }
+   ]
+  },
+  {
+   "id": "enemy_forest_spider",
+   "name": "森の大蜘蛛",
+   "kind": "enemy",
+   "faceMode": "sheet",
+   "hasMouth": false,
+   "stored": "full",
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [],
+   "fixedFace": true,
+   "sources": [
+    {
+     "files": "*",
+     "from": "届いた絵 src/replacements/enemies/v2/enemy_forest_spider.webp",
+     "method": "tools/asis_import.py（背景を抜いて比率そのまま）",
+     "date": "2026-11-15"
+    }
+   ]
+  },
+  {
+   "id": "enemy_nue",
+   "name": "鵺",
+   "kind": "enemy",
+   "faceMode": "sheet",
+   "hasMouth": false,
+   "stored": "full",
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [
+    "anger"
+   ],
+   "fixedFace": false,
+   "sources": [
+    {
+     "files": "*",
+     "from": "届いた絵 src/replacements/enemies/v2/enemy_nue.webp",
+     "method": "tools/asis_import.py（背景を抜いて比率そのまま）",
+     "date": "2026-11-15"
+    }
+   ]
+  },
+  {
+   "id": "enemy_ice_giant",
+   "name": "氷の巨人",
+   "kind": "enemy",
+   "faceMode": "sheet",
+   "hasMouth": false,
+   "stored": "full",
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [],
+   "fixedFace": true,
+   "sources": [
+    {
+     "files": "*",
+     "from": "届いた絵 src/replacements/enemies/v2/enemy_ice_giant.jpg",
+     "method": "tools/asis_import.py（背景を抜いて比率そのまま）",
+     "date": "2026-11-15"
+    }
+   ]
+  },
+  {
+   "id": "enemy_machine_god",
+   "name": "機神",
+   "kind": "enemy",
+   "faceMode": "sheet",
+   "hasMouth": false,
+   "stored": "full",
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [],
+   "fixedFace": true,
+   "sources": [
+    {
+     "files": "*",
+     "from": "届いた絵 src/replacements/enemies/v2/enemy_machine_god.jpg",
+     "method": "tools/asis_import.py（背景を抜いて比率そのまま）",
+     "date": "2026-11-15"
+    }
+   ]
+  },
+  {
+   "id": "enemy_rock_dragon",
+   "name": "岩竜",
+   "kind": "enemy",
+   "faceMode": "sheet",
+   "hasMouth": false,
+   "stored": "full",
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [],
+   "fixedFace": true,
+   "sources": [
+    {
+     "files": "*",
+     "from": "届いた絵 src/replacements/enemies/v2/enemy_rock_dragon.jpg",
+     "method": "tools/asis_import.py（背景を抜いて比率そのまま）",
+     "date": "2026-11-15"
+    }
+   ]
+  },
+  {
+   "id": "enemy_jungle_lord",
+   "name": "密林の主・大ワニ",
+   "kind": "enemy",
+   "faceMode": "sheet",
+   "hasMouth": false,
+   "stored": "full",
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [
+    "anger"
+   ],
+   "fixedFace": false,
+   "sources": [
+    {
+     "files": "*",
+     "from": "届いた絵 src/replacements/enemies/v2/enemy_jungle_lord.webp",
+     "method": "tools/asis_import.py（背景を抜いて比率そのまま）",
+     "date": "2026-11-15"
+    }
+   ]
+  },
+  {
+   "id": "enemy_shiyu",
+   "name": "大悪魔・蚩尤（第一形態）",
+   "kind": "enemy",
+   "faceMode": "sheet",
+   "hasMouth": false,
+   "stored": "full",
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [],
+   "fixedFace": true,
+   "sources": [
+    {
+     "files": "*",
+     "from": "届いた絵 src/replacements/enemies/v2/enemy_shiyu.jpg",
+     "method": "tools/asis_import.py（背景を抜いて比率そのまま）",
+     "date": "2026-11-15"
+    }
+   ]
+  },
+  {
+   "id": "enemy_shiyu_shadow",
+   "name": "大悪魔・蚩尤（第二形態／影のnono）",
+   "kind": "enemy",
+   "faceMode": "sheet",
+   "hasMouth": false,
+   "stored": "full",
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [],
+   "fixedFace": true,
+   "sources": [
+    {
+     "files": "*",
+     "from": "届いた絵 src/replacements/enemies/v2/enemy_shiyu_shadow.jpg",
+     "method": "tools/asis_import.py（背景を抜いて比率そのまま）",
+     "date": "2026-11-15"
+    }
+   ]
+  },
+  {
+   "id": "enemy_moss_golem",
+   "name": "苔むした岩のゴーレム",
+   "kind": "enemy",
+   "faceMode": "sheet",
+   "hasMouth": false,
+   "stored": "full",
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [],
+   "fixedFace": true,
+   "sources": [
+    {
+     "files": "*",
+     "from": "届いた絵 src/replacements/enemies/enemy_moss_golem.jpg",
+     "method": "tools/asis_import.py（背景を抜いて比率そのまま）",
+     "date": "2026-11-15"
+    }
+   ]
+  },
+  {
+   "id": "enemy_clockwork",
+   "name": "錆びたからくり兵",
+   "kind": "enemy",
+   "faceMode": "sheet",
+   "hasMouth": false,
+   "stored": "full",
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [],
+   "fixedFace": true,
+   "sources": [
+    {
+     "files": "*",
+     "from": "届いた絵 src/replacements/enemies/enemy_clockwork.webp",
+     "method": "tools/asis_import.py（背景を抜いて比率そのまま）",
+     "date": "2026-11-15"
+    }
+   ]
+  },
+  {
+   "id": "yui_origin",
+   "name": "ユイ・オリジン",
+   "faceMode": "sheet",
+   "hasMouth": false,
+   "stored": "full",
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [
+    "joy",
+    "anger",
+    "sorrow"
+   ],
+   "facesWanted": 3,
+   "fixedFace": false,
+   "sources": [
+    {
+     "files": "*",
+     "from": "src/replacements/yui_origin（届いた絵）",
+     "method": "tools/yui_origin_import.py",
+     "date": "2026-11-15"
+    }
+   ]
+  },
+  {
+   "id": "chasm_hero",
+   "name": "主人公",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [
+    "normal_open",
+    "joy_normal",
+    "joy_open",
+    "anger_normal",
+    "anger_open",
+    "sorrow_normal",
+    "sorrow_open",
+    "fun_normal",
+    "fun_open",
+    "surprise_normal",
+    "surprise_open",
+    "crying_normal",
+    "crying_open",
+    "closed_normal",
+    "closed_open"
+   ],
+   "sources": [
+    {
+     "files": "*",
+     "from": "Gemini生成の原画一式（2026-12-31納品）",
+     "method": "原画をそのまま合成済みfacesとして取り込み（口openは自然な開いた口）",
+     "date": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "chasm_rito",
+   "name": "リト",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [
+    "normal_open",
+    "joy_normal",
+    "joy_open",
+    "anger_normal",
+    "anger_open",
+    "sorrow_normal",
+    "sorrow_open",
+    "fun_normal",
+    "fun_open",
+    "surprise_normal",
+    "surprise_open",
+    "crying_normal",
+    "crying_open",
+    "closed_normal",
+    "closed_open"
+   ],
+   "sources": [
+    {
+     "files": "*",
+     "from": "Gemini生成の原画一式（2026-12-31納品）",
+     "method": "原画をそのまま合成済みfacesとして取り込み（口openは自然な開いた口）",
+     "date": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "chasm_kikimimi",
+   "name": "キキミミ",
+   "faceMode": "sheet",
+   "hasMouth": false,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [],
+   "fixedFace": true,
+   "sources": [
+    {
+     "files": "*",
+     "from": "Gemini生成の原画（2026-12-31納品）",
+     "method": "固定顔のためbaseのみ取り込み",
+     "date": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "chasm_white",
+   "name": "ホワイト",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [
+    "normal_open",
+    "joy_normal",
+    "joy_open",
+    "anger_normal",
+    "anger_open",
+    "sorrow_normal",
+    "sorrow_open",
+    "fun_normal",
+    "fun_open",
+    "surprise_normal",
+    "surprise_open",
+    "crying_normal",
+    "crying_open",
+    "closed_normal",
+    "closed_open"
+   ],
+   "sources": [
+    {
+     "files": "*",
+     "from": "Gemini生成の原画一式（2026-12-31納品）",
+     "method": "原画をそのまま合成済みfacesとして取り込み（口openは自然な開いた口）",
+     "date": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "chasm_liaison",
+   "name": "連絡係",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [
+    "normal_open",
+    "joy_normal",
+    "joy_open",
+    "anger_normal",
+    "anger_open",
+    "sorrow_normal",
+    "sorrow_open",
+    "fun_normal",
+    "fun_open",
+    "surprise_normal",
+    "surprise_open",
+    "crying_normal",
+    "crying_open",
+    "closed_normal",
+    "closed_open"
+   ],
+   "sources": [
+    {
+     "files": "*",
+     "from": "Gemini生成の原画一式（2026-12-31納品）",
+     "method": "原画をそのまま合成済みfacesとして取り込み（口openは自然な開いた口）",
+     "date": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "chasm_remnant_child",
+   "name": "遺民の子",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [
+    "normal_open",
+    "joy_normal",
+    "joy_open",
+    "anger_normal",
+    "anger_open",
+    "sorrow_normal",
+    "sorrow_open",
+    "fun_normal",
+    "fun_open",
+    "surprise_normal",
+    "surprise_open",
+    "crying_normal",
+    "crying_open",
+    "closed_normal",
+    "closed_open"
+   ],
+   "sources": [
+    {
+     "files": "*",
+     "from": "Gemini生成の原画一式（2026-12-31納品）",
+     "method": "原画をそのまま合成済みfacesとして取り込み（口openは自然な開いた口）",
+     "date": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "chasm_remnant_elder",
+   "name": "遺民の長",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [
+    "normal_open",
+    "joy_normal",
+    "joy_open",
+    "anger_normal",
+    "anger_open",
+    "sorrow_normal",
+    "sorrow_open",
+    "fun_normal",
+    "fun_open",
+    "surprise_normal",
+    "surprise_open",
+    "crying_normal",
+    "crying_open",
+    "closed_normal",
+    "closed_open"
+   ],
+   "sources": [
+    {
+     "files": "*",
+     "from": "Gemini生成の原画一式（2026-12-31納品）",
+     "method": "原画をそのまま合成済みfacesとして取り込み（口openは自然な開いた口）",
+     "date": "2026-12-31"
+    }
+   ]
+  },
+  {
+   "id": "loom_yui",
+   "name": "ユイ",
+   "faceMode": "sheet",
+   "hasMouth": true,
+   "costumes": {
+    "default": {
+     "full": false
+    }
+   },
+   "faces": [
+    "normal_open",
+    "joy_normal",
+    "joy_open",
+    "anger_normal",
+    "anger_open",
+    "sorrow_normal",
+    "sorrow_open",
+    "fun_normal",
+    "fun_open",
+    "surprise_normal",
+    "surprise_open",
+    "crying_normal",
+    "crying_open",
+    "closed_normal",
+    "closed_open"
+   ],
+   "sources": [
+    {
+     "files": "*",
+     "from": "Gemini生成の原画一式（2026-12-31納品）",
+     "method": "原画をそのまま合成済みfacesとして取り込み（口openは自然な開いた口）",
+     "date": "2026-12-31"
+    }
+   ]
+  }
+ ]
+}

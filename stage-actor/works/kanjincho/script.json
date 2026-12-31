@@ -1,0 +1,910 @@
+{
+ "meta": {
+  "id": "kanjincho",
+  "title": "勧進帳 ―安宅の関―",
+  "original": "歌舞伎十八番『勧進帳』（伝統演目・著作権消滅）",
+  "adaptation": "moderate",
+  "format": "v3",
+  "minutes": 22,
+  "synopsis": "兄に追われる義経一行は、山伏に化けて安宅の関を通ろうとする。関守・富樫に勧進帳を読めと迫られた弁慶は、白紙の巻物を読み上げる。観客は、強力姿の義経が疑われたとき弁慶がどうするかを選ぶ。",
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "武蔵坊弁慶",
+   "actor": "extra_porter",
+   "costume": "default"
+  },
+  {
+   "role": "源義経",
+   "actor": "rei_hakama",
+   "costume": "default"
+  },
+  {
+   "role": "富樫左衛門",
+   "actor": "extra_elder",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "mountain": "bg/mountain-2048x1152.webp",
+  "barrier": "bg/barrier-2048x1152.webp",
+  "scroll": "bg/scroll-2048x1152.webp",
+  "questioning": "bg/questioning-2048x1152.webp",
+  "blow": "bg/blow-2048x1152.webp",
+  "departure": "bg/departure-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "歌舞伎十八番のひとつ『勧進帳』。歌舞伎の中でも、とりわけ人気の高い演目です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "兄の頼朝に追われた源義経が、家来の弁慶たちと、北陸の安宅の関を通り抜けようとします。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "一行は山伏に化け、義経は荷物持ちの強力に身をやつしています。関を守るのは、富樫左衛門。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "白紙の巻物と、主君を打つ杖。その二つが、関の扉を開く鍵になります。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "最後の飛び六方まで、どうぞ息を詰めてご覧ください。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "mountain",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "mountain"
+  },
+  {
+   "op": "nar",
+   "text": "北陸の山道。雪解けの水が岩を伝う。山伏の装束の一行が、足早に進んでいる。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_porter",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "rei_hakama",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "殿、この先が安宅の関。頼朝さまの命で、新しく関が設けられたと聞きます。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_hakama",
+   "text": "都を落ちてから、どれほどの山を越えたか。奥州の秀衡どのを頼るまで、あと少しだ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "関では、山伏の一行を厳しく調べているとのこと。殿のお顔を知る者がいれば、それまで。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "そこで、お願いがございます。今日からあなたは強力、荷物持ちの下人。私は山伏の先達です。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "rei_hakama",
+   "text": "私が、荷を担ぐのか。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "笠を深くかぶり、笈を背負い、一行のいちばん後ろを歩いていただきます。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_hakama",
+   "text": "主従を逆さにしても、追手の目は消えぬ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "役を演じ切ることが、命を守ります。恥は、すべて私が引き受けます。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_hakama",
+   "text": "……ならば私は、命令せず、お前の判断を信じよう。どんな役でも、演じてみせる。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "rei_hakama",
+   "text": "都にいた頃は、平家を討った大将と呼ばれた。今は、笈ひとつ背負う強力か。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "お許しください。生きて奥州へ着くまでの、辛抱でございます。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "rei_hakama",
+   "text": "謝るな、弁慶。生き延びるために着る衣なら、どんな粗末なものでも、錦と同じだ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "関の手前で、皆に段取りを伝えます。何を問われても、私が答える。殿は、ただ黙って。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_hakama",
+   "text": "黙ることなら、得意だ。兄上の前では、いつも黙っていた。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "その黙っていたお心を、頼朝さまが一度でもお聞きくだされば、こんなことには。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_porter"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_hakama"
+  },
+  {
+   "op": "bg",
+   "src": "barrier",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "barrier"
+  },
+  {
+   "op": "nar",
+   "text": "安宅の関。木の柵と門。番卒たちが槍を構え、関守の富樫左衛門が床几に座っている。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "left"
+  },
+  {
+   "op": "nar",
+   "text": "富樫は、山伏に化けた義経主従が北へ向かっているという触れ書きを、もう一度読み返した。"
+  },
+  {
+   "op": "nar",
+   "text": "すでに三人の山伏を、疑わしいとして斬り捨てていた。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "show",
+   "actor": "extra_porter",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "rei_hakama",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "一行、静かに。私が話す。殿は、何があっても顔を上げてはなりません。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_hakama",
+   "text": "旅の疲れを装え、だな。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "はい。黙っていても、背中が身分を語ることがございます。肩を少し落として。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "我らは、東大寺再建の勧進に参る山伏の一行。この関を、お通し願いたい。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "富樫左衛門と申す。義経主従が山伏に化けたとの触れがある。山伏の一行は、ここを通すわけにはいかぬ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "すでに三人、疑わしき山伏を斬った。そなたらも、例外ではない。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "我ら山伏を斬ると申されるか。ならば、最期の勤めをいたす。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "皆の者、ここで祈祷を始めよ。我らを斬れば、熊野権現の罰が、たちどころに当たるであろう。"
+  },
+  {
+   "op": "nar",
+   "text": "山伏たちが数珠を揉み、祈りの声が関に響いた。富樫は、しばし黙った。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "……殊勝な覚悟。まことの山伏なら、勧進帳を持っておろう。読んで聞かせよ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "勧進帳を。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "東大寺再建の勧進なら、その趣意を書いた巻物があるはず。聞かせてもらおう。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_porter"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_hakama"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "bg",
+   "src": "scroll",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "scroll"
+  },
+  {
+   "op": "nar",
+   "text": "関の門前。富樫が、ならば勧進帳を読んでみせよ、と求めた。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_porter",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "勧進帳を読めと言われても、これはただの白紙。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "……読んで差し上げよう。"
+  },
+  {
+   "op": "nar",
+   "text": "弁慶は、何も書かれていない巻物を広げ、朗々と読み始めた。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "それつらつら思んみれば、大恩教主の秋の月は、涅槃の雲に隠れ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "生死長夜の長き夢、驚かすべき人もなし。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "ここに中ごろ、帝おわします。御名を聖武皇帝と申し奉る。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "最愛の夫人に別れ、恋慕やみがたく、涕泣眼にあらく、涙玉を貫く。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "東大寺を建立し給う。しかるに寿永の頃、炎上の災いに遭い、堂塔は灰となる。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "俊乗坊重源、諸国を勧進し、再建の功を果たさんとす。一紙半銭の奉財の輩は、現世にては無比の楽を誇り。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "当来にては、数千蓮華の上に座せん。帰命稽首、敬って白す！",
+   "eyes": "anger",
+   "mouth": "open"
+  },
+  {
+   "op": "nar",
+   "text": "富樫は、声が止まれば偽者と見ていた。だが、弁慶の声は、一度も途切れなかった。"
+  },
+  {
+   "op": "nar",
+   "text": "富樫は、巻物の中身をのぞこうと身を乗り出した。弁慶は、さっと巻物を胸に引き寄せた。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_porter"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "bg",
+   "src": "questioning",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "questioning"
+  },
+  {
+   "op": "nar",
+   "text": "関の広場。富樫は、ならば山伏の心得を問う、と言った。山伏問答の始まりである。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "extra_porter",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "勧進帳の声は見事であった。だが、山伏の装いの意味までは、にわか仕込みでは答えられまい。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "問う。山伏の装束の、その頭巾は、何を意味する。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "頭巾は五智の宝冠。仏の五つの知恵を、頭にいただくものでございます。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "篠懸と呼ぶ、その衣は。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "九会曼陀羅の柿の篠懸。胎蔵界と金剛界の仏の世界を、この身にまとっております。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "腰に下げた、その引敷は。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "獅子の座。山中で座るとき、この上に座れば、仏が座る獅子の座となりましょう。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "手に持つ金剛杖は。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "金剛杖は、悪魔を払い、険しい山道で身を支える。仏の智恵の杖でございます。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "では、山伏の九字の真言とは。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "九字は、臨・兵・闘・者・皆・陣・列・在・前。……ここで、その印を結んでお見せしましょうか。",
+   "eyes": "closed"
+  },
+  {
+   "op": "nar",
+   "text": "富樫は、問いが十あれば十、二十あれば二十、淀みなく答える弁慶に、言葉を失った。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "問いが十なら、十答える。だが、旅の目的まで疑われるのは、心外でござる。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "見事。山伏であることは、認めよう。門を開けよ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "疑ったこと、許されよ。勧進の志に、少しばかり寄進させていただく。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_porter"
+  },
+  {
+   "op": "bg",
+   "src": "blow",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "blow"
+  },
+  {
+   "op": "nar",
+   "text": "一行が門を通りかけたそのとき、番卒の一人が、最後尾の強力を指さした。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "rei_hakama",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "extra_porter",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "待たれよ。そこの強力。……笠を取って、顔を見せよ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "荷を担ぐ者にしては、指が細い。歩みにも、どこか品がある。判官殿に似ている、と番卒が申しておる。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_hakama",
+   "text": "……動くな。顔を上げるな。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "ここが刃の上だ。迷えば、全員が倒れる。",
+   "eyes": "closed"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "弁慶は、強力を打ちすえて叱る",
+     "jump": "m_strike"
+    },
+    {
+     "text": "弁慶は、富樫に正体を明かそうとする",
+     "jump": "m_reveal"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "m_strike"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "荷物持ちの分際で、歩みが遅い！　お前が遅れるから、皆が疑われるのだ！",
+   "eyes": "anger",
+   "mouth": "open"
+  },
+  {
+   "op": "nar",
+   "text": "弁慶は金剛杖を振り上げ、義経の肩を、二度、三度と打ちすえた。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_hakama",
+   "text": "痛みは、声に出さぬ。強力は、叱られて黙るものだ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_hakama",
+   "text": "弁慶、その杖をためらうな。私は、役を生きる。",
+   "eyes": "closed"
+  },
+  {
+   "op": "jump",
+   "to": "m_after"
+  },
+  {
+   "op": "label",
+   "id": "m_reveal"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "富樫殿、この者は……。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_hakama",
+   "text": "先達、何を言う。私は、ただの強力でございます。",
+   "eyes": "anger"
+  },
+  {
+   "op": "nar",
+   "text": "義経の目が、弁慶を止めた。弁慶は、唇を噛んで、杖を振り上げた。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "黙れ、遅いと言っておる！　お前のような者を連れているから、皆が疑われる！",
+   "eyes": "anger",
+   "mouth": "open"
+  },
+  {
+   "op": "nar",
+   "text": "金剛杖が、義経の肩を打った。"
+  },
+  {
+   "op": "label",
+   "id": "m_after"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "まだ疑われるなら、この強力、この場で打ち殺してご覧に入れよう！"
+  },
+  {
+   "op": "nar",
+   "text": "富樫は、しばらく弁慶の顔を見つめていた。弁慶の目には、涙が光っていた。"
+  },
+  {
+   "op": "nar",
+   "text": "主君を打つ家来がいるものか。だからこそ、本物に見える。……いや、だからこそ、本物と分かる。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "……もうよい。強力を打つその杖、見ておるこちらまで痛む。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "疑いは晴れた。通られよ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "富樫殿は、気づいた。それでも、通してくれた。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "打った手が、まだ震えている。……殿、早く、関を離れましょう。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_hakama",
+   "text": "振り返るな。富樫殿の顔を見れば、あの方の苦しみまで、背負うことになる。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_hakama"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_porter"
+  },
+  {
+   "op": "bg",
+   "src": "departure",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "departure"
+  },
+  {
+   "op": "nar",
+   "text": "関を越えた先の松林。一行は、足を止めて息をついた。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_hakama",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "extra_porter",
+   "pos": "right"
+  },
+  {
+   "op": "nar",
+   "text": "弁慶は義経の前にひざまずき、地に額をすりつけた。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "先ほどの無礼、命をもってお詫びします。主君を打った杖を、この腕ごと折ってしまいたい。",
+   "eyes": "crying"
+  },
+  {
+   "op": "say",
+   "actor": "rei_hakama",
+   "text": "命を守るための杖を、どうして責められよう。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_hakama",
+   "text": "お前が打たなければ、私は今頃、関の土の上だった。打たれた肩より、お前の手のほうが痛かろう。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "……殿。",
+   "eyes": "crying"
+  },
+  {
+   "op": "say",
+   "actor": "rei_hakama",
+   "text": "兄に追われ、家来に打たれ、それでも、私には、こうして泣いてくれる家来がいる。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "rei_hakama",
+   "text": "弁慶。私は、この世でいちばん、果報者かもしれぬ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "果報者は、私のほうでございます。命を懸けてお仕えできる主に、巡り会えた。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_hakama",
+   "text": "では二人とも果報者だ。……奥州に着いたら、この肩の痣を、笑い話にしよう。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "はい。何年たっても、笑い話にいたしましょう。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "rei_hakama",
+   "text": "富樫殿にも、いつか礼を言いたい。関守の役目を曲げてまで、道を開けてくれた。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "あの方は、きっと、罰を受けるでしょう。それでも、開けてくださった。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_hakama"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_porter"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "center"
+  },
+  {
+   "op": "nar",
+   "text": "富樫が、酒を持って、松林まで追ってきた。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "先ほどは、失礼をいたした。せめて、旅の安全を祈って、一献。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "関守としては、これ以上は申せぬ。ただ、先の道は険しい。お気をつけて行かれよ。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_porter",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "ありがたく、頂戴いたす。"
+  },
+  {
+   "op": "nar",
+   "text": "弁慶は、大杯を三度、飲み干した。そして、延年の舞を舞った。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "鳴るは滝の水、日は照るとも、絶えず、とうたり。……ここから先は、山伏の舞にて。"
+  },
+  {
+   "op": "nar",
+   "text": "富樫は、舞を見つめながら、静かに盃を置いた。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "見事な舞。……あの強力殿にも、よしなにお伝えくだされ。"
+  },
+  {
+   "op": "nar",
+   "text": "関守として敗れたのではない。人として、道を開けたのだ。富樫は、そう自分に言い聞かせた。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "三人とも、法を曲げた。その重さを忘れず、進もう。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_porter"
+  },
+  {
+   "op": "show",
+   "actor": "extra_porter",
+   "pos": "center"
+  },
+  {
+   "op": "nar",
+   "text": "一行が先へ行ったのを見届けると、弁慶は、関の方へ向き直り、深々と一礼した。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "富樫殿、このご恩は、生涯忘れませぬ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "さあ、殿を追う。この足で、奥州まで！",
+   "eyes": "anger",
+   "mouth": "open"
+  },
+  {
+   "op": "nar",
+   "text": "弁慶は、片足ずつ大きく跳ねるように、六方を踏んで、花道を駆けていった。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_porter"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "『勧進帳』、これにて幕です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "白紙の巻物を読み上げた知恵。主君を打ってまで守ろうとした忠義。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "そして、すべてを見抜いたうえで、道を開けた関守。三人とも、自分の役を、最後まで演じ切りました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "正しさと情けの間で迷ったとき、富樫のように、人として道を開ける勇気も、ありかもしれません。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

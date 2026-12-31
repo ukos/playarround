@@ -1,0 +1,758 @@
+{
+ "meta": {
+  "id": "three-strikes-white-bone",
+  "title": "西遊記・三打白骨精 ―見える姿と信じる心―",
+  "original": "『西遊記』三打白骨精（古典・著作権消滅）",
+  "adaptation": "moderate",
+  "format": "v3",
+  "minutes": 19,
+  "synopsis": "白骨精は娘、老婆、老人へ化けて三蔵を狙う。悟空は三度とも正体を見抜くが、三蔵には人を殺したように見え、破門される。悟空不在を突かれた三蔵が捕らわれ、八戒が花果山へ助けを求める。",
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "孫悟空",
+   "actor": "sasuke",
+   "costume": "default"
+  },
+  {
+   "role": "三蔵法師",
+   "actor": "rei_kimono",
+   "costume": "default"
+  },
+  {
+   "role": "猪八戒",
+   "actor": "gou",
+   "costume": "default"
+  },
+  {
+   "role": "沙悟浄",
+   "actor": "kurogane",
+   "costume": "default"
+  },
+  {
+   "role": "白骨精",
+   "actor": "extra_skeleton",
+   "costume": "default"
+  },
+  {
+   "role": "村娘の姿",
+   "actor": "mei",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "mountain": "bg/white-bone-mountain-2048x1152.webp",
+  "grove": "bg/meal-grove-2048x1152.webp",
+  "illusion": "bg/three-disguises-path-2048x1152.webp",
+  "cave": "bg/white-bone-cave-2048x1152.webp",
+  "return": "bg/pilgrims-reunion-road-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "目に見える姿と、本当の姿。どちらを信じますか。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "『西遊記』より「三打白骨精」。白い骨の妖怪が、三度姿を変えて、三蔵法師を狙います。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "悟空は三度とも見抜きます。でも、お師匠さまには、悟空が人を殺したようにしか見えません。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "信じてもらえない弟子と、信じられない師匠。山道の旅の、苦い一幕です。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "mountain",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "mountain"
+  },
+  {
+   "op": "nar",
+   "text": "険しい山道。岩陰に、白い骨が積み重なっている。その骨が、かたかたと鳴った。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_skeleton",
+   "pos": "center"
+  },
+  {
+   "op": "nar",
+   "text": "白骨の妖怪は、三蔵法師の肉を食べれば不老長寿になれるという噂を聞いていた。"
+  },
+  {
+   "op": "nar",
+   "text": "ただし、あの猿がそばにいるうちは、手が出せない。妖怪は、骨を鳴らして笑った。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_skeleton"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "sasuke",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "gou",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "悟空、腹が減りました。この山には、人家もないのですか。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "南の山に、桃が実っているのが見えた。ひとっ飛び、取ってきます。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "お師匠さま、俺が戻るまで、この輪の中から出ないでください。輪の中なら、妖怪は入れない。"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "兄貴は心配性だなあ。俺と沙悟浄がいれば十分だよ。",
+   "eyes": "fun"
+  },
+  {
+   "op": "hide",
+   "actor": "sasuke"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "hide",
+   "actor": "gou"
+  },
+  {
+   "op": "bg",
+   "src": "grove",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "grove"
+  },
+  {
+   "op": "nar",
+   "text": "林の空地。一行が休んでいると、籠を提げた若い娘が、にこにこと近づいてきた。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "mei",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "mei",
+   "text": "お坊さま、お腹がすいていらっしゃるでしょう。夫のために作ったお粥と、蒸しまんじゅうです。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "なんとありがたい。ですが、ご主人の分を、いただくわけには。",
+   "eyes": "joy"
+  },
+  {
+   "op": "show",
+   "actor": "gou",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "お師匠さま、遠慮は体に毒ですよ。せっかくの好意だ、いただきましょう。",
+   "eyes": "joy"
+  },
+  {
+   "op": "nar",
+   "text": "その時、雲の上から悟空が戻ってきた。娘の顔を見るなり、如意棒を振り上げた。"
+  },
+  {
+   "op": "hide",
+   "actor": "gou"
+  },
+  {
+   "op": "show",
+   "actor": "sasuke",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "妖怪め、化けたって、俺の目はごまかせない！",
+   "eyes": "anger",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "悟空、やめなさい！",
+   "eyes": "surprise"
+  },
+  {
+   "op": "nar",
+   "text": "如意棒が振り下ろされた。娘は倒れ、魂は煙のように抜けて逃げた。籠の中は、ウジ虫とカエルに変わった。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "なんということを。何の罪もない娘を……。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "籠の中を見てください。粥じゃない、虫です。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "目の錯覚です。お前が殺したのです。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "hide",
+   "actor": "mei"
+  },
+  {
+   "op": "hide",
+   "actor": "sasuke"
+  },
+  {
+   "op": "bg",
+   "src": "illusion",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "illusion"
+  },
+  {
+   "op": "nar",
+   "text": "山路。今度は、杖をついた老婆が、泣きながら歩いてきた。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_skeleton",
+   "pos": "center"
+  },
+  {
+   "op": "nar",
+   "text": "白骨の妖怪は、まだ消えていなかった。抜け殻を残して、別の姿に化けたのだ。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_skeleton"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "sasuke",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "ほら、娘の母親が、娘を探しに来た。お前のせいで……。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "あれも同じ妖怪です。娘と同じ匂いがする。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "悟空、手を出してはなりません。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "……出しますよ。お師匠さまが食われるよりはましだ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "nar",
+   "text": "二度目の如意棒が、老婆を打ち倒した。抜け殻だけが、道に転がった。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "二人も殺した！　悟空、次に殺したら、破門です！",
+   "eyes": "anger"
+  },
+  {
+   "op": "show",
+   "actor": "gou",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "兄貴、さすがにやりすぎだぜ。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "八戒、お前、妖怪の匂いが分からないのか。"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "俺の鼻は、まんじゅうの匂いしか分からない。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "hide",
+   "actor": "sasuke"
+  },
+  {
+   "op": "hide",
+   "actor": "gou"
+  },
+  {
+   "op": "nar",
+   "text": "三度目。今度は、白い髭の老人が、娘と妻を探して現れた。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "sasuke",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "お師匠さま、あれも妖怪です。今度こそ、ちゃんと見てください。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "見えています。年老いた父親が、泣いている姿が。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "悟空は、妖怪を打つ前に山の神を呼ぶ",
+     "jump": "m_witness"
+    },
+    {
+     "text": "悟空は、何も言わずに打つ",
+     "jump": "m_strike"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "m_witness"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "山の神、土地の神、出てこい！　こいつの逃げ道を、ふさいでおけ！"
+  },
+  {
+   "op": "nar",
+   "text": "悟空は神々に逃げ道をふさがせ、三度目の如意棒で、妖怪の正体を打ち砕いた。"
+  },
+  {
+   "op": "jump",
+   "to": "m_bones"
+  },
+  {
+   "op": "label",
+   "id": "m_strike"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "信じてもらえなくても、いい。",
+   "eyes": "closed"
+  },
+  {
+   "op": "nar",
+   "text": "悟空は、黙って三度目の如意棒を振り下ろした。"
+  },
+  {
+   "op": "label",
+   "id": "m_bones"
+  },
+  {
+   "op": "nar",
+   "text": "老人の姿が崩れ、そこに残ったのは、白い骨の山だった。背骨に、「白骨夫人」と刻まれていた。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "見てください。骨です。これが、あの娘とお婆さんとお爺さんの正体です。"
+  },
+  {
+   "op": "show",
+   "actor": "gou",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "骨に名前を書いて、化けたように見せかけたんだよ。兄貴の得意な手品さ。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "悟空、もう沢山です。お前とは、ここでお別れです。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "お師匠さま……。",
+   "eyes": "crying"
+  },
+  {
+   "op": "nar",
+   "text": "悟空は、師匠に三度頭を下げると、雲に乗って、花果山へ帰っていった。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "hide",
+   "actor": "sasuke"
+  },
+  {
+   "op": "hide",
+   "actor": "gou"
+  },
+  {
+   "op": "bg",
+   "src": "cave",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "cave"
+  },
+  {
+   "op": "nar",
+   "text": "冷たい骨の洞窟。縛られた三蔵法師のまわりで、妖怪の手下たちが鍋を煮ている。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "悟空の言ったことは、本当だったのか……。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "見える姿ばかりを信じて、見えないものを見ている弟子を、追い払ってしまった。"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "八戒が、花果山へ悟空の兄貴を呼びに行きました。……来てくれるでしょうか。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "来なくても、文句は言えません。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "bg",
+   "src": "mountain",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "mountain"
+  },
+  {
+   "op": "nar",
+   "text": "遠い花果山。桃の木の下で、悟空が寝そべっている。"
+  },
+  {
+   "op": "show",
+   "actor": "sasuke",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "gou",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "兄貴、頼む！　お師匠さまが捕まった！"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "俺は破門された身だ。お前と沙悟浄で何とかしろ。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "お師匠さまが、最後に、悟空の名前を呼んでたんだ。悪かったって。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "……ちっ。桃をあと一つ食べてから行こうと思ってたのに。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "筋斗雲、全速力！",
+   "eyes": "anger",
+   "mouth": "open"
+  },
+  {
+   "op": "hide",
+   "actor": "sasuke"
+  },
+  {
+   "op": "hide",
+   "actor": "gou"
+  },
+  {
+   "op": "bg",
+   "src": "cave",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "cave"
+  },
+  {
+   "op": "nar",
+   "text": "骨の洞窟に、金色の雲が飛び込んだ。"
+  },
+  {
+   "op": "nar",
+   "text": "骨の山の残りに巣くっていた手下の妖怪どもは、如意棒のひと振りで、散り散りに逃げていった。"
+  },
+  {
+   "op": "show",
+   "actor": "sasuke",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "悟空……。",
+   "eyes": "crying"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "遅くなりました、お師匠さま。……三度とも、中身は、あいつでしたよ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "sasuke"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "bg",
+   "src": "return",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "return"
+  },
+  {
+   "op": "nar",
+   "text": "夕方の道。一行がまた、一列になって歩いている。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "sasuke",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "gou",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "悟空。あなたの目に見えていたものを、私は見ようとしなかった。許してください。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "お師匠さまの目は、優しすぎるんですよ。俺の目は、意地悪にできてる。だから、二人でちょうどいい。"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "俺は相変わらず、食い物の匂いにしか鼻が利かないけどな。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "それなら、まんじゅうが出てきたら、まず悟空に見てもらいましょう。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "任せてください。本物だったら、半分ずつ。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "hide",
+   "actor": "sasuke"
+  },
+  {
+   "op": "hide",
+   "actor": "gou"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "「三打白骨精」、これにて幕です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "目に見える姿は、娘、老婆、老人。でも本当の姿は、白い骨の妖怪でした。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "信じてもらえなくても、悟空はお師匠さまを守り続けました。そしてお師匠さまは、最後に謝りました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "見えているものと、本当のこと。迷ったら、自分を一番よく見ている人の声も、聞いてみてください。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

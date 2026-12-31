@@ -1,0 +1,1268 @@
+{
+ "meta": {
+  "id": "candide",
+  "number": 178,
+  "title": "カンディード ―それでも庭を耕す―",
+  "original": "ヴォルテール『カンディード』から新規脚色",
+  "category": "寓話・風刺",
+  "adaptation": "moderate",
+  "format": "v3",
+  "minutes": 43,
+  "synopsis": "楽天主義を教えられた青年が戦争、震災、宗教裁判、黄金郷、富の喪失を経て、小さな庭を耕す結論へ至る。",
+  "theme": "最善だと言い張る思想より、目の前の仕事と他者への責任が世界を少し良くする",
+  "chapters": [
+   {
+    "id": "main",
+    "title": "本編",
+    "scenes": [
+     "best_castle",
+     "war_quake",
+     "eldorado",
+     "lost_riches",
+     "cultivate_garden"
+    ]
+   }
+  ],
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "カンディード",
+   "actor": "tanurio",
+   "costume": "default"
+  },
+  {
+   "role": "パングロス",
+   "actor": "nibulus",
+   "costume": "default"
+  },
+  {
+   "role": "キュネゴンド",
+   "actor": "yui",
+   "costume": "default"
+  },
+  {
+   "role": "マルタン",
+   "actor": "kurogane",
+   "costume": "default"
+  },
+  {
+   "role": "老農夫",
+   "actor": "iwao",
+   "costume": "default"
+  },
+  {
+   "role": "語り手",
+   "actor": "nono_jester",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "best_castle": "bg/candide-best_castle-2048x1152.webp",
+  "war_quake": "bg/candide-war_quake-2048x1152.webp",
+  "eldorado": "bg/candide-eldorado-2048x1152.webp",
+  "lost_riches": "bg/candide-lost_riches-2048x1152.webp",
+  "cultivate_garden": "bg/candide-cultivate_garden-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "十八世紀、ドイツのウェストファリア。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "トゥンダー・テン・トロンク男爵の城に、心のまっすぐな青年が、暮らしておりました。名を、カンディード。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "家庭教師は、哲学者パングロス。口ぐせは、こうです。「この世は、ありうるすべての世界のうちで、最善の世界である」。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "ヴォルテール『カンディード』。この教えを、胸に抱いた青年が、世界じゅうで、ひどい目に遭い続ける、風刺の物語でございます。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "最善だと、言い張る思想より、目の前の仕事と、隣の人への責任が、世界を、少しだけ、良くする。……さあ、まいりましょう。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "best_castle",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "best_castle"
+  },
+  {
+   "op": "nar",
+   "text": "男爵の城。広間。窓が、いくつもある、立派な城。"
+  },
+  {
+   "op": "nar",
+   "text": "……ただし、ウェストファリアの基準で。パングロスが、黒板の前で、講義をしている。"
+  },
+  {
+   "op": "show",
+   "actor": "nibulus",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "tanurio",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "カンディード君。……鼻は、何のために、あるか。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……息を、するため、でしょうか。"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "違う。……眼鏡を、かけるためだ。だから、我々には、鼻があり、そして、眼鏡がある。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……そういう、ことだったのか！"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "足は、何のために、あるか。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……歩くため。"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "違う。……靴下を、はくためだ。だから、我々は、靴下を、はいている。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……先生は、何でも、ご存じだ！",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "すべてのことには、理由がある。……そして、すべては、最善の、ために、ある。"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "この城は、世界で、いちばん美しい城だ。男爵は、世界で、いちばん偉い男爵だ。……ゆえに、この世は、最善の世界である。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……最善の、世界。"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "そうだ。……雨も、最善。雷も、最善。私の、この、薄い髪も、最善だ。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "先生の、髪まで！",
+   "eyes": "joy"
+  },
+  {
+   "op": "hide",
+   "actor": "nibulus"
+  },
+  {
+   "op": "hide",
+   "actor": "tanurio"
+  },
+  {
+   "op": "show",
+   "actor": "tanurio",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "right"
+  },
+  {
+   "op": "nar",
+   "text": "城の庭。衝立の陰。男爵の娘、キュネゴンドが、そっと、ハンカチを、落とした。カンディードが、拾った。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……キュネゴンドさま。……落とされましたよ。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……拾ってくださったのね、カンディード。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……手が、触れて、しまいました。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "触れたわ。"
+  },
+  {
+   "op": "nar",
+   "text": "二人は、衝立の陰で、そっと、口づけを、した。……その瞬間、男爵が、通りかかった。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……男爵さま！",
+   "eyes": "surprise"
+  },
+  {
+   "op": "nar",
+   "text": "男爵は、カンディードの尻を、思いきり、蹴り飛ばした。……城の門から、外へ。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "待って、お父さま！",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "hide",
+   "actor": "tanurio"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "show",
+   "actor": "tanurio",
+   "pos": "center"
+  },
+  {
+   "op": "nar",
+   "text": "城の外。冬の野原。カンディードは、雪の中に、座り込んでいる。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……追い出された。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……でも、先生は、言っていた。すべては、最善の、ために、ある。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……追い出されたのも、きっと、最善の、ためだ。……そうに、違いない。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……寒い。……おなかも、すいた。……これも、最善……なのかな。"
+  },
+  {
+   "op": "hide",
+   "actor": "tanurio"
+  },
+  {
+   "op": "bg",
+   "src": "war_quake",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "war_quake"
+  },
+  {
+   "op": "nar",
+   "text": "隣国の、町。兵士の、募集係が、カンディードに、酒を、おごった。"
+  },
+  {
+   "op": "nar",
+   "text": "……気がつくと、カンディードは、軍服を、着せられ、隊列に、並ばされていた。"
+  },
+  {
+   "op": "show",
+   "actor": "tanurio",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……僕は、いつ、兵隊に、なったんだろう。"
+  },
+  {
+   "op": "nar",
+   "text": "戦場。大砲が、鳴る。両軍で、何千人もの、兵士が、倒れていく。両軍の王が、それぞれ、勝利を、祝う、歌を、歌わせていた。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……どちらの王も、勝ったと、言っている。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "負けた人は、どこに、いるんだ。……死んだ人の、ことか。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……焼かれた村。……倒れた、母親と、子ども。……これが、最善の、世界の、ための、戦争なのか。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "nar",
+   "text": "カンディードは、死体の山を、越えて、逃げ出した。"
+  },
+  {
+   "op": "hide",
+   "actor": "tanurio"
+  },
+  {
+   "op": "show",
+   "actor": "tanurio",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "nibulus",
+   "pos": "right"
+  },
+  {
+   "op": "nar",
+   "text": "オランダの、町の、路地。物乞いが、一人、うずくまっている。顔は、ただれ、鼻は、欠けていた。"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "……カンディード君。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……先生！　……パングロス先生！　……その、お姿は！",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "病だ。……ある女中から、うつされた。……女中は、修道士から。修道士は、伯爵夫人から。……アメリカ大陸から、来た、病だ。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……そんな、ひどい。"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "ひどくは、ない。……この病が、なければ、アメリカから、チョコレートも、伝わらなかった。……ゆえに、これも、最善だ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……キュネゴンドさまは。……城の、皆は。"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "……城は、敵の兵士に、焼かれた。……男爵も、男爵夫人も、亡くなった。キュネゴンドさまも、……おそらく。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……城が、焼けて、しまった。",
+   "eyes": "crying"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "嘆くな。……すべては、最善の、ために。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……先生。……僕には、もう、その言葉が、よく、わかりません。"
+  },
+  {
+   "op": "hide",
+   "actor": "tanurio"
+  },
+  {
+   "op": "hide",
+   "actor": "nibulus"
+  },
+  {
+   "op": "show",
+   "actor": "tanurio",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "nibulus",
+   "pos": "right"
+  },
+  {
+   "op": "nar",
+   "text": "リスボン。港。二人を乗せた船が、港に、着いた、その瞬間。……大地が、揺れた。"
+  },
+  {
+   "op": "nar",
+   "text": "建物が、崩れる。炎が、上がる。港の水が、引き、そして、大波となって、押し寄せた。……一日で、三万人が、亡くなった。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……先生！　……この、地震も、最善ですか！"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "……地震は、リスボンに、起きる、べくして、起きた。……もし、起きなかったら、それは、最善では、なかったのだ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……瓦礫の下に、まだ、人が！"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "地中の、火が、海水と、まじり合い、……"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "先生、手伝ってください！　理由は、あとで！",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "理由を、知らずに、動くのは、哲学者の、恥だ。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "動かずに、理由を、話すのは、……人間の、恥です！"
+  },
+  {
+   "op": "nar",
+   "text": "カンディードは、瓦礫を、掘り始めた。……パングロスは、その横で、まだ、地震の理由を、説明し続けていた。"
+  },
+  {
+   "op": "hide",
+   "actor": "tanurio"
+  },
+  {
+   "op": "hide",
+   "actor": "nibulus"
+  },
+  {
+   "op": "bg",
+   "src": "eldorado",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "eldorado"
+  },
+  {
+   "op": "nar",
+   "text": "長い、長い、旅。宗教裁判で、パングロスは、火あぶりに、されかけた。"
+  },
+  {
+   "op": "nar",
+   "text": "カンディードは、鞭で、打たれた。……背中の傷が、まだ、うずいていた。"
+  },
+  {
+   "op": "show",
+   "actor": "tanurio",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……痛い。……でも、まだ、死んでは、いない。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……その声、まさか！"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……今の、声は。……まさか。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "カンディード……？"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……キュネゴンドさま……？"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……本当に、あなたなのね。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……キュネゴンドさま！　……生きて、いたんですね！"
+  },
+  {
+   "op": "nar",
+   "text": "二人は、向かい合ったまま、しばらく、動けなかった。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "生きていたわ。……売られて、買われて、また、売られて。……生きていたのよ。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……一緒に、逃げましょう。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "逃げても、また、すぐに、離ればなれに、なるわ。……この世は、そういう、ところだから。"
+  },
+  {
+   "op": "nar",
+   "text": "案の定、二人は、また、引き離された。キュネゴンドは、南米の総督に、連れ去られた。"
+  },
+  {
+   "op": "nar",
+   "text": "……カンディードは、南米の、奥地へ、逃げ込んだ。"
+  },
+  {
+   "op": "hide",
+   "actor": "tanurio"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "show",
+   "actor": "tanurio",
+   "pos": "center"
+  },
+  {
+   "op": "nar",
+   "text": "南米の、奥地。険しい山々を越え、川を下った先に、……信じられない国が、あった。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……道に、金が、転がっている。……子どもたちが、ルビーで、石蹴りを、している。"
+  },
+  {
+   "op": "nar",
+   "text": "黄金郷、エルドラド。……そこには、牢屋も、裁判所も、なかった。争いも、なかった。貧しい者も、いなかった。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……お祈りは、どうしているのですか。……何を、神に、願うのですか。"
+  },
+  {
+   "op": "nar",
+   "text": "国の老人が、答えた。……「何も、願いません。必要なものは、すべて、あるから。ただ、感謝するだけです」。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……ここが、最善の、世界だ。……先生の、言っていた、世界は、ここに、あった。",
+   "eyes": "closed"
+  },
+  {
+   "op": "nar",
+   "text": "けれど、ひと月後。カンディードは、王に、言った。……「この国を、出たいのです」。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……キュネゴンドさまを、迎えに、行きたい。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……それに、この国の、金の石を、外へ、持っていけば、……僕は、大金持ちに、なれる。"
+  },
+  {
+   "op": "nar",
+   "text": "王は、笑った。……そして、羊百頭に、金と宝石を、積ませて、カンディードを、見送った。"
+  },
+  {
+   "op": "hide",
+   "actor": "tanurio"
+  },
+  {
+   "op": "bg",
+   "src": "lost_riches",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "lost_riches"
+  },
+  {
+   "op": "nar",
+   "text": "南米の、港町。カンディードは、羊を、一頭、また一頭と、失っていった。詐欺師に、だまされ、沼に、沈み、盗賊に、奪われ。"
+  },
+  {
+   "op": "show",
+   "actor": "tanurio",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "right"
+  },
+  {
+   "op": "nar",
+   "text": "港の、酒場。カンディードの前に、痩せた、陰気な男が、座っている。"
+  },
+  {
+   "op": "nar",
+   "text": "マルタン。……この町で、一番、不幸な男を、探して、雇った、旅の道連れ。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……マルタンさん。……百頭の、羊が、二頭に、なりました。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "……二頭も、残ったか。……運が、よいな。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……あなたは、どう、思いますか。この世は、最善ですか。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "最悪だ。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……最悪。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "人は、互いに、だまし、奪い、殺し合う。……それが、この世の、本当の、姿だ。私は、悲観論者だ。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……僕の先生は、楽観論者でした。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "君の先生は、鼻が、欠けたのでは、なかったか。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……ご存じ、なんですか。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "楽観論者は、たいてい、どこかが、欠けている。……現実を、見る、目とかな。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……では、悲観論者は。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "何も、欠けていない。……だから、何も、期待しない。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "tanurio"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "show",
+   "actor": "tanurio",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "right"
+  },
+  {
+   "op": "nar",
+   "text": "船の上。大西洋を、渡る。カンディードとマルタンは、毎日、議論を、している。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "マルタンさん。……あの船を、見てください。……沈みかけています。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "……海賊船だ。……今、我々の船に、撃たれて、沈んでいる。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "船長は、悪人でした。……悪人の船が、沈む。……これは、善いことですか。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "船の、乗組員たちは、悪人では、なかったかもしれない。……悪人の船長に、雇われた、ただの、船乗りだ。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……船乗りも、一緒に、沈む。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "善も悪も、一緒に、沈む。……それが、海だ。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……救命の、ボートを、出しましょう。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "悪人を、助けるのか。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "船乗りを、助けるんです。"
+  },
+  {
+   "op": "nar",
+   "text": "沈む船から、一頭の、赤い羊が、泳いで、こちらへ、向かってきた。……カンディードの、羊だった。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……僕の、羊だ！",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "……偶然だ。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……マルタンさん。……最善とも、最悪とも、言えないことが、ある。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "……それは、そうだ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "tanurio"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "show",
+   "actor": "tanurio",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "right"
+  },
+  {
+   "op": "nar",
+   "text": "長い、旅の、果て。トルコの、海辺。カンディードは、ついに、キュネゴンドを、見つけた。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……やっと、会えた。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……やっと、キュネゴンドさまに。"
+  },
+  {
+   "op": "nar",
+   "text": "キュネゴンドの顔は、日に焼け、しわが、刻まれていた。……かつての、城の、美しい娘の、面影は、もう、ほとんど、なかった。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……醜く、なったでしょう。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……そんな、ことは。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……あなたは、生き延びた。……それが、何より、です。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "……善い、答えだ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "キュネゴンドさま。……結婚、してください。……約束、しましたから。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "……約束を、守る楽観論者は、珍しい。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……まだ、約束を、覚えて、いたの。",
+   "eyes": "crying"
+  },
+  {
+   "op": "hide",
+   "actor": "tanurio"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "bg",
+   "src": "cultivate_garden",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "cultivate_garden"
+  },
+  {
+   "op": "nar",
+   "text": "トルコの、海辺の、小さな農場。カンディードは、残った金で、農場を、買った。"
+  },
+  {
+   "op": "nar",
+   "text": "……パングロスも、生きていた。皆が、そこに、集まって、暮らし始めた。"
+  },
+  {
+   "op": "show",
+   "actor": "tanurio",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "nibulus",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "……カンディード君。……考えてみたまえ。"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "もし、君が、城を追い出されなかったら。……もし、戦争に、巻き込まれなかったら。……もし、黄金郷へ、行かなかったら。"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "……君は、今、ここで、農場の、主に、なっていなかった。……ゆえに、すべては、最善の、ために。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "……また、始まった。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……先生。……それは、よく、わかりました。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "でも、今は、……畑を、耕さないと。"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "……畑を。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "hide",
+   "actor": "tanurio"
+  },
+  {
+   "op": "hide",
+   "actor": "nibulus"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "show",
+   "actor": "tanurio",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "right"
+  },
+  {
+   "op": "nar",
+   "text": "農場の、隣の、畑。老農夫が、黙々と、鍬を、振るっている。カンディードが、話しかけた。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……おじいさん。……都では、昨日、大臣が、二人、処刑されたそうです。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "……聞いたことも、ない。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "ご存じ、ないのですか。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "都のことは、知らん。……知ろうとも、思わん。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "わしは、この畑を、耕す。……家族と、息子たちと、一緒に。……働けば、三つの、悪いことから、遠ざかる。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……悪いことが、三つ、ですか。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "退屈。……悪徳。……それに、貧乏。"
+  },
+  {
+   "op": "nar",
+   "text": "老農夫は、家に、カンディードたちを、招いた。……庭で採れた、果物と、甘い、シャーベットを、出してくれた。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……甘い。……陽の、味がする。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "甘いのは、わしの腕では、ない。……この夏の、日差しの、おかげだ。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "自分の、庭で、採れたものだ。……それ以上の、理由は、ない。"
+  },
+  {
+   "op": "hide",
+   "actor": "tanurio"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "show",
+   "actor": "tanurio",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "nibulus",
+   "pos": "right"
+  },
+  {
+   "op": "nar",
+   "text": "農場。夕方。皆が、それぞれの、仕事を、している。キュネゴンドは、菓子を、焼いている。マルタンは、薪を、割っている。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……キュネゴンド。……今日の、菓子は、うまい。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "毎日、焼いていたら、うまく、なったわ。……醜くなった顔も、焼き菓子は、気にしない。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "カンディード君。……私は、まだ、この世が、最善だと、思っている。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "先生は、それで、いいです。……先生は、先生の、言葉を、話してください。"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "……君の、考えは。"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "カンディードは、最善説を退ける",
+     "jump": "m_reject"
+    },
+    {
+     "text": "カンディードは、黙って畑に戻る",
+     "jump": "m_garden"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "m_reject"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "僕は、もう、この世が、最善か、最悪か、考えるのを、やめました。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……考えているあいだに、瓦礫の下の人は、死んでしまう。……羊は、沈んでしまう。"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "……それでも、哲学は、必要だよ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "必要です。……でも、哲学は、畑の、あとで。"
+  },
+  {
+   "op": "jump",
+   "to": "m_end"
+  },
+  {
+   "op": "label",
+   "id": "m_garden"
+  },
+  {
+   "op": "nar",
+   "text": "カンディードは、何も、答えなかった。……鍬を、持って、畑へ、出ていった。"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "……カンディード君。……答えは。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……あれが、答えよ。先生。"
+  },
+  {
+   "op": "label",
+   "id": "m_end"
+  },
+  {
+   "op": "hide",
+   "actor": "tanurio"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "nibulus"
+  },
+  {
+   "op": "show",
+   "actor": "tanurio",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……先生の、話は、いつも、すばらしい。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……でも、僕たちは、自分たちの、庭を、耕さなくては、なりません。"
+  },
+  {
+   "op": "hide",
+   "actor": "tanurio"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "ヴォルテール『カンディード』、これにて、閉幕でございます。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "世界は、最善でも、最悪でも、ありませんでした。……そして、最後に、カンディードが、見つけたのは、自分たちの、小さな庭。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "大きな思想より、隣の人と、分け合える、果物を。……ヴォルテールは、そう、書き残したのでございます。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

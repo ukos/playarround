@@ -1,0 +1,786 @@
+{
+ "meta": {
+  "id": "miminashi-hoichi",
+  "title": "耳無芳一の話 ―見えない御殿―",
+  "original": "小泉八雲『怪談』所収「耳無芳一の話」（著作権消滅）",
+  "adaptation": "moderate",
+  "format": "v3",
+  "minutes": 21,
+  "synopsis": "阿弥陀寺の芳一は、武者に招かれ高貴な聴衆へ平家物語を弾く。住職が跡を追うと、芳一は墓地で亡霊に囲まれていた。全身へ経文を書くが耳だけが漏れ、亡霊に両耳を奪われる。",
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "芳一",
+   "actor": "rei_kimono",
+   "costume": "default"
+  },
+  {
+   "role": "住職",
+   "actor": "extra_elder",
+   "costume": "default"
+  },
+  {
+   "role": "武者の亡霊",
+   "actor": "kurogane",
+   "costume": "default"
+  },
+  {
+   "role": "平家の姫君",
+   "actor": "mei",
+   "costume": "default"
+  },
+  {
+   "role": "寺男",
+   "actor": "extra_villager",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "temple": "bg/amidaji-temple-2048x1152.webp",
+  "ghost-road": "bg/ghost-procession-road-2048x1152.webp",
+  "hall": "bg/phantom-palace-hall-2048x1152.webp",
+  "cemetery": "bg/heike-cemetery-2048x1152.webp",
+  "sutra-room": "bg/sutra-inscription-room-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "下関の海は、八百年前、平家の一門が沈んだ海です。壇ノ浦の戦いと呼ばれています。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "その浜近くの阿弥陀寺に、目の見えない琵琶法師がいました。名を芳一といいます。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "小泉八雲が書き残した怪談『耳無芳一の話』。今夜は、その芳一の夏の夜を。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "琵琶の音が聞こえたら、誰が聴いているのか、どうぞ想像してください。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "temple",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "temple"
+  },
+  {
+   "op": "nar",
+   "text": "夏の夜の阿弥陀寺。芳一が、縁側で琵琶を抱いている。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "撥を当てると、弦の向こうに海が見えるようです。見えたことなど、一度もないのに。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "目に見えなくても、波の音と人の息で、壇ノ浦は立ち上がります。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "芳一。お前の語りは、聞く者の胸に、海の冷たさまで連れてくる。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "その力を誇るより、語りを求める者の心をよく見なさい。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "はい。弾くたびに、沈んだ方々の名を、ひとつずつ呼ぶつもりで弾いております。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "よい心がけだ。今夜は檀家の法事で遅くなる。戸締まりを頼む。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "nar",
+   "text": "夜更け。裏門のほうから、鎧の擦れる音と、重い足音が近づいてきた。"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "芳一。我が主が、お前の琵琶を望んでいる。支度して参れ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "どなたさまでしょう。お声に、ずいぶんと威厳がございますが。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "身分の高いお方が、この近くに逗留しておられる。それ以上は問うな。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "夜更けの招きでも、物語を待つ方がいるなら、参りましょう。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "bg",
+   "src": "ghost-road",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "ghost-road"
+  },
+  {
+   "op": "nar",
+   "text": "武者に手を引かれ、芳一は暗い道を行く。草を踏む音、遠い波の音。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "石畳の響き、門の軋み、大勢の衣擦れ。立派な御殿なのですね。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "足元に気をつけよ。段がある。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "女の方々の、ひそやかな声も聞こえます。お香の匂いも。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "問うな。お前はただ、最も悲しい段を、心を尽くして語れ。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "bg",
+   "src": "hall",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "hall"
+  },
+  {
+   "op": "nar",
+   "text": "芳一の耳に聞こえる御殿。上座に貴い気配、左右に居並ぶ人々の息遣い。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "mei",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "mei",
+   "text": "芳一とやら。壇ノ浦の段を所望します。"
+  },
+  {
+   "op": "say",
+   "actor": "mei",
+   "text": "あの日を、勝者の記録ではなく、沈んだ者の心から語ってください。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "では、波に残った名を一つずつ、琵琶の音へ戻します。"
+  },
+  {
+   "op": "nar",
+   "text": "芳一が弾き語ると、御殿じゅうから、すすり泣く声が起こった。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "幼い帝を抱いた二位の尼が、波の下にも都がございます、と申し上げて、海へ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "海は敵も味方も同じように呑みました。その無情を、私は忘れません。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "mei",
+   "text": "あなたの音だけが、沈んだ私たちへ、今も岸を見せてくれます。",
+   "eyes": "crying"
+  },
+  {
+   "op": "say",
+   "actor": "mei",
+   "text": "今宵から六夜、続けて語りに来てほしい。ただし、このことは誰にも言ってはなりません。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "かしこまりました。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "hide",
+   "actor": "mei"
+  },
+  {
+   "op": "bg",
+   "src": "temple",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "temple"
+  },
+  {
+   "op": "nar",
+   "text": "翌晩も、その次の晩も、芳一は夜になると姿を消した。住職は異変に気づいた。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "extra_villager",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "芳一の寝床が空だ。芳一は、誰かに呼ばれている。足音を見失うな。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "承知しました。けれど境内の外へ、武者の影が続いています。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "雨の夜だ。提灯を持って、後を追ってくれ。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_villager"
+  },
+  {
+   "op": "bg",
+   "src": "cemetery",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "cemetery"
+  },
+  {
+   "op": "nar",
+   "text": "雨の墓地。安徳天皇の御陵の前に、芳一がひとり座って琵琶を弾いている。まわりに無数の青い鬼火。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_villager",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "芳一さん、そこは御殿ではない！　墓と鬼火に囲まれている！",
+   "eyes": "surprise"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "何を言うのです。姫君も武者も、こんなに静かに聴いている。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "静かなのは、誰も生きていないからです！　さあ、帰りましょう！"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "失礼です。皆さまの前で、語りの途中に。",
+   "eyes": "anger"
+  },
+  {
+   "op": "nar",
+   "text": "寺男は芳一を力ずくで抱きかかえ、寺へ連れ帰った。鬼火が、怒ったように揺れた。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_villager"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "bg",
+   "src": "temple",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "temple"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "芳一、お前が弾いていたのは、平家の墓の前だ。お前は死者に呼ばれていた。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……あの姫君の涙も、武者の声も、この世のものではなかったのですか。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "あの方々は、忘れられる痛みに苦しんでいる。今夜も待っている。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "同情は尊い。だが、生きたお前まで連れて行かれてはならない。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "でも、約束したのです。六夜、語りに参ると。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "その約束を守れば、お前は八つ裂きにされる。今夜は、わしにも法事がある。手を打たねば。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "bg",
+   "src": "sutra-room",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "sutra-room"
+  },
+  {
+   "op": "nar",
+   "text": "寺の一室。住職と弟子が、芳一の裸の体に、筆で般若心経を書いていく。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "extra_villager",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "指の先から足の裏まで、一寸も白い所を残してはいけない。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "灯りを近づけます。肩、背、胸、脚。確かめながら書きます。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "頭も顔も書き終えました。これで全身、残すところはありません。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "今夜、誰が呼んでも、決して返事をしてはならぬ。動いてもならぬ。座ったまま、黙っていなさい。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "語りたい心を抑える方が、琵琶を弾くより難しいのですね。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "今夜だけ耐えなさい。沈黙が、お前の命を守る演奏になる。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_villager"
+  },
+  {
+   "op": "nar",
+   "text": "夜更け。縁側に、重い足音が上がってきた。"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "芳一。……芳一。返事がない。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "琵琶はある。だが、芳一の姿がない。……いや、待て。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "芳一はおらぬ。だが、耳だけがここにある。宙に、耳が二つ浮いている。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "声を出してはいけない。痛みが来ても、夜明けまで耐える。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "返事をする口がないのなら、仕方がない。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "せめて、この耳を主へ届けよう。使者が怠ったと思われぬために。"
+  },
+  {
+   "op": "nar",
+   "text": "武者は膝をつき、宙に浮く耳へ、そっと手を伸ばした。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "許せ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……堪える。",
+   "eyes": "closed"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "nar",
+   "text": "闇の中で、引きちぎる音がした。声は、聞こえなかった。"
+  },
+  {
+   "op": "bg",
+   "src": "sutra-room",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "sutra-room"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "両の耳、確かに受け取った。"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "nar",
+   "text": "静けさが戻った。芳一はまだ、座ったまま動かない。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……耳が。両の耳が。",
+   "eyes": "crying"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "芳一！　……私の落ち度だ。守ると言いながら、最も大切な所を残した。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "弟子と二人で経を書いたとき、耳だけを、確かめなかった。許してくれ。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "生きています。ならば、この痛みも物語の一部として抱えます。"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "芳一は、平家の方々にもう一度会いたいと言う",
+     "jump": "m_meet"
+    },
+    {
+     "text": "芳一は、もう墓へは行かないと言う",
+     "jump": "m_stay"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "m_meet"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "毎夜は参れません。でも、皆さんの名を、生者へ語り継ぎます。"
+  },
+  {
+   "op": "show",
+   "actor": "mei",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "mei",
+   "text": "それでよいのです。忘れられるより、正しく思い出されるほうを、私たちは望みます。"
+  },
+  {
+   "op": "hide",
+   "actor": "mei"
+  },
+  {
+   "op": "jump",
+   "to": "m_after"
+  },
+  {
+   "op": "label",
+   "id": "m_stay"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "もう墓へは参りません。その代わり、明日からの琵琶は、いつもあの方々に向けて弾きます。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "鎮めの経と、お前の語りとで、二重に弔おう。"
+  },
+  {
+   "op": "label",
+   "id": "m_after"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "center"
+  },
+  {
+   "op": "nar",
+   "text": "傷はやがて癒え、この不思議な話は国じゅうに広まった。人々は彼を、耳無芳一と呼んだ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "人は、私の耳を見に来る。でも帰るときには、平家の名を持ち帰る。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "耳を失っても、海の音は、前よりはっきり聞こえる気がします。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "『耳無芳一の話』、これにて幕です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "芳一の琵琶は、死者に忘れられたくないと願わせるほど、哀しく美しい語りでした。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "経が守れなかったのは、耳。誰も確かめなかった、たった一か所でした。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "大事なことほど、最後にもう一度、隅まで見直しておきたいものです。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

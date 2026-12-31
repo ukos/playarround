@@ -1,0 +1,1022 @@
+{
+ "meta": {
+  "id": "botchan",
+  "title": "坊っちゃん ―曲がったものは嫌いだ―",
+  "original": "夏目漱石『坊っちゃん』（著作権消滅）",
+  "adaptation": "moderate",
+  "format": "v3",
+  "minutes": 18,
+  "synopsis": "無鉄砲な江戸っ子が四国の中学校に赴任し、赤シャツら曲がった大人たちとぶつかる。故郷で待つ女中の清だけが、そのまっすぐさを信じている。観客は、坊っちゃんが赤シャツにどう決着をつけるかを選ぶ。",
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "坊っちゃん",
+   "actor": "rei_casual",
+   "costume": "default"
+  },
+  {
+   "role": "山嵐",
+   "actor": "extra_craftsman",
+   "costume": "default"
+  },
+  {
+   "role": "赤シャツ",
+   "actor": "iwao",
+   "costume": "default"
+  },
+  {
+   "role": "野だいこ",
+   "actor": "nibulus",
+   "costume": "default"
+  },
+  {
+   "role": "マドンナ",
+   "actor": "akane",
+   "costume": "default"
+  },
+  {
+   "role": "清",
+   "actor": "extra_elf",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "tokyo": "bg/tokyo-2048x1152.webp",
+  "school": "bg/school-2048x1152.webp",
+  "onsen": "bg/onsen-2048x1152.webp",
+  "riverbank": "bg/riverbank-2048x1152.webp",
+  "inn": "bg/inn-2048x1152.webp",
+  "return": "bg/return-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "「親譲りの無鉄砲で、小供の時から損ばかりしている」。夏目漱石『坊っちゃん』の、有名な書き出しです。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "二階から飛び降りて腰を抜かし、ナイフで指を切って見せる。そんな江戸っ子が、四国の中学校の先生になります。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "曲がったことが大嫌い。だから、曲がった大人たちと、ぶつかってばかり。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "正しいと思ったら、まっすぐ突っ込む。その先に何があるか、見届けてください。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "tokyo",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "tokyo"
+  },
+  {
+   "op": "nar",
+   "text": "東京、新橋の駅。汽車を待つ若い教師と、年老いた女中の清。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elf",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elf",
+   "text": "坊っちゃん、四国はずいぶん遠いそうですね。お土産は、越後の笹飴がいいです。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "越後は反対方向だよ、清。四国だろうが月だろうが、教師なら飯は食える。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elf",
+   "text": "坊っちゃんは、まっすぐでいいご気性です。乱暴でも、卑怯だけはしない人です。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "褒めるなよ。帰れなくなるじゃないか。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elf",
+   "text": "帰る場所は残しておきます。だから、胸を張って行きなさい。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "親にも兄貴にも好かれなかった。俺を本気でかわいがってくれたのは、清だけだ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elf",
+   "text": "坊っちゃん、手紙をくださいね。字が下手でもかまいません。清は、坊っちゃんの字なら読めます。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "手紙は苦手だ。……でも、書く。下宿が決まったら、一番に書く。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elf",
+   "text": "向こうで、悪い人に騙されませんように。坊っちゃんは、人を疑うのが下手だから。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "疑うのは下手でも、嘘を見抜くのは得意だ。安心しろ。"
+  },
+  {
+   "op": "nar",
+   "text": "汽車が動き出した。窓から振り返ると、清はいつまでも、ホームに小さく立っていた。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "清の目が、少し濡れていた。俺の目も、少し、煤が入ったらしい。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elf"
+  },
+  {
+   "op": "bg",
+   "src": "school",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "school"
+  },
+  {
+   "op": "nar",
+   "text": "四国の中学校。職員室には、変わった先生ばかりがそろっている。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "nibulus",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "いやあ、東京の方。お若い。お元気。……東京者は、反応が派手で、観察しがいがありますねえ。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "人を笑う暇があるなら、答案の一枚でも読め。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "教頭の私は、文学士でしてね。いつも赤いシャツを着ています。赤は体にいいそうで。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "心の中で「赤シャツ」と名付けた。こっちの太鼓持ちは「野だいこ」だ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "君、教師というものは、生徒の模範でなければなりません。言葉遣いも、身なりも。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "俺は、べらんめえで育った。急に丁寧には、なれません。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "なれますよ。私も昔は、田舎者でしたから。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "教頭先生は、本当に、人格者でいらっしゃいますなあ。"
+  },
+  {
+   "op": "hide",
+   "actor": "nibulus"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "show",
+   "actor": "extra_craftsman",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "数学の主任の堀田だ。生徒は、俺のことを山嵐と呼ぶ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "……あんたとは、なんだか気が合いそうだ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "下宿は決まったか。骨董屋の二階なら空いている。主人が、やたらと掛け軸を売りつけてくるがな。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "掛け軸はいらない。屋根と布団があれば十分だ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "江戸っ子は、話が早くていい。",
+   "eyes": "fun"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_craftsman"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "left"
+  },
+  {
+   "op": "nar",
+   "text": "黒板に大きく、「天麩羅先生」と書いてあった。昨夜、町の店で天ぷらそばを四杯食べたのを、生徒に見られていた。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "生徒は俺を天ぷら先生と呼ぶ。食べた物まで、授業になるのか。",
+   "eyes": "anger"
+  },
+  {
+   "op": "nar",
+   "text": "宿直の夜には、布団の中に、イナゴが五十匹ほど入れられていた。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "誰だ、こんなことをした奴は！　名乗り出ろ！",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "謝れば許す。黙っているのが、いちばん卑怯だ。"
+  },
+  {
+   "op": "nar",
+   "text": "寄宿舎の廊下で、生徒たちは、どんどんと床を踏み鳴らしてから、しんと静まり返った。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "踏み鳴らしたのは誰だ。……寝たふりをするな。いびきが、下手すぎる。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "いたずらしたなら、したと言え。言わないなら、それは、いたずらじゃない。卑怯だ。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_craftsman",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "からかいに腹を立てるな。だが、嘘を教える大人には怒れ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "生徒のいたずらより、黙って見ている先生たちのほうが、よほど気に食わない。"
+  },
+  {
+   "op": "nar",
+   "text": "職員会議。生徒の処分をめぐって、赤シャツは長々と、穏便に、と繰り返した。"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "生徒も若気の至り。ここは寛大に、教育的配慮をもって……。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "寛大と、ずるずるは違う。悪いことをしたなら、悪いと言ってやるのが教育だ。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "坊っちゃんの言うとおりだ。罰は軽くていい。だが、謝らせろ。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "……多数決にしましょう。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_craftsman"
+  },
+  {
+   "op": "bg",
+   "src": "onsen",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "onsen"
+  },
+  {
+   "op": "nar",
+   "text": "温泉町。湯上がりの坊っちゃんが、団子屋の前を通りかかる。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "温泉は毎日入る。赤い手ぬぐいを下げていたら、生徒に「赤手ぬぐい」と呼ばれた。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "団子を二皿食べたら、翌日の黒板に「団子二皿七銭」。この町では、何も隠せない。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "湯船で泳いだら、翌日、湯屋の壁に「湯の中で泳ぐべからず」と貼り紙だ。俺ひとりのための貼り紙らしい。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "小さな町は、窮屈だ。でも、温泉は、いい湯だ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "坂の上のうらなり君が、遠くの学校へ転任になるそうです。家の事情とかで。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "うらなり君が？　あんなおとなしい人が、なぜ急に。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "本人の希望ですよ。学校には調和が必要です。正しさだけでは、人は動きません。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "赤シャツ先生は丁寧だ。だから、言葉の裏が余計に見えない。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "show",
+   "actor": "akane",
+   "pos": "right"
+  },
+  {
+   "op": "nar",
+   "text": "温泉の帰り道、色の白い、背の高い女性が、坊っちゃんの前を通り過ぎた。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "……あなたが、東京から来た新しい先生ね。うらなりさんの転任のこと、何か聞いていらっしゃる？"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "いや、何も。あんたは。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "何も聞いていらっしゃらないなら、いいの。皆さん、私の前では、何も話してくださらないから。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "あんたが、マドンナとかいう人か。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "そう呼ばれるのも、もう嫌。私には、ちゃんと名前があるのに。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "名前で呼ばれないのは、気分が悪いよな。俺も、天ぷら先生と呼ばれている。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "……少しだけ、笑ってしまいました。失礼。",
+   "eyes": "joy"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "hide",
+   "actor": "akane"
+  },
+  {
+   "op": "bg",
+   "src": "riverbank",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "riverbank"
+  },
+  {
+   "op": "nar",
+   "text": "川沿いの土手。夕暮れの道で、山嵐と坊っちゃんが話している。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "extra_craftsman",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "うらなり君には、婚約者がいた。町一番の美人の、マドンナと呼ばれるお嬢さんだ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "そのマドンナに、赤シャツが目をつけた。邪魔なうらなり君を、遠くへ飛ばしたというわけだ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "うらなり君の転任は、誰かの恋の都合で決まったのか。",
+   "eyes": "anger"
+  },
+  {
+   "op": "show",
+   "actor": "akane",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "私を賞品のように扱う噂も、もうたくさんです。私の気持ちは、誰も聞いてくれない。"
+  },
+  {
+   "op": "hide",
+   "actor": "akane"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "今すぐ赤シャツの家へ行って、一発殴ってくる。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "待て。証拠なしに殴れば、こちらが悪者になる。見張ろう。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "曲がったことを正すなら、まっすぐな手順も要るんだな。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "俺は、前はお前を誤解していた。赤シャツに、お前の悪口を吹き込まれてな。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "俺も、あんたに氷水をおごってもらった一銭五厘を、返さなきゃと思ってた。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "一銭五厘か。……律儀な奴だ。",
+   "eyes": "fun"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_craftsman"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "extra_craftsman",
+   "pos": "right"
+  },
+  {
+   "op": "nar",
+   "text": "学校では、生徒同士の喧嘩に、山嵐が巻き込まれた。その責任を問われ、山嵐は辞職させられることになった。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "喧嘩の仲裁に入ったのに、新聞には首謀者のように書かれましてね。残念です。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "新聞に書かせたのは、誰だ。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "さあ。噂というのは、羽が生えていますから。",
+   "eyes": "fun"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "その羽をつけたのは、あんたじゃないのか。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "証拠のないことを言うと、君の評判に傷がつきますよ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "坊っちゃん、今は引け。辞表を出す前に、やることがある。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_craftsman"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "bg",
+   "src": "inn",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "inn"
+  },
+  {
+   "op": "nar",
+   "text": "芸者宿の裏口。夜更け、山嵐と坊っちゃんが、物陰に隠れている。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "extra_craftsman",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "赤シャツは、マドンナの話をしておきながら、毎晩この宿で芸者遊びをしている。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "見たぞ。立派な演説のあとで、隠れて遊ぶ姿を。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "言葉と行いが違う。その一点を、逃すな。"
+  },
+  {
+   "op": "nar",
+   "text": "宿の戸が開き、赤シャツと野だいこが、上機嫌で出てきた。"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "な、なんですか、あなた方は。私生活を嗅ぎ回るとは、教育者の品位が疑われます。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "品位は看板じゃない。誰も見ていない時の振る舞いだ。"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "坊っちゃんは、その場で赤シャツを殴る",
+     "jump": "m_hit"
+    },
+    {
+     "text": "坊っちゃんは、殴らずに辞表を突きつける",
+     "jump": "m_quit"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "m_hit"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "うらなり君の分と、山嵐の分だ！",
+   "eyes": "anger"
+  },
+  {
+   "op": "nar",
+   "text": "坊っちゃんは赤シャツを、山嵐は野だいこを、拳で、さんざんにこらしめた。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "これで、すっきりした。……あとは、正々堂々、辞表だ。"
+  },
+  {
+   "op": "jump",
+   "to": "m_after"
+  },
+  {
+   "op": "label",
+   "id": "m_quit"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "殴る価値もない。俺は、こんな学校は辞める。辞表は、明日、校長に出す。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "俺もだ。証拠は、ちゃんと校長に渡してから辞めよう。"
+  },
+  {
+   "op": "label",
+   "id": "m_after"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "……ご自由に。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "すっきりしたか。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "ちっとも。殴っても辞めても、うらなり君は戻ってこない。マドンナも、自分の名前で呼ばれやしない。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "それでも、黙っていたら、俺たちも赤シャツの仲間だった。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_craftsman"
+  },
+  {
+   "op": "bg",
+   "src": "return",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "return"
+  },
+  {
+   "op": "nar",
+   "text": "東京へ戻る汽車の窓。四国の海が、遠ざかっていく。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "extra_craftsman",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "教師は辞める。逃げじゃない。あの場所で、嘘に慣れないためだ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "無鉄砲は直らない。でも、一人で正義を決める癖は、お互い直したいな。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "それなら、四国で得たものは、給料より大きい。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "東京で会ったら、また天ぷらそばでも食おう。今度は、四杯までにしておけ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "山嵐、あんたは、これからどうする。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "会津へ帰って、しばらく畑でも耕す。曲がった大根は、許してやるつもりだ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "大根なら、曲がってても、うまい。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "赤シャツは、これからも、ああいう顔で、教頭を続けるんだろうな。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "続ければいい。俺たちは、あの顔の前で、黙らなかった。それで十分だ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "五杯食べてやる。誰も黒板に書かないなら。",
+   "eyes": "fun"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_craftsman"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elf",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elf",
+   "text": "坊っちゃん、お帰りなさい。ずいぶん早く帰ってきましたね。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "清、また一緒に暮らそう。街鉄の技手になった。月給は、前より少ないけど。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elf",
+   "text": "戻ったら、今度は考えてから飛び出してください。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elf"
+  },
+  {
+   "op": "nar",
+   "text": "それから、一年。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "……清は、その翌年、肺炎で死んだ。坊っちゃんのお寺へ埋めてくれと、最後に言ったそうだ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "だから清の墓は、小日向の養源寺にある。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "越後の笹飴、結局、買ってやれなかった。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "『坊っちゃん』、これにて幕です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "曲がったものに、まっすぐぶつかって、損ばかりした若者。でも、嘘に慣れることだけは、しませんでした。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "そして、そのまっすぐさを、誰よりも信じてくれていたのは、ひとりの年老いた女中でした。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "あなたのまっすぐさを信じてくれる人を、どうか大事に。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

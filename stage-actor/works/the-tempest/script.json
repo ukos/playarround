@@ -1,0 +1,892 @@
+{
+ "meta": {
+  "id": "the-tempest",
+  "title": "テンペスト ―嵐をほどく島―",
+  "original": "William Shakespeare, The Tempest（原作著作権消滅）",
+  "adaptation": "free",
+  "format": "v3",
+  "minutes": 24,
+  "synopsis": "弟に国を奪われたプロスペローは、精霊エアリエルに命じて敵船を島へ導く。娘ミランダと王子ファーディナンドの愛、貴族たちの陰謀、キャリバンたちの反乱を見届け、最後に復讐ではなく赦しを選ぶ。",
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "ミランダ",
+   "actor": "rei_casual",
+   "costume": "default"
+  },
+  {
+   "role": "プロスペロー",
+   "actor": "extra_wizard",
+   "costume": "default"
+  },
+  {
+   "role": "エアリエル",
+   "actor": "shiro",
+   "costume": "default"
+  },
+  {
+   "role": "キャリバン",
+   "actor": "gou",
+   "costume": "default"
+  },
+  {
+   "role": "ファーディナンド",
+   "actor": "yui",
+   "costume": "default"
+  },
+  {
+   "role": "アントーニオ",
+   "actor": "nibulus",
+   "costume": "default"
+  },
+  {
+   "role": "アロンゾー",
+   "actor": "iwao",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "storm": "bg/tempest-sea-2048x1152.webp",
+  "cell": "bg/prospero-cell-2048x1152.webp",
+  "grove": "bg/enchanted-grove-2048x1152.webp",
+  "banquet": "bg/vanishing-banquet-2048x1152.webp",
+  "circle": "bg/forgiveness-circle-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "嵐の夜にようこそ。今宵はシェイクスピアが最後にひとりで書いた芝居、『テンペスト』です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "弟に国を奪われ、小舟で海へ流された公爵が、魔法使いとなって孤島に暮らしていました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "十二年後、その弟たちの船が、島の近くを通りかかります。公爵は杖を振り上げ、嵐を呼びました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "復讐か、それとも別の答えか。嵐がほどけるまで、お付き合いください。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "storm",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "storm"
+  },
+  {
+   "op": "nar",
+   "text": "魔法の嵐。帆柱が折れ、波が甲板を洗う。船の上で、王と貴族たちが叫んでいる。"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "nibulus",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "帆が裂けた！　ナポリの王が、こんな所で海の藻屑になるのか！",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "祈っている暇があったら、自分で縄でも引いてください、陛下。",
+   "eyes": "anger"
+  },
+  {
+   "op": "nar",
+   "text": "雷が落ち、船は真っ二つに割れた。乗っていた者たちは、次々と海へ投げ出された。"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "hide",
+   "actor": "nibulus"
+  },
+  {
+   "op": "bg",
+   "src": "cell",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "cell"
+  },
+  {
+   "op": "nar",
+   "text": "島の岩窟。本と杖。浜を見下ろす崖の上で、魔法使いと娘が嵐を見ている。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_wizard",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "エアリエル、よくやった。船を壊しても命は奪うな。一人ずつ、私の計画の場所へ導け。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "命を守る約束なら従います。けれど、私の自由もお忘れなく。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "忘れてはいない。あと二日だ。"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "父上、あの船には、名前も知らない人の恐怖があります。どうか止めて。",
+   "eyes": "crying"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "誰も死なせていない。ミランダ、お前には、私たちの過去を話す時だ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "十二年前、私はミラノの公爵だった。お前はまだ三つにもならなかった。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "私は学問へ逃げ、政を弟のアントーニオへ預けすぎた。その隙を、裏切りが満たした。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "弟はナポリの王と手を組み、私たち親子を、腐った小舟に乗せて海へ流したのだ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "裏切りは許せない。でも、今の嵐で同じ苦しみを返すのですか。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "……今は、眠りなさい。目覚めたら、続きを見せよう。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_wizard"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "show",
+   "actor": "extra_wizard",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "gou",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "この泉も岩も、先に名を知っていたのは俺だ。なぜ俺が、お前の下僕なのだ。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "お前に言葉を教えたのは私だ。そのお前が、娘に乱暴しようとした。"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "言葉をもらって、得をしたのは呪い方を覚えたことだけだ。"
+  },
+  {
+   "op": "hide",
+   "actor": "gou"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "船員も王も無事です。約束の仕事を果たしました。自由をください。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "あと二日だけ、力を貸してくれ。終われば、風より自由にする。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "二日ですね。指を折って数えておきます。",
+   "eyes": "joy"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_wizard"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "bg",
+   "src": "grove",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "grove"
+  },
+  {
+   "op": "nar",
+   "text": "島の森。どこからか歌声が聞こえる。王子ファーディナンドが、その声に導かれて歩いてくる。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "父は溺れた。そう思って泣いていたら、空気の中から、歌が聞こえた。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "人……？　父上以外の人間を、初めて見た。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "あなたは女神ですか。それとも、この島の娘ですか。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "ただの娘です。あなたも嵐で、家族を失ったのですか。ここでは、私が道を案内します。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "あなたの声を聞くと、この島が牢ではなく、新しい岸に思える。",
+   "eyes": "joy"
+  },
+  {
+   "op": "show",
+   "actor": "extra_wizard",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "言葉だけの愛なら、重さに負ける。この丸太を、日暮れまで運べ。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "喜んで。彼女を得るためでなく、約束を軽くしないために運びます。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "父上、ひどい。……私も手伝います。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "……恋が、魔法より早く育つとは。それでいい。試すふりを、もう少し続けよう。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_wizard"
+  },
+  {
+   "op": "nar",
+   "text": "森の別の場所で、王たちが眠りこけている。アントーニオだけが目を開けていた。"
+  },
+  {
+   "op": "show",
+   "actor": "nibulus",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "一度王座が空けば、座った者が王だ。剣を抜く好機だぞ。"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "眠りの底に刃が近づいています。目を開け、隣の影を見て。"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "今の歌は警告か。アントーニオ、その抜いた剣を説明せよ。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "獅子の吠え声が聞こえたので、陛下を守ろうと。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "嵐の直後にまた裏切りか……。だが、疑いが、私の手を止める。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "nibulus"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "show",
+   "actor": "gou",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "酒をくれるなら、魔法使いを倒す道を教える。島は、俺たちのものになる。",
+   "eyes": "joy"
+  },
+  {
+   "op": "nar",
+   "text": "キャリバンは、浜で拾った酔っぱらいの道化と執事に、魔法使いの寝首をかこうと持ちかけた。"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "本を奪え。あいつの力は、全部あの本の中にある。"
+  },
+  {
+   "op": "hide",
+   "actor": "gou"
+  },
+  {
+   "op": "bg",
+   "src": "banquet",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "banquet"
+  },
+  {
+   "op": "nar",
+   "text": "森の中に、突然、ごちそうの並んだ食卓が現れた。腹をすかせた王たちが、手を伸ばす。"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "nibulus",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "誰が用意したのだ。だが、腹が鳴ってたまらぬ。"
+  },
+  {
+   "op": "nar",
+   "text": "雷鳴。食卓は消え、翼を持った怪物の姿のエアリエルが現れた。"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "罪人ども、聞け！　お前たちは、ミラノの公爵と幼い娘を、海へ追い出した！",
+   "eyes": "anger",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "その罪を、海も岸も忘れていない。王よ、お前の息子が見つからないのは、その報いだ。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "息子が……。私の罪のせいで。",
+   "eyes": "crying"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "悪魔め！",
+   "eyes": "anger"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "hide",
+   "actor": "nibulus"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "show",
+   "actor": "extra_wizard",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "キャリバンと酔っぱらいの二人は、私の太鼓で沼へ誘っておきました。本には、指一本触れていません。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "皆の顔に、恐れが戻っています。ここから先は罰ですか、気づきですか。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "もし私が人間だったら、あの人たちを、かわいそうだと思うでしょう。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "空気でしかないお前が、彼らの苦しみを感じるというのか。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "彼らが悪くても、苦しみを眺め続ける父上の顔は悲しいです。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "お前の憐れみは、私の魔法より強い。怒りの輪を断つ時かもしれない。",
+   "eyes": "closed"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "プロスペローは、もう一度だけ魔法で罪を見せる",
+     "jump": "m_show"
+    },
+    {
+     "text": "プロスペローは、ここで魔法を捨てると決める",
+     "jump": "m_give"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "m_show"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "あと一度だけ。罪を、自分の目で見させる。それで終わりにする。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "罰が長すぎれば、正しさも、支配へ変わります。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "分かっている。だから、一度だけだ。"
+  },
+  {
+   "op": "jump",
+   "to": "m_circle"
+  },
+  {
+   "op": "label",
+   "id": "m_give"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "恐怖で理解させる道もある。だが、それは私を、この島に縛る。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "赦しは忘却ではない。償いを求め、復讐を終える。"
+  },
+  {
+   "op": "label",
+   "id": "m_circle"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "その選択なら、私たちも未来へ帰れます。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_wizard"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "bg",
+   "src": "circle",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "circle"
+  },
+  {
+   "op": "nar",
+   "text": "浜に描かれた魔法陣。王と貴族たちが、魔法に縛られて立ち尽くしている。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_wizard",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "nibulus",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "私は生きている。ミラノの公爵、プロスペローだ。お前の罪を知り、今は罰する力も持っている。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "プロスペロー……。国は返す。どうか、許してくれ。",
+   "eyes": "crying"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "ならば罰せよ。赦しという言葉で、私の罪を軽くするな。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "復讐ではなく、責任を求める。お前は公爵の位を返し、二度と国を盗むな。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "そして私自身は、魔法の支配を終える。杖を折り、本を海の底へ沈める。"
+  },
+  {
+   "op": "hide",
+   "actor": "nibulus"
+  },
+  {
+   "op": "nar",
+   "text": "岩窟の幕が上がると、ファーディナンドとミランダが、チェスをしていた。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "息子！　生きていたのか！",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "父上！　海は残酷だと思ったけれど、慈悲深かった。ここで妻を見つけました。",
+   "eyes": "joy"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_wizard"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "なんて美しいのでしょう、人間というものは。こんなに大勢、立派な人たちがいる世界があるなんて。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "過去を忘れず、過去だけで明日を決めない国を作りましょう。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "その約束を、嵐の後の最初の航路にしましょう。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "extra_wizard",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "約束は果たされました。私は自由な風として、帰る船を送ります。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "行け、エアリエル。蜜蜂のように花の中で眠り、こうもりの背に乗って夏を追え。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "さようなら、ご主人。もう呼ばれても、来ませんよ。",
+   "eyes": "joy"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "show",
+   "actor": "gou",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "魔法使いが、魔法をやめるのか。……島は、俺に返るのか。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "島は、お前のものだ。私は、闇の子のお前を、自分のものとして認めて去る。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_wizard"
+  },
+  {
+   "op": "hide",
+   "actor": "gou"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "extra_wizard",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "魔法はもう捨てました。残っているのは、ただの老人の力だけ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "私を島から放してくださるのは、皆さまの拍手です。どうか、その手で、帆に風を。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_wizard"
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "『テンペスト』、これにて幕です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "復讐する力をすべて手にした男が、最後に選んだのは、杖を折ることでした。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "赦すことは、忘れることではない。それでも、嵐をほどくことはできる。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "皆さまの帰り道が、どうか凪いだ海でありますように。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

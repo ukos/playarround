@@ -1,0 +1,817 @@
+{
+ "meta": {
+  "id": "journey-center-earth",
+  "title": "地底旅行 ―スネッフェルスの入口―",
+  "original": "Jules Verne, Voyage au centre de la Terre（原典著作権消滅）",
+  "adaptation": "moderate",
+  "format": "v3",
+  "minutes": 22,
+  "synopsis": "リーデンブロック教授はサクヌッセンムの暗号を解き、甥アクセル、案内人ハンスとアイスランドの火口へ入る。水不足、迷子、地下海、嵐、古代生物を越え、火山噴火で地上へ押し戻される。",
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "アクセル",
+   "actor": "rei_trackcape",
+   "costume": "default"
+  },
+  {
+   "role": "リーデンブロック教授",
+   "actor": "extra_wizard",
+   "costume": "default"
+  },
+  {
+   "role": "ハンス",
+   "actor": "kurogane",
+   "costume": "default"
+  },
+  {
+   "role": "グラウベン",
+   "actor": "mei",
+   "costume": "default"
+  },
+  {
+   "role": "サクヌッセンムの幻",
+   "actor": "extra_elder",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "study": "bg/lidenbrock-study-2048x1152.webp",
+  "crater": "bg/snaefells-crater-2048x1152.webp",
+  "tunnel": "bg/center-earth-tunnel-2048x1152.webp",
+  "sea": "bg/lidenbrock-sea-2048x1152.webp",
+  "eruption": "bg/stromboli-eruption-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "足の下、ずっとずっと下には、何があると思いますか。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "熱い溶岩？　冷たい岩？　それとも、誰も知らない海と森？"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "ジュール・ヴェルヌの『地底旅行』。せっかちな教授と、怖がりの甥と、無口な案内人の三人旅です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "入口はアイスランドの火山。ランプの油を確かめたら、出発しましょう。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "study",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "study"
+  },
+  {
+   "op": "nar",
+   "text": "ハンブルクの古い家。書斎には鉱石の標本と、黄ばんだ古書が山のように積まれている。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_wizard",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "アクセル！　見ろ、この古本から羊皮紙が落ちてきた！　ルーン文字だ！",
+   "eyes": "joy",
+   "mouth": "open"
+  },
+  {
+   "op": "show",
+   "actor": "rei_trackcape",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "叔父さん、お昼ごはんが冷めますよ。マルタさんが三回呼びました。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "昼飯どころではない。これは十六世紀の錬金術師、アルネ・サクヌッセンムの筆跡だ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "だが読めん。文字がでたらめに並んでいる。暗号だ。解けるまで、この家の誰も食事をしてはならん！",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "誰も？　僕もですか？",
+   "eyes": "surprise"
+  },
+  {
+   "op": "nar",
+   "text": "二日後、空腹でふらふらのアクセルは、紙を扇いでいるうちに、裏から透けた文字に気づいた。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "……逆さに読めば、ラテン語になる。「スネッフェルスの火口を下れ。地球の中心に至る」……。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "しまった。こんなこと、叔父さんに知られたら大変だ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "聞こえたぞ！　でかした、アクセル！　荷造りだ！　明日アイスランドへ発つ！",
+   "eyes": "joy",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "地球の中心は、何千度もあるって、叔父さんが自分で講義していたじゃないですか。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "それはまだ誰も確かめていない説だ。確かめに行くのが学者だ。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_wizard"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_trackcape"
+  },
+  {
+   "op": "show",
+   "actor": "mei",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "rei_trackcape",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "mei",
+   "text": "アクセル、行ってらっしゃい。帰ってきたら、学者として、ちゃんと一人前ね。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "グラウベン……止めてくれないの？"
+  },
+  {
+   "op": "say",
+   "actor": "mei",
+   "text": "止めないわ。地球の中心で何を見たか、私に一番に話して。それが約束。",
+   "eyes": "joy"
+  },
+  {
+   "op": "hide",
+   "actor": "mei"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_trackcape"
+  },
+  {
+   "op": "bg",
+   "src": "crater",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "crater"
+  },
+  {
+   "op": "nar",
+   "text": "アイスランド、スネッフェルス山の頂上。古い火口の底に、三つの暗い穴が口を開けている。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_wizard",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "rei_trackcape",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "案内人のハンスだ。アイスランドの猟師で、口数は少ないが腕は確かだ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "給料は毎週、土曜日に払う。それが、この男の出した条件だ。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "……毎週、土曜日。約束だ。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "……日が、来る。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "何の日ですか？"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "サクヌッセンムの文によれば、六月の末、隣の山の影が、正しい穴を指す。"
+  },
+  {
+   "op": "nar",
+   "text": "雲が切れ、峰の影が、三つの穴のうち真ん中をまっすぐ指した。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "これだ！　これが、地球の中心への入口だ！",
+   "eyes": "joy",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "底が見えない。石を落としても、音が返ってこない……。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "綱を、結ぶ。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_wizard"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_trackcape"
+  },
+  {
+   "op": "bg",
+   "src": "tunnel",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "tunnel"
+  },
+  {
+   "op": "nar",
+   "text": "地下の坑道。ランプの光に、壁の結晶がきらきらと光る。だが、水筒はもう空に近い。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_trackcape",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "extra_wizard",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "叔父さん、水がもう一日分もありません。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "進めば水脈がある。必ずある。引き返すなど、学者の恥だ。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "恥より、喉の渇きのほうが先に僕たちを殺しますよ。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "……音。"
+  },
+  {
+   "op": "nar",
+   "text": "ハンスが壁に耳を当てた。岩の向こうで、ごうごうと水が流れていた。"
+  },
+  {
+   "op": "nar",
+   "text": "ハンスがつるはしを振るうと、岩の割れ目から熱い湯が噴き出した。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "鉄分を含んだ温泉だ！　ハンス川と名づけよう！",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "……ハンス、川。",
+   "eyes": "fun"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_trackcape"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_wizard"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "nar",
+   "text": "数日後。アクセルはひとりで先を歩くうち、仲間からはぐれてしまった。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_trackcape",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "叔父さん？　ハンス？　……返事がない。ランプの光も見えない。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "道を間違えた。真っ暗だ。どっちへ行っても、壁、壁、壁。",
+   "eyes": "crying"
+  },
+  {
+   "op": "nar",
+   "text": "遠くから、かすかに声が聞こえた。岩の壁が、声を何キロも先まで運んでいたのだ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "……叔父さんの声だ！　壁に沿って、ずっと遠くから聞こえる。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "声が届くまで、何秒かかるか数えれば……距離が分かる！　叔父さん、歩いてきてください！"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_trackcape"
+  },
+  {
+   "op": "bg",
+   "src": "sea",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "sea"
+  },
+  {
+   "op": "nar",
+   "text": "地底の大空洞。天井の雲の下に、巨大なきのこの森と、どこまでも続く海が広がっている。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_trackcape",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "extra_wizard",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "海だ……地面の下に、海がある。空の代わりに、光る雲がある。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "電気の光だ。この空洞全体が、ゆっくりと放電しているのだ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "あのきのこ、木より高い。家が一軒、中に入りそうだ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "筏を組もう。この海を渡って、さらに下へ行く道を探す。",
+   "eyes": "joy"
+  },
+  {
+   "op": "nar",
+   "text": "筏の旅の途中、海面が盛り上がった。首の長い古代の海竜と、巨大な魚竜が、争っていた。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "恐竜の時代の生き物が……生きてる！",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "伏せろ。"
+  },
+  {
+   "op": "nar",
+   "text": "激しい嵐が来た。稲妻が雲の天井を走り、筏は木の葉のように揺れた。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "磁石が狂っている。北がどっちか分からない。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "叔父さん、嵐が収まったら、引き返す道を探しましょう。"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "教授は、さらに下へ進むと決める",
+     "jump": "m_down"
+    },
+    {
+     "text": "教授は、アクセルの意見を聞く",
+     "jump": "m_listen"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "m_down"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "引き返さん！　ここまで来て、中心を見ずに帰れるか！",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "……そう言うと思っていました。",
+   "eyes": "closed"
+  },
+  {
+   "op": "jump",
+   "to": "m_tunnel"
+  },
+  {
+   "op": "label",
+   "id": "m_listen"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "お前はどう思う、アクセル。お前の耳が、迷子のときに我々を救った。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "怖いです。でも、ここまで来た証を、グラウベンに持って帰りたい。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "よく言った。では、行けるところまで行こう。",
+   "eyes": "joy"
+  },
+  {
+   "op": "label",
+   "id": "m_tunnel"
+  },
+  {
+   "op": "nar",
+   "text": "筏で流れ着いた岸辺。岩に、サクヌッセンムの頭文字が、深く刻まれていた。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "A・S。……サクヌッセンムの頭文字だ。叔父さん、この人も、ここまで来たんです。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "ああ。三百年前の足跡が、まだ残っている。……この先に、道があるはずだ。"
+  },
+  {
+   "op": "nar",
+   "text": "そのとき、ランプの炎が、風もないのに、岩のかげへ傾いた。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "……誰か、いる。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "誰かって……まさか。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "……静かに、動くな。"
+  },
+  {
+   "op": "nar",
+   "text": "ハンスが音もなく闇へ退くと、岩のかげに、白い影が、ぼうっと立った。"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "……この奥だ。わしが行けなかった、その先へ、ゆけ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "待ってください。道は、どこへ……。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "nar",
+   "text": "幻は、坑道の奥を指さして、闇に消えた。道は、岩で塞がれていた。"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "……行くか。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "塞いでいる岩を、火薬で吹き飛ばそう。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_trackcape"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_wizard"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "bg",
+   "src": "eruption",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "eruption"
+  },
+  {
+   "op": "nar",
+   "text": "爆発の瞬間、足元の海が穴へ吸い込まれ、筏ごと竪穴へ落ちた。そして、今度は押し上げられた。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_trackcape",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "extra_wizard",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "上がってる！　熱い！　壁の岩が赤く光ってる！",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "火山だ！　我々は火山の煙突の中にいる。噴火に乗って、地上へ打ち上げられるぞ！"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "……つかまれ。"
+  },
+  {
+   "op": "nar",
+   "text": "轟音とともに、三人は溶岩と煙に乗って、明るい空へ投げ出された。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "……オリーブの木。青い海。太陽。ここは、どこだ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "イタリアのストロンボリ島だ。北の果てから入って、南の島から出てきたのだ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "地球の中心には、着かなかった。でも、生きて帰ってきた。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "着かなかったが、見た。地底の海を。古代の生き物を。電気の空を。学者として、十分すぎる。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "……給料。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "そうだった。ハンス、約束どおり毎週払うとも。",
+   "eyes": "fun"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_trackcape"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_wizard"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "show",
+   "actor": "mei",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "rei_trackcape",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "mei",
+   "text": "おかえりなさい、アクセル。約束どおり、一番に話して。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "地面の下に、海があったんだ。空の代わりに、光る雲があって……。"
+  },
+  {
+   "op": "say",
+   "actor": "mei",
+   "text": "そう言いながら、あなた、声が前よりずっと落ち着いているわ。"
+  },
+  {
+   "op": "hide",
+   "actor": "mei"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_trackcape"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "『地底旅行』、これにて幕です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "せっかちな教授と、怖がりの甥。迷子になった甥を救ったのは、岩を伝わる声でした。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "地球の中心には着けなかったけれど、誰も見たことのない海を見て帰ってきました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "今夜は、足の下に広がる、もう一つの空を想像しながらお休みください。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

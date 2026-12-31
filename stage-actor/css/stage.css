@@ -1,0 +1,133 @@
+:root {
+  --ink: #f6eedd;
+  --night: #120c10;
+  --curtain: #8e1b22;
+  --curtain-dark: #5c0f15;
+  --gold: #d9a441;
+  --panel: rgba(16, 10, 14, 0.86);
+  --bubble: #fffaf0;
+  --bubble-ink: #23181c;
+  --font: "Hiragino Maru Gothic ProN", "Hiragino Sans", "Noto Sans JP", system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: var(--night); color: var(--ink); font-family: var(--font); }
+body { overflow: hidden; -webkit-user-select: none; user-select: none; -webkit-tap-highlight-color: transparent; }
+img { image-rendering: pixelated; image-rendering: crisp-edges; }
+[hidden] { display: none !important; }
+
+#app, .screen { position: fixed; inset: 0; }
+
+/* タイトル */
+/* 収まるときは中央、収まらないときはスクロール */
+#title { display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 1rem; padding: 2rem;
+  overflow-y: auto; -webkit-overflow-scrolling: touch; touch-action: pan-y;
+  background: radial-gradient(ellipse at 50% 20%, #3a1a22 0%, var(--night) 70%); }
+.logo { margin: 0; font-size: clamp(1.8rem, 6vw, 3rem); letter-spacing: 0.08em; color: var(--gold); text-align: center; }
+.logo span { display: block; font-size: 0.6em; letter-spacing: 0.4em; color: var(--ink); }
+.logo { margin-top: auto !important; }
+#work-list { margin-bottom: auto; }
+.logo img { display: block; width: min(72vw, 46vh, 340px); height: auto; }
+.sub { margin: 0; opacity: 0.7; }
+#work-list { list-style: none; margin: 0; padding: 0; width: min(28rem, 100%); display: grid; gap: 0.6rem; }
+#work-list button { width: 100%; padding: 0.9rem 1rem; font: inherit; font-size: 1.05rem; color: var(--ink); text-align: left;
+  background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(217, 164, 65, 0.5); border-radius: 0.6rem; cursor: pointer; }
+#work-list button:hover, #work-list button:focus-visible { background: rgba(217, 164, 65, 0.18); outline: none; }
+#work-list .meta { display: block; font-size: 0.8rem; opacity: 0.65; margin-top: 0.2rem; }
+#work-list .cat { display: flex; align-items: baseline; gap: 0.6rem; font-size: 1.15rem; color: var(--gold); }
+#work-list .cat::before { content: '▸'; transition: transform 0.15s; }
+#work-list .cat[aria-expanded="true"]::before { transform: rotate(90deg); }
+#work-list .cat .count { margin-left: auto; font-size: 0.8rem; color: var(--ink); opacity: 0.6; }
+#work-list .works { list-style: none; margin: 0.5rem 0 0.2rem 1rem; padding: 0; display: grid; gap: 0.5rem; }
+#work-list .works[hidden] { display: none; }
+#work-list .work { font-size: 1rem; padding: 0.7rem 0.9rem; border-color: rgba(217, 164, 65, 0.3); }
+
+/* 舞台 */
+#stage { overflow: hidden; background: #000; touch-action: manipulation; }
+#stage.portrait #world { bottom: 48%; overflow: hidden; }
+/* 重なり順：舞台（背景・役者）＜ セリフ ＜ 選択肢 ＜ 幕 ＜ ×ボタン */
+#world { position: absolute; inset: 0; z-index: 0; pointer-events: none; }
+#textlayer { z-index: 1; }
+#choices { z-index: 2; }
+#curtain { z-index: 3; }
+#to-title { z-index: 4; }
+#progress { z-index: 4; }
+#bg { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+.actor { position: absolute; transform-origin: 0 0; transition: opacity 0.2s; }
+.actor img { position: absolute; inset: 0; width: 100%; height: 100%; }
+#stage.bg-full .actor { opacity: 0; }
+
+/* セリフ：横向きは吹き出し、縦向きは下半分のウィンドウ */
+#textlayer { position: absolute; inset: 0; pointer-events: none; }
+.name { font-size: 0.85em; font-weight: 700; margin-bottom: 0.3em; }
+.text { white-space: pre-wrap; line-height: 1.6; }
+
+.bubble { position: absolute; max-width: 36vw; min-width: 10rem; padding: 0.8em 1.1em; font-size: clamp(14px, 2.2vw, 26px);
+  background: var(--bubble); color: var(--bubble-ink); border: 3px solid var(--bubble-ink); border-radius: 1.2em; }
+.bubble .name { color: #8e1b22; }
+.bubble::after { content: ""; position: absolute; bottom: -14px; width: 22px; height: 22px; background: var(--bubble);
+  border-right: 3px solid var(--bubble-ink); border-bottom: 3px solid var(--bubble-ink); }
+.bubble.tail-left::after { left: 1.5em; transform: rotate(45deg) skew(12deg, 12deg); }
+.bubble.tail-right::after { right: 1.5em; transform: rotate(45deg) skew(12deg, 12deg); }
+.bubble.tail-center::after { left: var(--tail-x, 50%); transform: translateX(-50%) rotate(45deg); }
+.bubble.nar { left: 50% !important; top: auto !important; bottom: 4vh !important; transform: translateX(-50%); max-width: 70vw;
+  background: var(--panel); color: var(--ink); border-color: rgba(217, 164, 65, 0.6); }
+.bubble.nar::after { display: none; }
+
+.window { position: absolute; left: 3vw; right: 3vw; bottom: calc(2vh + env(safe-area-inset-bottom));
+  padding: 1.1em 1.2em; font-size: clamp(16px, 4.4vw, 22px); background: var(--panel);
+  border: 2px solid rgba(217, 164, 65, 0.7); border-radius: 1.2em; overflow: auto; }
+.window .name { color: var(--gold); }
+
+/* 選択肢 */
+#choices { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center;
+  gap: 0.8rem; padding: 1.5rem; background: rgba(0, 0, 0, 0.45); }
+#choices .prompt { margin: 0 0 0.4rem; font-size: 1.1rem; text-shadow: 0 1px 3px #000; }
+#choices .options { display: grid; gap: 0.7rem; width: min(30rem, 100%); }
+#choices button { padding: 0.9rem 1rem; font: inherit; font-size: 1.05rem; color: var(--ink); background: var(--panel);
+  border: 2px solid var(--gold); border-radius: 0.8rem; cursor: pointer; }
+#choices button:hover, #choices button:focus-visible { background: rgba(217, 164, 65, 0.3); outline: none; }
+
+/* 幕 */
+#curtain { position: absolute; inset: 0; pointer-events: none; }
+/* 幕と額縁は 2048×1152 の舞台座標で描き、画面を覆う倍率で拡大する（js の layoutCurtain） */
+#curtain .art { position: absolute; left: 0; top: 0; width: 2048px; height: 1152px; transform-origin: 0 0; }
+#curtain .panel { position: absolute; top: 0; width: 1024px; height: 1152px; image-rendering: pixelated;
+  background: url(../theater/curtain.webp?v=bgm1205) no-repeat; background-size: 2048px 1152px;
+  transition: transform 1.8s cubic-bezier(.6, .05, .3, 1); }
+#curtain .l { left: 0; background-position: 0 0; }
+#curtain .r { left: 1024px; background-position: -1024px 0; }
+#curtain .frame { position: absolute; inset: 0; width: 100%; height: 100%; transition: opacity 0.6s 1s; }
+#curtain.open .frame { opacity: 0; }
+/* 額縁の外側（横長の画面の左右）は暗くし、額縁と一緒に消す */
+#curtain .frame { box-shadow: 0 0 0 8000px var(--night); }
+#curtain .playbill { position: absolute; left: 50%; top: 40%; transform: translate(-50%, -50%); padding: 1em 1.6em;
+  font-size: clamp(1.2rem, 4vw, 2.2rem); color: var(--gold); background: rgba(0, 0, 0, 0.35); border: 2px solid var(--gold);
+  border-radius: 0.4em; transition: opacity 0.5s; width: max-content; max-width: 88%; box-sizing: border-box;
+  text-align: center; line-height: 1.4; overflow-wrap: anywhere; }
+#curtain .playbill .main, #curtain .playbill .sub { display: block; }
+#curtain .playbill .sub { font-size: 0.62em; margin-top: 0.35em; opacity: 0.9; }
+#work-list .wtitle .main, #work-list .wtitle .sub { display: block; }
+#work-list .wtitle .sub { font-size: 0.85em; opacity: 0.8; }
+#curtain.open .l { transform: translateX(-2048px); }
+#curtain.open .r { transform: translateX(2048px); }
+#curtain.open .playbill { opacity: 0; }
+
+#to-title { position: absolute; top: calc(0.6rem + env(safe-area-inset-top)); right: 0.6rem; width: 2.4rem; height: 2.4rem;
+  font-size: 1.2rem; color: var(--ink); background: rgba(0, 0, 0, 0.4); border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 50%; cursor: pointer; }
+
+/* 進み具合（画面のいちばん上の細い帯） */
+#progress { position: absolute; left: 0; right: 0; top: env(safe-area-inset-top); height: 3px; background: rgba(255, 255, 255, 0.12);
+  pointer-events: none; }
+#progress .fill { height: 100%; width: 0; background: var(--gold); box-shadow: 0 0 4px rgba(217, 164, 65, 0.7);
+  transition: width 0.25s ease-out; }
+
+/* BGMのオン・オフ（左上。舞台の×ボタンと対の位置） */
+#bgm-toggle { position: fixed; top: calc(0.6rem + env(safe-area-inset-top)); left: 0.6rem; z-index: 20;
+  width: 2.4rem; height: 2.4rem; font-size: 1.15rem; color: var(--gold);
+  background: rgba(0, 0, 0, 0.4); border: 1px solid rgba(217, 164, 65, 0.55); border-radius: 50%; cursor: pointer; }
+#bgm-toggle.off { color: var(--ink); opacity: 0.45; border-color: rgba(255, 255, 255, 0.3); }
+
+#error { position: fixed; left: 1rem; right: 1rem; bottom: 1rem; padding: 1rem; background: #5c0f15; color: #fff;
+  border-radius: 0.6rem; white-space: pre-wrap; font-size: 0.9rem; z-index: 10; }

@@ -1,0 +1,725 @@
+{
+ "meta": {
+  "id": "yoshitsune-senbonzakura-kawatsura",
+  "title": "義経千本桜・河連法眼館 ―狐忠信―",
+  "original": "人形浄瑠璃・歌舞伎『義経千本桜』河連法眼館の段（伝統演目）",
+  "adaptation": "moderate",
+  "format": "v3",
+  "minutes": 22,
+  "synopsis": "吉野の河連法眼館に身を寄せる義経のもとへ、静御前と忠信が到着する。しかし本物の佐藤忠信は同行を否定。偽の忠信は、初音の鼓の皮となった親狐を慕う狐の子だった。",
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "静御前",
+   "actor": "rei_kimono",
+   "costume": "default"
+  },
+  {
+   "role": "源義経",
+   "actor": "yui",
+   "costume": "default"
+  },
+  {
+   "role": "狐忠信",
+   "actor": "akane",
+   "costume": "default"
+  },
+  {
+   "role": "佐藤忠信",
+   "actor": "sasuke",
+   "costume": "default"
+  },
+  {
+   "role": "河連法眼",
+   "actor": "extra_elder",
+   "costume": "default"
+  },
+  {
+   "role": "追手の武者",
+   "actor": "kurogane",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "yoshino": "bg/yoshino-mountain-2048x1152.webp",
+  "hall": "bg/kawatsura-hall-2048x1152.webp",
+  "garden": "bg/drum-garden-2048x1152.webp",
+  "reveal": "bg/fox-reveal-stage-2048x1152.webp",
+  "dawn": "bg/yoshino-dawn-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "歌舞伎『義経千本桜』から、四段目「河連法眼館」、通称「四の切」をお届けします。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "兄の頼朝に追われ、吉野の山に身を隠した源義経。そこへ、家来の佐藤忠信が二人、現れます。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "本物はどちらか。もう一人の忠信は、何のために姿を借りたのか。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "鍵は、静御前が打つ「初音の鼓」。ぽん、と鳴ったら、それが合図です。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "yoshino",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "yoshino"
+  },
+  {
+   "op": "nar",
+   "text": "桜の名残の吉野山。険しい山道を、静御前と、家来の忠信が登っていく。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "akane",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "忠信殿、鼓を打つたび、あなたの足取りが近くなる気がします。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "その音は、私にとって命より懐かしい。どこへでもお供します。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "この鼓は、初音。義経さまが都を落ちるとき、形見にと私に預けてくださったもの。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "打つたび、遠い殿のお声を聞くようで。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "……ええ。この音を聞くと、私も、遠い誰かの声を聞く心地がいたします。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "何度か山賊に襲われたときも、あなたはどこからか、すぐに駆けつけてくれた。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "鼓の鳴る所へなら、どんな谷でも越えてまいります。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "hide",
+   "actor": "akane"
+  },
+  {
+   "op": "bg",
+   "src": "hall",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "hall"
+  },
+  {
+   "op": "nar",
+   "text": "河連法眼館の広間。義経が、館の主の法眼に匿われている。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "世に背かれた身でも、忠義を尽くす者を疑いたくはない。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "疑いと用心は別です。お心を曇らせず、事実をお確かめくださいませ。"
+  },
+  {
+   "op": "nar",
+   "text": "法眼は、鎌倉方から、義経を差し出せという手紙が届いていると告げた。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "この館にも、長くはいられぬか。法眼どの、迷惑をかける。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "show",
+   "actor": "sasuke",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "佐藤四郎兵衛忠信、お呼びにより参上しました。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "忠信。よう来た。静を無事に、ここまで送り届けてくれたのだな。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "……静様？　私は、奥州から今着いたばかり。静様へのお供など、しておりません。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "ならば、静を連れてきた忠信は誰だ。同じ名、同じ姿で、何を望む。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "sasuke"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "sasuke",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "私の供は、この鼓を打つと、必ず現れます。音に、答えるのです。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "武士の私には、その鼓へ特別な覚えはございません。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "静、打ってみよ。その者が何者か、確かめよう。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "hide",
+   "actor": "sasuke"
+  },
+  {
+   "op": "bg",
+   "src": "garden",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "garden"
+  },
+  {
+   "op": "nar",
+   "text": "月夜の庭。静御前が、初音の鼓を打つ。ぽん、ぽん、と澄んだ音が夜気に響く。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "忠信殿、隠れずに答えてください。あなたは、何者なのです。"
+  },
+  {
+   "op": "nar",
+   "text": "鼓の音に引かれるように、もう一人の忠信が、庭の暗がりから現れた。どこか、身のこなしが軽い。"
+  },
+  {
+   "op": "show",
+   "actor": "akane",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "偽るために、近づいたのではありません。この音から、離れられないのです。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "姿を盗んだ罪は、承知しています。ただ、鼓のそばにいたかった。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "理由を聞かずに斬ることはしない。鼓との縁を語れ。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "hide",
+   "actor": "akane"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "bg",
+   "src": "reveal",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "reveal"
+  },
+  {
+   "op": "nar",
+   "text": "幻想の舞台。狐忠信は、本当の姿を現す。"
+  },
+  {
+   "op": "show",
+   "actor": "akane",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "この鼓の表と裏の皮は、千年生きた私の父と母。雨乞いのため、狐を狩って張った鼓なのです。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "打たれるたびに、父母の声が鳴る。私は、その声を聞きに来る子狐。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "父母を恋しがって、鼓のありかを追い、忠信殿の姿を借りて、静様のお供をしてまいりました。",
+   "eyes": "crying"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "だから、打つたびに、あなたは遠くからでも駆けつけたのですね。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "義経さまを守る忠信殿なら、私も、鼓を守りながら、お役に立てると思ったのです。"
+  },
+  {
+   "op": "show",
+   "actor": "sasuke",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "姿は借りても、働きまで偽りではなかった。その心は、受け取る。"
+  },
+  {
+   "op": "hide",
+   "actor": "akane"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "hide",
+   "actor": "sasuke"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "akane",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "親を慕う心に、人と獣の隔てはない。私にも、その痛みは分かる。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "私も、兄に親の情を求めて、その兄に追われている。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "そのお言葉だけで、長く隠してきた心がほどけます。"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "義経は、鼓を狐に与える",
+     "jump": "m_give"
+    },
+    {
+     "text": "義経は、静に決めさせる",
+     "jump": "m_ask"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "m_give"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "この鼓は、お前のものだ。親の声を、もう誰にも奪わせぬ。"
+  },
+  {
+   "op": "jump",
+   "to": "m_after"
+  },
+  {
+   "op": "label",
+   "id": "m_ask"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "静、この鼓は、そなたに預けたもの。どうする。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "殿の形見と思い、大事にしてまいりました。でも、この子の親でもあるのなら……。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "持っていってください。鳴らすたびに泣く鼓は、親の膝の上に返すのがいちばんです。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "label",
+   "id": "m_after"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "もったいない御慈悲。父母の音とともに、必ず御恩を返します。",
+   "eyes": "joy"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "akane"
+  },
+  {
+   "op": "bg",
+   "src": "hall",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "hall"
+  },
+  {
+   "op": "nar",
+   "text": "その夜、鎌倉方の追手が、館を取り囲んだ。"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "館を囲んだ。義経を渡せば、ほかの者は見逃そう。"
+  },
+  {
+   "op": "show",
+   "actor": "sasuke",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "忠義を値切るな。ここを通るなら、私の覚悟を越えて来い。"
+  },
+  {
+   "op": "show",
+   "actor": "akane",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "山の影よ、桜の風よ、父母の鼓へ、力を貸しておくれ。"
+  },
+  {
+   "op": "nar",
+   "text": "狐が鼓を打った。ぽん、と澄んだ音が、夜の庭に響き渡った。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "敵が一人にも十人にも見える。陣形を保て、惑わされるな！",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "……追手の足音が、乱れておる。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "後ろだ！"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "ここにも。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "左だ！"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "上にも。"
+  },
+  {
+   "op": "nar",
+   "text": "館の外で、味方同士の剣の音が重なった。やがて、足音が山道を遠ざかっていった。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "退け。今夜は、退け！"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "nar",
+   "text": "館に、夜の静けさが戻った。"
+  },
+  {
+   "op": "hide",
+   "actor": "sasuke"
+  },
+  {
+   "op": "hide",
+   "actor": "akane"
+  },
+  {
+   "op": "bg",
+   "src": "dawn",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "dawn"
+  },
+  {
+   "op": "nar",
+   "text": "吉野の暁。山の端が白み、桜の名残の花びらが舞う。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "akane",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "right"
+  },
+  {
+   "op": "nar",
+   "text": "狐が、抱いていた鼓を、静の手にそっと預けた。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "最後に一度だけ、打ちましょう。これは呼び戻す音ではなく、旅立ちを送る音です。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "ありがとう。今度は姿を借りず、自分の名で、この音に答えます。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "忠信の名も、狐の名も、どちらもお前の真心を伝えるだろう。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "御前の道が開けるまで、見えない所から、お守りいたします。"
+  },
+  {
+   "op": "nar",
+   "text": "静から鼓を受け取ると、狐は、宙を舞うように、桜の山の奥へ消えていった。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "hide",
+   "actor": "akane"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "『義経千本桜』河連法眼館の段、これにて幕です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "姿は借り物でも、親を慕う心と、お仕えした真心は本物でした。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "兄に追われる義経が、親を恋う子狐に涙したのは、同じ痛みを知っていたからかもしれません。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "懐かしい音が聞こえたら、それを鳴らしてくれている誰かのことも、思ってみてください。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

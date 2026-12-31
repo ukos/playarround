@@ -1,0 +1,745 @@
+{
+ "meta": {
+  "id": "hong-gate-banquet",
+  "title": "史記・鴻門の会 ―杯の下の剣―",
+  "original": "『史記』項羽本紀「鴻門の会」（古典・著作権消滅）",
+  "adaptation": "moderate",
+  "format": "v3",
+  "minutes": 19,
+  "synopsis": "先に関中へ入った劉邦を項羽が疑い、鴻門の宴へ呼ぶ。范増は暗殺を促すが項羽は決断できず、項荘の剣舞を項伯が遮る。樊噲が乱入して劉邦を弁護し、劉邦は厠を口実に脱出する。",
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "虞美人／宴の侍女",
+   "actor": "rei_kimono",
+   "costume": "default"
+  },
+  {
+   "role": "項羽",
+   "actor": "iwao",
+   "costume": "default"
+  },
+  {
+   "role": "劉邦",
+   "actor": "yui",
+   "costume": "default"
+  },
+  {
+   "role": "范増",
+   "actor": "extra_elder",
+   "costume": "default"
+  },
+  {
+   "role": "張良",
+   "actor": "shiro",
+   "costume": "default"
+  },
+  {
+   "role": "樊噲",
+   "actor": "gou",
+   "costume": "default"
+  },
+  {
+   "role": "項伯",
+   "actor": "kurogane",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "camp": "bg/hongmen-camp-2048x1152.webp",
+  "warning": "bg/night-warning-tent-2048x1152.webp",
+  "banquet": "bg/hong-gate-banquet-hall-2048x1152.webp",
+  "dance": "bg/sword-dance-floor-2048x1152.webp",
+  "escape": "bg/hongmen-escape-road-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "宴会の席順で、命が決まることがあります。今夜はそんな、恐ろしい晩餐会のお話。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "『史記』より「鴻門の会」。秦が滅んだあと、天下の行方を決めた一夜です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "招いたのは、天下無双の項羽。招かれたのは、先に都へ入った劉邦。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "杯が上がるたび、誰かの剣が抜かれそうになります。息をひそめてご覧ください。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "camp",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "camp"
+  },
+  {
+   "op": "nar",
+   "text": "鴻門の楚軍本陣。四十万の兵が陣を張り、旗が風に鳴っている。"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "劉邦め、わしより先に関中へ入り、門を閉ざして楚の兵を入れぬとは。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "王になるつもりか。百姓上がりの小役人が。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "right"
+  },
+  {
+   "op": "nar",
+   "text": "軍師の范増が進み出て、劉邦の陣の上に龍と虎の形の雲が立っていると告げた。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "天下を取る相だと？　ならば明日、夜明けとともに攻め滅ぼしてくれる。"
+  },
+  {
+   "op": "nar",
+   "text": "范増は深くうなずいた。老いた目が、鋭く光っている。"
+  },
+  {
+   "op": "nar",
+   "text": "去り際に、范増は腰の玉玦へ、そっと手を触れた。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "bg",
+   "src": "warning",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "warning"
+  },
+  {
+   "op": "nar",
+   "text": "夜。劉邦の陣の幕舎に、楚の将、項伯がひそかに馬を走らせてきた。"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "張良どの、昔、命を助けてもらった恩がある。今すぐ逃げろ。明朝、楚の大軍が来る。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "明朝……。項伯どの、知らせに感謝します。ですが、私ひとりで逃げるわけにはいきません。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "主君の劉邦どのに、会ってやってくださいませんか。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "項伯どの。私は宝物庫にも手をつけず、項羽将軍の到着をお待ちしていたのです。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "門を閉ざしたのは、盗賊を防ぐため。どうか将軍に、そうお伝えください。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "……分かった。だが、明日の朝、自ら鴻門へ謝りに来ることだ。顔を見せねば、疑いは晴れぬ。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "行きます。百騎だけを連れて。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "bg",
+   "src": "banquet",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "banquet"
+  },
+  {
+   "op": "nar",
+   "text": "翌日、鴻門の宴。上座に項羽と項伯、范増。劉邦は北向きの下座、張良は西向きの末席。"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "将軍と力を合わせて秦を攻め、思いがけず先に関中へ入りました。小人の讒言で、行き違いが。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "そなたの部下の曹無傷が、そう言っておったのだ。わしが疑ったわけではない。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "将軍のお心が広くて、助かりました。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "杯をどうぞ。今宵の酒は、楚の国の酒でございます。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "right"
+  },
+  {
+   "op": "nar",
+   "text": "范増が、項羽の脇に進み出て、腰の玉玦を掲げた。今こそ決断を、という合図だった。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "范増の合図は、見えていた。だが……。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "将軍。"
+  },
+  {
+   "op": "nar",
+   "text": "項羽は答えなかった。范増は、玉玦を二度、掲げた。"
+  },
+  {
+   "op": "nar",
+   "text": "三度目。玉玦が、高く掲げられた。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……何か、妙な空気だ。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "nar",
+   "text": "項羽は、目を伏せて杯を傾けた。合図に応えなかった。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "bg",
+   "src": "dance",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "dance"
+  },
+  {
+   "op": "nar",
+   "text": "宴の広間。范増は項羽の従弟の項荘を呼び、耳打ちした。"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "left"
+  },
+  {
+   "op": "nar",
+   "text": "項荘が剣を抜いて進み出た。宴席に武の舞がないのは寂しい、と言って。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "剣舞だと……。あの切っ先は、劉邦どのへ向いている。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "わしも舞おう。剣舞は、二人で舞うほうが見栄えがする。",
+   "eyes": "anger"
+  },
+  {
+   "op": "nar",
+   "text": "項伯もまた剣を抜き、項荘の前に立ちふさがるように舞った。剣と剣が、劉邦の前で交差する。"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "このままでは主君が危ない。外の樊噲を呼ぼう。"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "show",
+   "actor": "gou",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "どけ！　衛兵ども、盾ごと吹き飛ばされたいか！",
+   "eyes": "anger",
+   "mouth": "open"
+  },
+  {
+   "op": "nar",
+   "text": "樊噲は盾を構えて衛兵を押し倒し、幕を跳ね上げて宴席へ踏み込んだ。髪は逆立ち、目は裂けんばかり。"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "何者だ。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "劉邦の御者、樊噲。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "壮士だな。この男に酒を与えよ。豚の肩肉もだ。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "いただきます。……生の肉ですか。構いません。盾の上で、剣で切って食います。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "見事な食いっぷりだ。もう一杯飲めるか。"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "死をも恐れぬ者が、酒ごときを断りましょうか。ですが、将軍、一言だけ。"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "我が主は秦を倒し、宝に手もつけず、将軍を待っていた。その功ある者を、小人の言葉で斬るのですか。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "……座れ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "gou"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "張良、厠へ行くと言って出た。このまま帰るべきか。挨拶もせずに。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "大事を行うには、小さな礼にこだわりません。今は、虎口を逃れることが先です。"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "劉邦は、別れの挨拶も贈り物の指図もせず、すぐに抜け道を行く",
+     "jump": "m_go",
+     "set": "rushed"
+    },
+    {
+     "text": "劉邦は、張良に贈り物を託してから行く",
+     "jump": "m_gift"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "m_go"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "分かった。樊噲たち四人だけ連れて、歩いて山道を帰る。"
+  },
+  {
+   "op": "jump",
+   "to": "m_after"
+  },
+  {
+   "op": "label",
+   "id": "m_gift"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "将軍には白い璧を一対、范増どのには玉の杯を一対。お前から渡してくれ。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "主君が陣に着くまでの時間を、私が席で稼ぎます。"
+  },
+  {
+   "op": "label",
+   "id": "m_after"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "bg",
+   "src": "banquet",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "banquet"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "right"
+  },
+  {
+   "op": "if",
+   "flag": "rushed",
+   "to": "gift_self"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "我が主は酔いが回り、ご挨拶もできずに帰りました。将軍に白璧を、亜父どのに玉杯を、と。"
+  },
+  {
+   "op": "jump",
+   "to": "gift_go"
+  },
+  {
+   "op": "label",
+   "id": "gift_self"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "主君は、ひどく酔いまして、先に失礼いたしました。これは、わたしからのお詫びの品にございます。"
+  },
+  {
+   "op": "nar",
+   "text": "張良が、自分の荷から出した宝だった。"
+  },
+  {
+   "op": "label",
+   "id": "gift_go"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "そうか。劉邦は帰ったか。",
+   "eyes": "fun"
+  },
+  {
+   "op": "nar",
+   "text": "范増は、差し出された玉の杯を受け取った。老いた手が、かすかに震えていた。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "劉邦は、帰った。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "亜父どの、その杯は――。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "nar",
+   "text": "范増は杯を地に投げ、剣で叩き割った。玉の破片が、床に散った。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "天下を奪うのは、劉邦だ。我らは皆、あの男の捕虜になる。"
+  },
+  {
+   "op": "nar",
+   "text": "広間に、割れた玉の音だけが残った。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "范増、何を怒る。わしは、宴の客を斬るような男ではない。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "……それが、わしの誇りだ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "bg",
+   "src": "escape",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "escape"
+  },
+  {
+   "op": "nar",
+   "text": "夜明け前の山道。劉邦の一行が、息を切らして自陣へ駆け戻ってくる。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "gou",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "生きて帰れた。樊噲、お前がいなければ、私は剣舞の中で死んでいた。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "肉をもらったので、礼はいらんです。生肉でしたけど。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "張良が戻るまでに、曹無傷を呼べ。将軍に私のことを告げ口した男だ。"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "どうなさいます。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "天下を取る者は、陰で何が語られたかを、決して忘れぬものだ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "gou"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "「鴻門の会」、これにて幕です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "三度の合図にも、項羽は応えませんでした。宴の客を斬らないという誇りのためです。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "劉邦は礼を捨てて、命を拾いました。数年後、天下を取ったのはその劉邦です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "誇りを守るか、機会をつかむか。宴の杯の下で、天下はそこから分かれていきました。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

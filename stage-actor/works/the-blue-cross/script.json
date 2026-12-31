@@ -1,0 +1,557 @@
+{
+ "meta": {
+  "id": "the-blue-cross",
+  "title": "青い十字架 ―小さな違和感の道―",
+  "original": "G. K. Chesterton, The Blue Cross（原作著作権消滅）",
+  "adaptation": "moderate",
+  "format": "v3",
+  "minutes": 13,
+  "synopsis": "刑事ヴァランタンは怪盗フランボウを追い、ブラウン神父が意図的に残した奇妙な痕跡をたどる。司祭に化けた怪盗は青い十字架を狙うが、神父はすでに包みを入れ替え、警察へ道を示していた。",
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "ブラウン神父",
+   "actor": "rei_casual",
+   "costume": "default"
+  },
+  {
+   "role": "ヴァランタン",
+   "actor": "kurogane",
+   "costume": "default"
+  },
+  {
+   "role": "フランボウ",
+   "actor": "tanurio",
+   "costume": "default"
+  },
+  {
+   "role": "給仕",
+   "actor": "extra_villager",
+   "costume": "default"
+  },
+  {
+   "role": "八百屋の主人",
+   "actor": "extra_elf",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "station": "bg/london-station-2048x1152.webp",
+  "cafe": "bg/salt-sugar-cafe-2048x1152.webp",
+  "shops": "bg/clue-trail-shops-2048x1152.webp",
+  "heath": "bg/hampstead-heath-2048x1152.webp",
+  "bench": "bg/cross-reveal-bench-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "名探偵が追いかけるのは、犯人の足跡……ではなく、ちょっと変な出来事の跡だったら？"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "チェスタトンの『青い十字架』。小柄で、こうもり傘を手放さない、ブラウン神父の初登場の事件です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "追うのはパリの大刑事。追われるのは、変装の名人の大泥棒。そして、そのあいだに、ひとりの神父。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "塩辛いコーヒー、割れた窓ガラス、値札の入れ替わった果物。全部、意味があります。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "station",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "station"
+  },
+  {
+   "op": "nar",
+   "text": "ロンドンの駅。蒸気と人ごみ。パリ警視庁のヴァランタン刑事が、群衆を見回している。"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "怪盗フランボウ。身長は六フィート四インチ。変装の名人だが、背の高さだけは隠せぬ。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "やつはロンドンに来ている。聖職者の大会がある。青い宝石の十字架が、運び込まれるはずだ。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "ああ、すみません、切符を……あっ、包みが。あっ、傘が。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "……ずいぶん、そそっかしい神父だ。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "皆さん、気をつけなければいけませんよ。この包みには、銀でできた、青い石のついたものが入っているのです。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "大声で言うことではないだろうに。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "そうですね。……でも、言っておいたほうが、いいこともあるのです。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "背の高い男は見当たらぬ。手がかりがない。……ならば、手がかりのない時の手を使おう。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "理屈で追えないときは、いちばん理屈に合わないことを追う。"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "bg",
+   "src": "cafe",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "cafe"
+  },
+  {
+   "op": "nar",
+   "text": "小さな食堂。ヴァランタンが席につき、コーヒーに砂糖を入れる。"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "……塩だ。砂糖壺に、塩が入っている。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "show",
+   "actor": "extra_villager",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "ああ、またですか！　今朝、神父さんが二人来て、一人が、帰りがけにスープを壁に投げつけていったんです。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "背の高いほうの神父と、背の低いほうの神父。低いほうが、壁にばしゃっと。勘定は払っていきましたけど。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "二人の神父。背の高いほうと、低いほう。……どっちへ行った。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "角を曲がって、ハムステッドのほうへ。"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_villager"
+  },
+  {
+   "op": "bg",
+   "src": "shops",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "shops"
+  },
+  {
+   "op": "nar",
+   "text": "商店街。八百屋の店先で、オレンジとナッツの値札が入れ替わっている。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elf",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elf",
+   "text": "見てください、このいたずら。値札がさかさま。神父さんが、林檎の籠をひっくり返していったんです。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "その神父、一人でしたか。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elf",
+   "text": "二人です。小さいほうが、ひっくり返して、すみません、すみません、と。"
+  },
+  {
+   "op": "nar",
+   "text": "その先の菓子店では、窓ガラスが一枚割られていた。割った神父は、ガラス代を先に払っていったという。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elf",
+   "text": "変な人ですよねえ。割ってから払うんじゃなくて、払ってから割るなんて。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "……わざとだ。誰かが、わざと跡を残している。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "塩の砂糖、壁のスープ、入れ替わった値札、先払いの窓。追ってこいと、言っている。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elf"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "bg",
+   "src": "heath",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "heath"
+  },
+  {
+   "op": "nar",
+   "text": "夕暮れのハムステッドの荒野。丘の向こうに、二つの黒い人影が並んで歩いている。"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "背の高いのと、低いの。間違いない。……背の高いほうが、フランボウだ。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "塩の砂糖から始まって、ここまで、ただ変な跡を追ってきた。……これで違う二人連れなら、私は、パリの笑いものだ。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "木の陰に隠れて、話を聞こう。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "bg",
+   "src": "bench",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "bench"
+  },
+  {
+   "op": "nar",
+   "text": "木立の奥のベンチ。二人の神父が、星を見上げながら話している。"
+  },
+  {
+   "op": "show",
+   "actor": "tanurio",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "星々の向こうには、理性の及ばない世界があると思いませんか、神父さん。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "いいえ。どんなに遠い星の上でも、理性は理性ですよ。神さまは、理屈を嫌いません。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……ふむ。さて、そろそろ、その十字架を渡してもらおうか。",
+   "eyes": "fun"
+  },
+  {
+   "op": "nar",
+   "text": "大男の神父は、小さな神父の襟を、片手でつかんで、ベンチから持ち上げた。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "この荒野は、夜になると、誰も通らない。叫んでも、星しか聞いておらんぞ。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "やっぱり。あなたは、神父ではありませんね。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "気づいていたのか。いつから。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "さっき、このベンチで。あなたは、理性を悪く言った。本物の神父は、そんなことは言いません。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "だが、もう遅い。駅で包みをすり替えた。本物の十字架は、もう俺のポケットの中だ。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "いいえ。あなたがすり替えた包みを、私がもう一度、すり替えておきました。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "すり替えた包みを、さらにすり替えた、だと？",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "本物は、とっくに郵便で、友人のところへ送ってあります。あなたのポケットには、紙の包みだけ。"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "フランボウは、力ずくで神父を脅す",
+     "jump": "m_threat"
+    },
+    {
+     "text": "フランボウは、神父がなぜ泥棒の手口に詳しいのか尋ねる",
+     "jump": "m_ask"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "m_threat"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "なら、お前を締め上げて、送り先を吐かせるまでだ。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "やめておいたほうがいいですよ。木の陰に、パリで一番の刑事さんが、もう来ていますから。"
+  },
+  {
+   "op": "jump",
+   "to": "m_end"
+  },
+  {
+   "op": "label",
+   "id": "m_ask"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "教えてくれ。神父のくせに、なぜ泥棒の手口に詳しい。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "告解を聞くのが、仕事ですから。人がどんな悪いことを考えるか、毎日、聞かされているのです。"
+  },
+  {
+   "op": "label",
+   "id": "m_end"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "フランボウ、そこまでだ。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "……ヴァランタン。なぜ、ここが分かった。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "塩の砂糖と、壁のスープと、値札と、窓ガラスが、教えてくれた。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "……神父さん、あなたが残した跡だったのですね。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "私ひとりでは、この人を止められませんから。刑事さんに、来てもらう必要がありました。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "頭を下げよう。私はパリの刑事だが、あなたにはかなわない。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "いいえ、頭を下げるのは、私のほうです。あの食堂の壁、ちゃんと拭いておいてもらえますか。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "tanurio"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "『青い十字架』、これにて幕です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "大刑事は、理屈に合わない出来事を追いかけました。それは、小さな神父がわざと落としていった道しるべでした。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "おどおどした小さな人ほど、実はいちばん先まで見ているのかもしれません。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "明日、砂糖壺の中身が塩だったら……誰かが何かを、知らせようとしているのかも。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

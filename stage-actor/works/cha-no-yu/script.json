@@ -1,0 +1,1035 @@
+{
+ "meta": {
+  "id": "cha-no-yu",
+  "number": 135,
+  "title": "茶の湯 ―青い泡の村―",
+  "original": "古典落語『茶の湯』（伝統演目）",
+  "category": "古典落語・上方落語",
+  "adaptation": "free",
+  "format": "v3",
+  "minutes": 29,
+  "synopsis": "根岸に隠居したご隠居が、作法も知らずに茶の湯を始めた。青い泡のお茶を、誰も「違います」と言えないまま、羊羹の出費と客の苦しみが村じゅうに広がる。観客は、小僧の定吉がどうするかを選ぶ。",
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "隠居",
+   "actor": "extra_elder",
+   "costume": "default"
+  },
+  {
+   "role": "定吉",
+   "actor": "shiro",
+   "costume": "default"
+  },
+  {
+   "role": "村人",
+   "actor": "extra_villager",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "empty_house": "bg/cha-no-yu-empty_house-2048x1152.webp",
+  "fake_tea": "bg/cha-no-yu-fake_tea-2048x1152.webp",
+  "neighbors": "bg/cha-no-yu-neighbors-2048x1152.webp",
+  "village_boom": "bg/cha-no-yu-village_boom-2048x1152.webp",
+  "sweet_disaster": "bg/cha-no-yu-sweet_disaster-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "蔵前の大店を息子に譲って、根岸の里に隠居所を構えたご隠居がおりました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "古典落語『茶の湯』。暇を持てあました隠居が、茶道の心得もないのに、茶の湯を始めようと思い立つお話です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "誰か一人が「それは違いますよ」と言えば、すぐに済んだはずの話。ところが、誰も、言わなかった。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "青い泡が、根岸の里じゅうに広がっていく様子を、どうぞ、お楽しみください。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "empty_house",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "empty_house"
+  },
+  {
+   "op": "nar",
+   "text": "根岸の隠居所。庭に梅の木、縁側に日だまり。座敷には、立派な茶室がついている。ただし、一度も使われていない。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "定吉や。……暇だな。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "はい、ご隠居さま。暇でございます。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "店にいた頃は、朝から晩まで、算盤と、客と、帳面。隠居すれば、のんびりできると思っておった。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "のんびりするのが、こんなに忙しくないとは、思わなんだ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "忙しくないのは、よいことでは。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "朝起きて、庭の梅を眺めて、昼に、また梅を眺める。……梅も、わしに眺められるのに、飽きておる。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "退屈は、忙しいより、疲れる。……定吉、この家には、茶室がついておるな。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "はい。前の持ち主が、茶人だったそうで。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "よし。風流に、茶の湯をやろう。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "ご隠居さま、茶の湯の心得が、おありで。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "nar",
+   "text": "定吉は、まだ十四の小僧である。茶の湯どころか、茶葉と、ほうじ茶の区別もついていない。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "……ある。昔、若い頃に、少し。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "どのくらい。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "……一度、人の茶会に呼ばれて、飲んだことがある。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "それは、心得とは言わないのでは。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "言う。飲んだ者は、心得ておる。……飲み方を。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "bg",
+   "src": "fake_tea",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "fake_tea"
+  },
+  {
+   "op": "nar",
+   "text": "茶室。釜が、しゅんしゅんと鳴っている。ご隠居が、茶碗と茶筅を前に、腕組みをしている。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "さて、定吉。茶の湯の茶は、緑色で、泡が立っておった。……茶葉は、何を使うのだったか。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "わたくしに聞かれましても。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "確か、抹茶というものを使うと、聞いたような。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "抹茶。……知っておる。……青い粉のことだ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "色が緑なら、緑の粉だろう。……定吉、乾物屋で、青い粉を買ってこい。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "青い粉。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "青きな粉でも、青海苔の粉でも、なんでもよい。青ければ。",
+   "eyes": "joy"
+  },
+  {
+   "op": "nar",
+   "text": "定吉は、乾物屋で「青黄粉」を買ってきた。ご隠居は、それを茶碗に入れ、湯を注ぎ、茶筅でかき回した。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "……泡が、立たぬ。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "立ちませんね。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "泡の立つものを、入れねば。……定吉、何か、泡の立つものを。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "泡の立つもの。……洗い物に使う、椋の皮なら、ございますが。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "それだ！",
+   "eyes": "joy"
+  },
+  {
+   "op": "nar",
+   "text": "ご隠居は、椋の皮を削って、茶碗に入れた。茶筅で回すと、ぶくぶくと、見事な泡が立った。青い泡であった。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "どうだ、定吉。見事な茶だ。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "色が、少し、青すぎるような。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "風流とは、少し、はみ出すことだ。……さあ、飲め。作法どおり、茶碗を三度回して。"
+  },
+  {
+   "op": "nar",
+   "text": "定吉は、恐る恐る、茶碗を口に運んだ。そして、目を白黒させた。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "……っ！　……け、けっこうな、お点前で。",
+   "eyes": "crying"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "そうだろう。わしも、一服。",
+   "eyes": "joy"
+  },
+  {
+   "op": "nar",
+   "text": "ご隠居も、一口飲んで、しばらく黙った。それから、ゆっくりと、うなずいた。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "……風流な、味だ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "舌が、しびれております。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "風流というのは、しびれるものだ。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "風流な、味でございます。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "二人とも、そう言うのだから、風流なのだ。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "……二人とも、そう言うしかなかったのでは。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "何か言うたか。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "いえ、何も。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "right"
+  },
+  {
+   "op": "nar",
+   "text": "翌朝。厠の前に、ご隠居と定吉が、並んで青い顔をして立っている。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "ご隠居さま、昨夜、何度、通われました。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "……七度。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "わたくしは、九度でございます。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "……若い者は、修行の、回数も、多いのう。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "修行と、呼んでよいものか、存じませぬ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "茶の湯とは、厳しいものだな。……腹から、修行させられる。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "ご隠居さま、あの茶は、たぶん、茶ではないのでは。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "……定吉。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "何でございましょう。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "それを、言ってはならぬ。茶室で「けっこう」と言ったのは、お前だ。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "……口が、勝手に、けっこうと。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "bg",
+   "src": "neighbors",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "neighbors"
+  },
+  {
+   "op": "nar",
+   "text": "隠居所の茶室。近所の豆腐屋が、手習いの師匠が、鳶の頭が、招かれて、ずらりと座っている。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "extra_villager",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "本日は、ようこそ。粗茶ではございますが。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "これはこれは、ご隠居さま。茶の湯にお招きとは、光栄でございます。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "……茶の湯の作法など、存じませんが、よろしいので。",
+   "eyes": "closed"
+  },
+  {
+   "op": "nar",
+   "text": "豆腐屋は、膝の上で、こっそり手を握りしめていた。ご隠居は、豆腐屋の家主でもある。招きを断れば、店賃の話になりかねない。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "わしも、細かいことは、こだわらぬ。……ただ、飲んで、けっこう、と言えばよい。"
+  },
+  {
+   "op": "nar",
+   "text": "青い泡の茶が、一人ずつに出された。豆腐屋は、一口飲んで、顔を真っ赤にし、鳶の頭は、顔を真っ青にした。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "……ぶっ。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "nar",
+   "text": "鳶の頭は、茶碗を三度回すところを、五度回して、こぼした。誰も、作法を知らなかった。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "いかがかな。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "……け、けっこうな、お点前で。",
+   "eyes": "crying"
+  },
+  {
+   "op": "nar",
+   "text": "手習いの師匠も、鳶の頭も、口々に「けっこう」と言った。誰も、まずいとは言わなかった。"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "皆さま、羊羹も、どうぞ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "これはありがたい。……ようやく、口直しが。"
+  },
+  {
+   "op": "nar",
+   "text": "豆腐屋は、羊羹を頬張りながら、ご隠居の顔をそっとうかがった。ご隠居は、満足げに、青い茶を飲み干していた。"
+  },
+  {
+   "op": "nar",
+   "text": "羊羹は、本物だった。客たちは、羊羹を三切れずつ食べ、さらに懐紙に包んで、持って帰った。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_villager"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "show",
+   "actor": "extra_villager",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "right"
+  },
+  {
+   "op": "nar",
+   "text": "帰り道。豆腐屋の家の前。豆腐屋は、近所の若い衆を集めて、ひそひそ話している。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "ご隠居の茶は、そりゃもう、すごい味だった。あれが、本物の茶の湯というものらしい。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "……そうだったのですか。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "定吉どん、お前さんは毎日飲んでるんだろう。まずい、と思ったことはないのかい。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "……お茶室では、けっこう、と言うものだと、ご隠居さまが。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "そうか。……わしらが、まずいと思ったのは、茶の湯を知らぬからだ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "茶碗は、どんぶりでいいかな。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "……お茶碗だと、思います。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "よし。わしも、今夜から、うちで茶の湯をやってみる。風流な男だと、女房に見直してもらえる。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "……豆腐屋さんも。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "nar",
+   "text": "その晩、豆腐屋の家からも、ぶくぶくと、泡の立つ音が聞こえた。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_villager"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "bg",
+   "src": "village_boom",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "village_boom"
+  },
+  {
+   "op": "nar",
+   "text": "根岸の里。家々の縁側で、釜が鳴っている。どこの家からも、青い泡の匂い。畑には、誰もいない。"
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "噂は、またたく間に、根岸の里じゅうに広がりました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "豆腐屋は、豆腐を作る代わりに、青い茶を点てた。鳶の頭は、屋根に上がる代わりに、茶碗を回した。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "手習いの師匠は、子どもたちに、字の代わりに、けっこうなお点前で、と言わせる稽古をつけた。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "誰も、まずいとは言いませんでした。言えば、茶の湯を知らぬ田舎者だと思われるから。……そして、厠が、どこの家も、大繁盛。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "show",
+   "actor": "extra_villager",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "定吉どん、聞いてくれ。うちの女房が、毎朝、青い茶を点てるようになった。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "……それは、お気の毒に。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "豆腐の仕込みを、三日、休んだ。客が来ねえ。……腹の具合も、よくねえ。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "寄り合いでも、誰かが青い茶を出すと、皆、けっこうけっこうと言って、顔をしかめて飲む。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "隣の家の婆さんも、八百屋の倅も、皆、青い茶だ。畑の大根が、とうが立っちまった。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "やめれば、よいのでは。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "やめたら、茶の湯が分からねえやつだと思われる。ご隠居さまにも、悪い。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "……ご隠居さまも、毎日、腹をこわしておいでです。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "ご隠居さままで！",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "皆さまが、けっこう、と言うので、ご隠居さまも、やめられないのでございます。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "……じゃあ、誰も、本当は、うまいと思ってないのか。"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "定吉は、ご隠居に本当のことを言うと決める",
+     "jump": "m_tell",
+     "set": "told"
+    },
+    {
+     "text": "定吉は、まず羊羹を買い足しに行く",
+     "jump": "m_sweet"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "m_tell"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "言ってまいります。……あの茶は、茶ではございませぬ、と。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "定吉どん、勇気があるな。……わしが言えねえことを。"
+  },
+  {
+   "op": "jump",
+   "to": "m_house"
+  },
+  {
+   "op": "label",
+   "id": "m_sweet"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "まずは、羊羹を。……茶がまずくても、羊羹があれば、皆さま、来てくださいますので。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "定吉どん、それは、問題を先送りにしてるだけじゃねえか。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "……分かっております。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "label",
+   "id": "m_house"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_villager"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "bg",
+   "src": "sweet_disaster",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "sweet_disaster"
+  },
+  {
+   "op": "nar",
+   "text": "隠居所の茶室。ご隠居は、腹をさすりながら、羊羹の箱を前に、困った顔をしている。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "定吉、羊羹が、高い。毎日、客に出しておったら、隠居の金が、底をつく。"
+  },
+  {
+   "op": "if",
+   "flag": "told",
+   "to": "sd_told"
+  },
+  {
+   "op": "jump",
+   "to": "sd_go"
+  },
+  {
+   "op": "label",
+   "id": "sd_told"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "ご隠居さま。……昨日も申しましたが、あのお茶は、茶ではございませぬ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "分かっておる。茶は、春から、師匠について習い直す。……だが、羊羹は、別の話じゃ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "label",
+   "id": "sd_go"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "皆さま、羊羹だけを目当てに、来られておりますので。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "……羊羹も、作ってしまおう。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "ご隠居さま、それだけは。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "羊羹は、羊羹屋で買うものでございます。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "茶も、自分で工夫したのだ。羊羹も、工夫できる。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "さつまいもを蒸して、すりつぶして、黒砂糖と、灯し油を少し。……型に入れて、固めれば、羊羹に見える。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "灯し油は、食べるものではございません！"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "艶を出すためだ。風流とは、見た目だ。"
+  },
+  {
+   "op": "nar",
+   "text": "自家製の羊羹が、客に出された。客たちは、一口食べて、全員、口を押さえて、縁側から庭へ飛び出した。"
+  },
+  {
+   "op": "nar",
+   "text": "一人の客は、羊羹を懐紙に包み、ご隠居の目を盗んで、垣根の向こうの畑へ、えいっと放り投げた。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "……どうした、皆。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "nar",
+   "text": "庭の池の鯉が、投げ捨てられた羊羹をつつき、すぐに吐き出して、池の底へ逃げていった。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "鯉まで、逃げました……。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "ご隠居さま。……もう、皆さまは、来られないと思います。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "bg",
+   "src": "village_boom",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "village_boom"
+  },
+  {
+   "op": "nar",
+   "text": "垣根の向こうの畑。村人が、鍬を振るっている。空から、ぽとり、と何かが落ちてきて、村人の顔に、べたりと張りついた。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_villager",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "うわっ。……なんだ、これは。甘いような、油くさいような。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "黒くて、ぬらぬらして、羊羹のような、羊羹でないような。",
+   "eyes": "closed"
+  },
+  {
+   "op": "nar",
+   "text": "村人は、顔をぬぐって、垣根の向こうの隠居所を、しみじみと見上げた。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "……ああ、また、茶の湯か。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_villager"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "古典落語『茶の湯』、お後がよろしいようで。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "誰も止めなかった知ったかぶりは、いつのまにか、根岸の里じゅうの名物になりました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "本当のことを言う人と、それを聞く人。二人そろえば、もっと早く止まりました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "言う役は、たいてい、いちばん言いにくい立場の人です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "皆さまのまわりの「けっこうなお点前」も、ときどき、味見し直してみてください。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

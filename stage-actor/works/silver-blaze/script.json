@@ -1,0 +1,643 @@
+{
+ "meta": {
+  "id": "silver-blaze",
+  "title": "銀星号事件 ―吠えなかった犬―",
+  "original": "Arthur Conan Doyle, Silver Blaze（原作著作権消滅）",
+  "adaptation": "moderate",
+  "format": "v3",
+  "minutes": 19,
+  "synopsis": "競走馬・銀星号が失踪し、調教師ストレイカーが荒野で死ぬ。ホームズは犬が吠えなかったこと、羊の不自然な跛行、香辛料入りの料理、特殊な刃物から、内部犯行と失敗した不正を見抜く。",
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "調教師夫人",
+   "actor": "rei_sweater",
+   "costume": "default"
+  },
+  {
+   "role": "ホームズ",
+   "actor": "shiro",
+   "costume": "default"
+  },
+  {
+   "role": "ワトソン",
+   "actor": "nono_whitecat",
+   "costume": "default"
+  },
+  {
+   "role": "銀星号",
+   "actor": "hayate",
+   "costume": "default"
+  },
+  {
+   "role": "番犬",
+   "actor": "kurogane",
+   "costume": "default"
+  },
+  {
+   "role": "厩務員",
+   "actor": "extra_villager",
+   "costume": "default"
+  },
+  {
+   "role": "ストレイカー",
+   "actor": "extra_craftsman",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "stable": "bg/kings-pyland-stable-2048x1152.webp",
+  "moor": "bg/dartmoor-crime-scene-2048x1152.webp",
+  "farm": "bg/sheep-farm-2048x1152.webp",
+  "rival": "bg/mapleton-yard-2048x1152.webp",
+  "race": "bg/racecourse-reveal-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "事件の夜、番犬は吠えなかった。……それが、いちばん大事な手がかりだとしたら？"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "名探偵ホームズの冒険から『銀星号事件』。消えた名馬と、荒野で死んだ調教師の謎です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "吠えなかった犬。脚を引きずる羊。辛いカレー。ばらばらの小さな事実が、最後に一本の線になります。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "競馬の大レースまで、あと数日。名探偵の推理を、ゆっくり追ってみてください。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "stable",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "stable"
+  },
+  {
+   "op": "nar",
+   "text": "ダートムーアのキングズ・パイランド厩舎。雨上がりの夜明け、厩舎の前に人が集まっている。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_sweater",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "nono_whitecat",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_sweater",
+   "text": "夫のジョン・ストレイカーは、真夜中に、馬の様子を見てくると言って出ていきました。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "rei_sweater",
+   "text": "朝になっても帰らず、荒野で倒れているのが見つかりました。頭を、強く打たれて。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_whitecat",
+   "text": "そして、来週のウェセックス杯の本命、銀星号が消えたのですね。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "当夜、厩舎の番をしていたのは。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_sweater",
+   "text": "厩務員のハンターです。夕食に、カレー風味の羊肉を運ばせました。食べたあと、ひどく眠り込んでいたそうです。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "カレー風味の羊肉。……実に興味深い献立だ。",
+   "eyes": "fun"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_sweater"
+  },
+  {
+   "op": "show",
+   "actor": "extra_villager",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "その晩、見知らぬ男が厩舎の窓に近づいてきたんです。銀星号の調子を教えてくれたら金をやる、と。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "犬は吠えたかね。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "犬？　いいえ、追い払ったのは私です。……そういえば、犬はおとなしかったな。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_whitecat"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_villager"
+  },
+  {
+   "op": "bg",
+   "src": "moor",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "moor"
+  },
+  {
+   "op": "nar",
+   "text": "泥と低木の荒野。ストレイカーが倒れていた窪地。"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "nono_whitecat",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "nono_whitecat",
+   "text": "遺体のそばに、小さなナイフがあった。眼科の手術に使うような、刃の細いものだ。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "それと、彼のポケットには、ダービシャーという名前の婦人服店の請求書。合計三十七ポンド。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_whitecat",
+   "text": "三十七ポンド？　調教師の奥さんの服にしては、高すぎるね。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "夫人は、その店の名を知らなかった。……つまり、服を着る婦人が別にいるということだ。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "泥の上の足跡を見たまえ。人の足跡と、蹄の跡。二つは並んで、荒野の奥へ向かっている。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "そして、蹄の跡は、途中でぷつりと向きを変えている。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_whitecat",
+   "text": "馬は、どこへ行ったんだい。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "迷子の馬なら、いちばん近い厩舎へ帰る。だが近い厩舎は二つ。キングズ・パイランドと、ライバルのメイプルトン厩舎だ。"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_whitecat"
+  },
+  {
+   "op": "bg",
+   "src": "farm",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "farm"
+  },
+  {
+   "op": "nar",
+   "text": "牧場の柵。羊が数頭、脚を引きずって歩いている。"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "番犬の君、羊の番もしているね。最近、羊に何か変わったことはないかね。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "そういえば、三頭ばかり脚を悪くしてます。理由が分からなくて。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "すばらしい！　ワトソン、聞いたかね。脚を引きずる羊だ。",
+   "eyes": "joy"
+  },
+  {
+   "op": "show",
+   "actor": "nono_whitecat",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_whitecat",
+   "text": "羊が、事件と何の関係があるんだい。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "ストレイカーは、あの細いナイフで、銀星号の脚の腱を、ほんの少しだけ切るつもりだった。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "傷が外から分からないくらいに。そうすれば、馬はレースで負ける。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_whitecat",
+   "text": "自分の厩舎の馬を、わざと負けさせる？　なぜ。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "他の馬に大金を賭けていたのだろう。愛人の服代を払うために。羊は、その練習台だった。"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_whitecat"
+  },
+  {
+   "op": "bg",
+   "src": "stable",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "stable"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "nono_whitecat",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "nono_whitecat",
+   "text": "でも、それで夜中に、どうやって銀星号を厩舎から連れ出したんだい。番犬がいたのに。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "そこだよ、ワトソン。夜中に馬が連れ出されたのに、犬は吠えなかった。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "そりゃ、吠えませんよ。毎日餌をくれる人が来たんですから。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "そのとおり。犬が吠えなかったのは、連れ出した人間をよく知っていたからだ。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_whitecat",
+   "text": "つまり……連れ出したのは、ストレイカー本人。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "カレーの辛さは、厩務員の夕食に入れた眠り薬の味をごまかすためだ。献立を決めたのは、誰だったかな。"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_whitecat"
+  },
+  {
+   "op": "bg",
+   "src": "rival",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "rival"
+  },
+  {
+   "op": "nar",
+   "text": "メイプルトン厩舎の囲い。額に白い星のない、同じ毛並みの馬が一頭つながれている。"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "hayate",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "この馬の額を、湿った布でこすってみよう。"
+  },
+  {
+   "op": "nar",
+   "text": "布に、茶色の染料がにじんだ。下から、銀の星のような白い斑が現れた。"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "……ぶるる。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "やあ、銀星号。迷子のところを、ライバル厩舎の主人に拾われて、顔を塗られていたのだね。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "主人は、レースが終わるまで隠しておけば、本命が欠場して自分の馬が勝てると考えた。"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "ひひん。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "心配はいらない。当日は、ちゃんと走らせてもらえるよう、話をつけておく。"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "hide",
+   "actor": "hayate"
+  },
+  {
+   "op": "bg",
+   "src": "race",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "race"
+  },
+  {
+   "op": "nar",
+   "text": "競馬場の発走前。人々の歓声が遠くで聞こえる。銀星号の額に、銀の星が光っている。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_sweater",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "nono_whitecat",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_sweater",
+   "text": "夫は……馬に殺されたのですか。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "ナイフで腱を切ろうとしたとき、驚いた馬が後ろ脚で蹴ったのです。正当な防衛でした。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_sweater",
+   "text": "夫が、そんなことを。……服の請求書のことも、もう聞きました。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "お気の毒です。ただ、銀星号が罪を背負う必要はありません。"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "ホームズは、夫人に真相をすべて話す",
+     "jump": "m_all"
+    },
+    {
+     "text": "ホームズは、夫人に最低限だけ伝える",
+     "jump": "m_some"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "m_all"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "隠しても、いずれ新聞に出ます。それなら、今ここで、私の口から。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_sweater",
+   "text": "ありがとうございます。知らないまま噂を聞くより、ずっといい。",
+   "eyes": "closed"
+  },
+  {
+   "op": "jump",
+   "to": "m_finish"
+  },
+  {
+   "op": "label",
+   "id": "m_some"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "細かい経緯は、警部から改めて。今は、ご主人が馬に罪をなすりつけたのではないことだけ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_sweater",
+   "text": "……それだけで、少し救われます。"
+  },
+  {
+   "op": "label",
+   "id": "m_finish"
+  },
+  {
+   "op": "nar",
+   "text": "号砲が鳴った。銀の星の馬が、先頭で最後の直線を駆け抜けた。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_whitecat",
+   "text": "勝った！　銀星号が勝ったよ、ホームズ！",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "吠えなかった犬に、礼を言わねばならないね。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_sweater"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_whitecat"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "『銀星号事件』、これにて幕です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "起きたことより、起きなかったこと。犬が吠えなかったという「何もなかった」が、真相への扉でした。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "静かすぎる夜に気づくには、普段の音を知っていなければなりません。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "明日、いつもの音がひとつ足りなかったら、ちょっと立ち止まってみてください。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

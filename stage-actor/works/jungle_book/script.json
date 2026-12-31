@@ -1,0 +1,1083 @@
+{
+ "meta": {
+  "id": "jungle_book",
+  "title": "ジャングル・ブック「モーグリの兄弟」―群れの掟―",
+  "original": "Rudyard Kipling, The Jungle Book（原著・著作権消滅）",
+  "adaptation": "moderate",
+  "format": "v3",
+  "minutes": 26,
+  "synopsis": "狼に育てられた人間の子モーグリは、熊のバルーと黒豹バギーラに森の掟を習う。だが虎のシア・カーンが群れを揺さぶり、「人間の子は群れにいらない」という声が上がる。観客は、会議の岩でモーグリがどう立つかを選ぶ。",
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "モーグリ",
+   "actor": "sasuke",
+   "costume": "default"
+  },
+  {
+   "role": "アケーラ",
+   "actor": "kurogane",
+   "costume": "default"
+  },
+  {
+   "role": "シア・カーン",
+   "actor": "kotetsu",
+   "costume": "default"
+  },
+  {
+   "role": "バギーラ",
+   "actor": "yoru",
+   "costume": "default"
+  },
+  {
+   "role": "灰色の兄弟",
+   "actor": "shiro",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "councilrock": "bg/councilrock-2048x1152.webp",
+  "lessons": "bg/lessons-2048x1152.webp",
+  "drought": "bg/drought-2048x1152.webp",
+  "villagefire": "bg/villagefire-2048x1152.webp",
+  "challenge": "bg/challenge-2048x1152.webp",
+  "border": "bg/border-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "インドのシオニーの丘。暑い夕方、狼の洞穴の前に、はだかの人間の赤ん坊が、よちよち歩いてきました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "ラドヤード・キプリングの『ジャングル・ブック』から、「モーグリの兄弟たち」。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "虎に追われ、狼に育てられ、熊と黒豹に森の掟を習った子ども。でも、その子は、狼ではありませんでした。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "群れとは、血のつながりなのか。それとも、守り合うと決めることなのか。森の奥へ、どうぞ。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "councilrock",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "councilrock"
+  },
+  {
+   "op": "nar",
+   "text": "満月の夜。会議岩。岩の上に、年老いた灰色の狼アケーラが横たわり、群れの狼たちが輪になって座っている。"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "掟を知っておろう。掟を知っておろう。よく見よ、狼たちよ。"
+  },
+  {
+   "op": "nar",
+   "text": "母狼ラクシャの後ろから、裸の赤ん坊が、狼の子たちと一緒に月明かりの中へ転がり出た。"
+  },
+  {
+   "op": "show",
+   "actor": "kotetsu",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "kotetsu",
+   "text": "その子は、わしの獲物だ！　人間の子を、狼が育てるだと？　よこせ、わしのものだ！",
+   "eyes": "anger",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "群れのことに、虎が口を出すことはない。自由な民が決める。"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "母さんが言ってる。この子は、自分の乳で育てる。蛙みたいに裸だから、モーグリと名付けたって。"
+  },
+  {
+   "op": "say",
+   "actor": "kotetsu",
+   "text": "足の悪い虎の、晩飯を横取りする気か。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "足が悪いのは、村の木こりの火にやけどしたからだろう。人間の牛を狙って。",
+   "eyes": "anger"
+  },
+  {
+   "op": "nar",
+   "text": "群れの掟では、子を受け入れるには、親以外の二頭が、その子のために口を利かねばならない。"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "show",
+   "actor": "yoru",
+   "pos": "left"
+  },
+  {
+   "op": "nar",
+   "text": "茂みの影から、黒い豹が音もなく現れた。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "わたしは群れの者ではない。だが、掟には、こうある。新しい子の命は、値で買える、と。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "丘の向こうで、今しがた、太った牛を一頭仕留めた。その牛を払おう。この子の命と引き換えに。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "黒豹のバギーラが、牛一頭を払う。……そして、熊のバルーも、この子に掟を教えると言った。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "受け入れよう。人間の子は、群れの子だ。よく見よ、狼たちよ。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "人間の子は、いつか役に立つ。……長生きした者は、そういう勘が働く。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "わしが年老いて、群れに見捨てられる日に、か。"
+  },
+  {
+   "op": "say",
+   "actor": "kotetsu",
+   "text": "今夜は引いてやる。だが、この子が大きくなったら、群れは、わしに頭を下げることになる。",
+   "eyes": "anger"
+  },
+  {
+   "op": "nar",
+   "text": "虎の唸り声が、遠ざかっていった。赤ん坊は、アケーラの前足にじゃれついて、笑っていた。"
+  },
+  {
+   "op": "hide",
+   "actor": "yoru"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "兄弟だ。今日から、ぼくの弟だ。……すぐ、ぼくより大きくなりそうだけど。"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "hide",
+   "actor": "kotetsu"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "bg",
+   "src": "lessons",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "lessons"
+  },
+  {
+   "op": "nar",
+   "text": "十年後。昼の森。モーグリは、狼の兄弟と同じように走り、木に登り、川で泳ぐ。"
+  },
+  {
+   "op": "show",
+   "actor": "sasuke",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "yoru",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "バギーラ、バルーの授業は、長すぎるよ。鳥の言葉、蛇の言葉、獣の言葉。覚えることばっかり。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "バルーは厳しいが、正しい。森で生きるには、誰とでも話せなければならない。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "「われらは同じ血の者、きみとぼくとは」。……これを言えば、どの動物とも仲良くなれるんだ。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "昨日、答えを間違えたら、バルーに頭をはたかれた。痛かったよ。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "熊の前足は、愛情でできている。少々、重いがね。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "言葉を覚えた。では、次は、掟だ。二つ覚えておきなさい。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "一つ。牛を殺してはならない。お前の命は、牛で買われたのだから。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "二つ。人間を殺してはならない。人間を殺す獣は、やがて、人間の銃を森へ呼ぶ。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "それと、大蛇カーの踊りを見てはいけない。見た者は、カーの口へ歩いていく。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "うん、知ってる。……それと、バギーラ、どうしてぼくの目を、皆、まっすぐ見られないの。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "お前の目は、人間の目だ。わたしでさえ、半分しか見返せない。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "わたしも、生まれは人間の王の檻の中だった。首に、首輪の跡がある。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "バギーラが？",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "ある夜、錠前を一撃で壊して、森へ来た。人間のやり方を知っているから、シア・カーンより怖いのさ。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "ぼくの足の棘を抜いてくれるとき、いつも優しいのは、だからなんだね。"
+  },
+  {
+   "op": "hide",
+   "actor": "sasuke"
+  },
+  {
+   "op": "hide",
+   "actor": "yoru"
+  },
+  {
+   "op": "show",
+   "actor": "sasuke",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "right"
+  },
+  {
+   "op": "nar",
+   "text": "猿の民バンダー・ログが、木の上から、モーグリを呼んでいる。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "猿たちが、ぼくを王様にするって言ってる。木の上は、自由で、授業もないって。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "猿は、掟を持たない。言ったことを、一分後には忘れる。……行くな、モーグリ。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "ちょっとだけだよ。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "その「ちょっと」で、帰ってこなかった子を、ぼくは知ってる。",
+   "eyes": "anger"
+  },
+  {
+   "op": "nar",
+   "text": "木の枝が大きく揺れて、何本もの腕がモーグリに伸びた。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "わっ、離して！　兄さん！",
+   "eyes": "surprise"
+  },
+  {
+   "op": "hide",
+   "actor": "sasuke"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "モーグリ！　……廃墟の都へ連れていった。バギーラを、呼んでくる。"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "nar",
+   "text": "廃墟の都。壊れた宮殿の天井の下、猿たちがモーグリを取り囲んでいた。"
+  },
+  {
+   "op": "show",
+   "actor": "sasuke",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "聞いて。ぼくは、王様なんかじゃ……"
+  },
+  {
+   "op": "show",
+   "actor": "yoru",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "モーグリ。よく、無事でいたね。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "バギーラ！",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "振り返るな、モーグリ。カーが、来たよ。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "怖いよ。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "伏せて。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "……うん、伏せる。"
+  },
+  {
+   "op": "nar",
+   "text": "猿たちの声が、ひとつ、またひとつと、消えていった。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "……静かだ。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "ああ。猿は、みんなカーについて行った。帰ろう、モーグリ。"
+  },
+  {
+   "op": "hide",
+   "actor": "sasuke"
+  },
+  {
+   "op": "hide",
+   "actor": "yoru"
+  },
+  {
+   "op": "bg",
+   "src": "lessons",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "lessons"
+  },
+  {
+   "op": "show",
+   "actor": "sasuke",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "猿たちは、ぼくの話を、誰も聞いてくれなかった。言うことは皆、自分のことばかり。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "群れってのは、相手の言葉を、最後まで聞く奴らのことさ。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "カーは、ぼくを助けたあと、猿たちを踊りで呼び寄せて、呑み込んだ。……怖かった。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "助けてもらった相手に、怖いと思うのは、悪いことじゃない。言わなきゃいいだけ。"
+  },
+  {
+   "op": "hide",
+   "actor": "sasuke"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "bg",
+   "src": "drought",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "drought"
+  },
+  {
+   "op": "nar",
+   "text": "乾季。川はやせ細り、ワインガンガ川の岩の背が、水面から出てきた。森の動物たちが、休戦の水場に集まっている。"
+  },
+  {
+   "op": "show",
+   "actor": "sasuke",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "水の休戦だ。この水場では、誰も、誰も狩らない。虎も、鹿も、等しく水を飲む。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "アケーラ、群れの若い狼たちが、ぼくを見て、こそこそ話してる。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "シア・カーンが、若い連中に吹き込んでいる。人間の子を群れに置くのは、恥だとな。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "わしも、年を取った。次の狩りで獲物を外せば、群れの頭は、交代だ。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "そうしたら、どうなるの。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "掟では、頭を外した狼は、殺されてもいい。そして、お前を守る者が、群れに一頭もいなくなる。"
+  },
+  {
+   "op": "nar",
+   "text": "水場の向こう岸に、シア・カーンが、ゆっくり現れた。"
+  },
+  {
+   "op": "show",
+   "actor": "kotetsu",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "kotetsu",
+   "text": "人間の子よ。いい匂いがするな。今は休戦だ。……水が戻るまでは。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "ぼくは、お前なんか怖くない。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "kotetsu",
+   "text": "怖がらぬ人間の子ほど、うまいものはない。若い狼どもは、もう、わしの味方だ。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "休戦の水場で、狩りの話をするな、シア・カーン。"
+  },
+  {
+   "op": "say",
+   "actor": "kotetsu",
+   "text": "話だけだ。わしは、水を飲みに来ただけさ。……人間を殺した、あの日の話をしに来たのでもない。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "人間を、殺した……？　掟を破ったの？",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "kotetsu",
+   "text": "わしの獲物は、わしが決める。それが、虎の掟だ。"
+  },
+  {
+   "op": "nar",
+   "text": "鹿たちが、いっせいに水から顔を上げて、震えた。"
+  },
+  {
+   "op": "hide",
+   "actor": "sasuke"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "hide",
+   "actor": "kotetsu"
+  },
+  {
+   "op": "bg",
+   "src": "villagefire",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "villagefire"
+  },
+  {
+   "op": "nar",
+   "text": "夜。丘のふもとの人間の村。小屋の中で、火鉢に、赤い炭が燃えている。"
+  },
+  {
+   "op": "show",
+   "actor": "sasuke",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "yoru",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "森の獣は、皆、あれを怖がる。わたしたちは、赤い花と呼ぶ。人間は、あれを自分で育てられる。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "ぼくが、あれを持っていけばいいんだね。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "アケーラが獲物を外す日が来た。今夜の会議岩で、シア・カーンは、お前を群れから追い出させるだろう。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "赤い花を取ってきなさい。それだけが、お前を守る。",
+   "eyes": "closed"
+  },
+  {
+   "op": "nar",
+   "text": "モーグリは村に忍び込み、土鍋に炭を入れた男の子のあとをつけ、鍋をひったくって、森へ走った。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "熱い……でも、きれいだ。ぼくの手の中で、息をしてる。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "村の子どもが、泣いていた。ぼくと同じくらいの子だった。……あっちが、ぼくの生まれた場所なのかな。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "どちらで生きるかは、まだ決めなくていい。今夜を越えてから考えなさい。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "バギーラ、もしぼくが人間なら、狼の母さんは、どうなるの。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "母は母だ。人間のお前を、乳で育てた狼が、ほかにいるかね。"
+  },
+  {
+   "op": "hide",
+   "actor": "sasuke"
+  },
+  {
+   "op": "hide",
+   "actor": "yoru"
+  },
+  {
+   "op": "bg",
+   "src": "challenge",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "challenge"
+  },
+  {
+   "op": "nar",
+   "text": "会議岩。満月。アケーラは、獲物の牡鹿を外し、岩の横にうずくまっている。シア・カーンが、岩の上に立っている。"
+  },
+  {
+   "op": "show",
+   "actor": "kotetsu",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "kotetsu",
+   "text": "自由な民よ。アケーラは、獲物を外した。もう、頭ではない。人間の子を、わしによこせ。"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "left"
+  },
+  {
+   "op": "nar",
+   "text": "シア・カーンの残り物をもらった若い狼たちが、輪の先頭に陣取っている。腹が満ちて、恩を忘れた顔だった。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "わしを殺すがいい。群れの掟どおりに。だが、人間の子のことは、わしが育てた群れの恥になる。"
+  },
+  {
+   "op": "show",
+   "actor": "sasuke",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "黙れ、シア・カーン！",
+   "eyes": "anger",
+   "mouth": "open"
+  },
+  {
+   "op": "nar",
+   "text": "モーグリは、火の入った鍋を、地面に叩きつけた。乾いた草に火が走り、狼たちが飛びのいた。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "お前たちは、ぼくを、人間だと言う。ぼくは、お前たちの兄弟でいたかった。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "足の棘を抜いてやったのは誰だ。冬に、洞穴へ獲物を運んだのは誰だ。忘れたなら、それでいい。"
+  },
+  {
+   "op": "say",
+   "actor": "kotetsu",
+   "text": "狼のふりをした猿め。恩など、腹が減れば消えるものだ。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "kotetsu",
+   "text": "赤い花だ！",
+   "eyes": "surprise",
+   "mouth": "open"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "モーグリは、燃える枝でシア・カーンを追い払う",
+     "jump": "m_fire"
+    },
+    {
+     "text": "モーグリは、アケーラの前に立ち、群れに問いかける",
+     "jump": "m_ask"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "m_fire"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "この枝で、お前のひげを焦がしてやる。今度、会議岩に来たら、お前の皮を、ここに広げる。"
+  },
+  {
+   "op": "nar",
+   "text": "モーグリが燃える枝を顔に押しつけると、虎は、悲鳴を上げて逃げていった。"
+  },
+  {
+   "op": "jump",
+   "to": "m_after"
+  },
+  {
+   "op": "label",
+   "id": "m_ask"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "群れの狼たちよ。アケーラを殺したいのは、誰だ。前に出ろ。……一頭もいないじゃないか。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "なら、アケーラは、このまま生きる。シア・カーン、お前は、群れのことに口を出すな。"
+  },
+  {
+   "op": "nar",
+   "text": "狼たちが黙ったまま後ずさると、虎も、火を恐れて森へ退いた。"
+  },
+  {
+   "op": "label",
+   "id": "m_after"
+  },
+  {
+   "op": "hide",
+   "actor": "kotetsu"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "モーグリ、目から、水が出てる。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "これは、何。ぼくは、死ぬの。",
+   "eyes": "crying"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "いや。それは、涙というものだ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "止まらない。……群れを守ったのに、どうして、こんなに悲しいの。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "守りたいものを持つ人間だけが、流すものだ。……モーグリ、お前は、人間の村へ行く時が来た。"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "hide",
+   "actor": "sasuke"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "bg",
+   "src": "border",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "border"
+  },
+  {
+   "op": "nar",
+   "text": "夜明け。森と人間の村の境。灰色の兄弟と、バギーラが、モーグリを送りに来た。"
+  },
+  {
+   "op": "show",
+   "actor": "sasuke",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "yoru",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "母さんには、昨日の夜、洞穴でお別れを言った。人間になっても、また来てね、って。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "村に行く。でも、いつか、シア・カーンの皮を持って、会議岩に帰ってくる。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "待ってるよ。兄弟の誓いは、群れの掟より強いんだ。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "きみと一緒に、穴の中で母さんの乳を飲んだ。……血じゃなくても、ぼくたちは兄弟だ。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "人間の中にも、猿のような者がいる。言葉を、最後まで聞く者を探しなさい。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "バルーに習った、あの合言葉。人間の言葉に直しても、通じるといいな。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "牛で買われた命だ。人間の牛を、大事にしてやりなさい。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "シア・カーンが村に近づいたら、ぼくらが知らせる。夜の遠吠え三回が、合図だ。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "三回だね。忘れない。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "走れ、小さな兄弟。振り返るのは、丘を越えてからにしなさい。"
+  },
+  {
+   "op": "hide",
+   "actor": "sasuke"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "hide",
+   "actor": "yoru"
+  },
+  {
+   "op": "show",
+   "actor": "sasuke",
+   "pos": "center"
+  },
+  {
+   "op": "nar",
+   "text": "村の女が、井戸のそばで、モーグリをじっと見つめた。虎にさらわれた息子に、よく似ている、と。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "名前を聞かれた。モーグリ、と答えた。……誰も、蛙という意味だと知らなかった。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "その人は、ぼくに、ナトゥーと呼びかけた。いなくなった息子の名前だって。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "違うと言えなかった。その人の目が、狼の母さんの目と、同じ色をしていたから。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "村の言葉は、まだ分からない。でも、牛の群れの番なら、ぼくにもできる。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "村の人は、ぼくを家の中で眠らせようとする。屋根の下は、罠の中みたいで、息が苦しい。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "だから夜は、窓を開けて寝る。森の匂いが、入ってくるように。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "森の兄弟たちは、夜になると、村の外れまで、遠吠えをしに来てくれる。",
+   "eyes": "fun"
+  },
+  {
+   "op": "hide",
+   "actor": "sasuke"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "狼の群れと、ひとりの人間の子のお話は、ここで幕です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "狼に受け入れられ、狼に追い出された子どもは、人間の村で、また一から、群れを探し始めます。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "血がつながっていなくても、守り合うと決めた相手が、兄弟でした。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "われらは同じ血の者。この言葉を、言える相手が、あなたの近くにもいますように。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

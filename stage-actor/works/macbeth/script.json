@@ -1,0 +1,868 @@
+{
+ "meta": {
+  "id": "macbeth",
+  "title": "マクベス ―予言の影―",
+  "original": "William Shakespeare, Macbeth（原作著作権消滅）",
+  "adaptation": "moderate",
+  "format": "v3",
+  "minutes": 24,
+  "synopsis": "将軍マクベスは魔女から王になると予言され、妻と共にダンカン王を殺す。王位を得ても恐怖は消えず、友バンクォーやマクダフ一家へ暴力を広げる。森が動き、予言の言葉の隙間が閉じる。",
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "マクベス夫人",
+   "actor": "rei_rider_red",
+   "costume": "default"
+  },
+  {
+   "role": "マクベス",
+   "actor": "kotetsu",
+   "costume": "default"
+  },
+  {
+   "role": "バンクォー",
+   "actor": "kurogane",
+   "costume": "default"
+  },
+  {
+   "role": "ダンカン王",
+   "actor": "extra_elder",
+   "costume": "default"
+  },
+  {
+   "role": "マクダフ",
+   "actor": "yui",
+   "costume": "default"
+  },
+  {
+   "role": "魔女",
+   "actor": "extra_wizard",
+   "costume": "default"
+  },
+  {
+   "role": "マルカム",
+   "actor": "shiro",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "heath": "bg/witches-heath-2048x1152.webp",
+  "castle": "bg/macbeth-castle-night-2048x1152.webp",
+  "banquet": "bg/banquo-ghost-banquet-2048x1152.webp",
+  "cavern": "bg/prophecy-cavern-2048x1152.webp",
+  "birnam": "bg/birnam-battle-dawn-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "雷鳴のとどろくスコットランドへ、ようこそ。今夜の演目はシェイクスピアの『マクベス』です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "勇敢な将軍が、荒野で三つの言葉を聞きます。グラームズの領主、コーダーの領主、そして王。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "予言は未来を告げたのか。それとも、聞いた者の心に未来を作らせたのか。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "血の色をした物語です。手を洗う音に、どうぞ耳を澄ませてください。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "heath",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "heath"
+  },
+  {
+   "op": "nar",
+   "text": "雷雲の荒野。戦に勝って帰る二人の将軍の前に、三つの立石と、霧の中の人影。"
+  },
+  {
+   "op": "show",
+   "actor": "kotetsu",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "kotetsu",
+   "text": "これほど晴れやかで、これほど陰気な日は初めてだ。勝ち戦の帰りだというのに。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "霧の向こうに何かいる。人か、それとも土地の古い精か。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_wizard",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "万歳、マクベス。グラームズの領主。万歳、コーダーの領主。万歳、いずれ王となるお方。"
+  },
+  {
+   "op": "say",
+   "actor": "kotetsu",
+   "text": "コーダーの領主は生きている。なのに、なぜその名で私を呼ぶ。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "私には何も言わぬのか。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "お前は王にならぬ。だが、王たちの祖となる。"
+  },
+  {
+   "op": "say",
+   "actor": "kotetsu",
+   "text": "言葉の半分だけを残して消えるな。道筋を示せ。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_wizard"
+  },
+  {
+   "op": "say",
+   "actor": "kotetsu",
+   "text": "今の称号だけでなく、王になると告げた。なぜ私の胸が騒ぐ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "予言は種だ。育てるか捨てるかは、聞いた者の手にある。"
+  },
+  {
+   "op": "nar",
+   "text": "そこへ王の使いが駆けてきた。裏切ったコーダーの領主は処刑され、その地位がマクベスに与えられると。"
+  },
+  {
+   "op": "say",
+   "actor": "kotetsu",
+   "text": "……二つ目が当たった。ならば三つ目は。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "闇の手先は、小さな真実でまず信用させ、大きな破滅へ導くこともある。"
+  },
+  {
+   "op": "say",
+   "actor": "kotetsu",
+   "text": "分かっている。……分かっているはずなのに、王冠の重さを、もう頭の上に感じる。"
+  },
+  {
+   "op": "hide",
+   "actor": "kotetsu"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "bg",
+   "src": "castle",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "castle"
+  },
+  {
+   "op": "nar",
+   "text": "マクベスの居城。王ダンカンが、今夜この城に泊まることになった。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_rider_red",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider_red",
+   "text": "手紙を読みました。魔女が王になると告げたと。あなたは偉くなりたいのに、手を汚せない人。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider_red",
+   "text": "霊よ、来て。私の乳を毒の胆汁に変え、女の優しさを、頭から爪先まで抜き取って。",
+   "eyes": "anger"
+  },
+  {
+   "op": "show",
+   "actor": "kotetsu",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "kotetsu",
+   "text": "王が今夜、ここに来る。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider_red",
+   "text": "そして、明日の朝は見られない。"
+  },
+  {
+   "op": "say",
+   "actor": "kotetsu",
+   "text": "欲しいと望むことと、殺して奪うことの間には深い溝がある。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider_red",
+   "text": "機会が扉を叩いている。あなたは名誉を欲しながら、手を汚せない。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_rider_red"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "勇敢な将よ、この城の空気は穏やかだ。お前の忠義を信じる。"
+  },
+  {
+   "op": "say",
+   "actor": "kotetsu",
+   "text": "その信頼が、剣より重く胸にのしかかります。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "show",
+   "actor": "rei_rider_red",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "kotetsu",
+   "text": "やめよう。王は私に栄誉をくださったばかりだ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider_red",
+   "text": "今退けば、望みを口にした自分から、一生逃げることになる。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "kotetsu",
+   "text": "進めば、人として戻れなくなる。それでも王冠を選ぶのか。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider_red",
+   "text": "衛兵には酒を飲ませる。眠ったら、その短剣を使えばいい。罪は衛兵にかぶせる。"
+  },
+  {
+   "op": "hide",
+   "actor": "kotetsu"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_rider_red"
+  },
+  {
+   "op": "show",
+   "actor": "kotetsu",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "kotetsu",
+   "text": "刃が宙に浮かび、私を寝室へ導く。これは運命の道標か。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "kotetsu",
+   "text": "つかめない。目にだけ見える短剣。……鐘が鳴った。行こう。"
+  },
+  {
+   "op": "hide",
+   "actor": "kotetsu"
+  },
+  {
+   "op": "nar",
+   "text": "静寂。ふくろうの声。やがて、血に濡れた短剣を握ったマクベスが戻ってきた。"
+  },
+  {
+   "op": "show",
+   "actor": "kotetsu",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "rei_rider_red",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "kotetsu",
+   "text": "やった。……眠りを殺した。もう二度と、マクベスは眠れない。",
+   "eyes": "crying"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider_red",
+   "text": "なぜ短剣を持ってきたの。衛兵のそばへ戻して。"
+  },
+  {
+   "op": "say",
+   "actor": "kotetsu",
+   "text": "戻れない。あの部屋を、もう一度見る勇気がない。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider_red",
+   "text": "臆病者。私が行く。……水で洗えば手はきれいになる。"
+  },
+  {
+   "op": "say",
+   "actor": "kotetsu",
+   "text": "この手は海を赤くする。水で消えるのは血だけだ。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "nar",
+   "text": "門を叩く音が、城じゅうに響いた。朝が来たのだ。"
+  },
+  {
+   "op": "hide",
+   "actor": "kotetsu"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_rider_red"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "王が……殺されている！　起きろ、鐘を鳴らせ！",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "父上が……。誰が、こんなことを。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "悲しみを叫ぶ声が大きすぎる者ほど、行動を確かめる必要がある。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "私は逃げる。臆病と呼ばれても、生きて真相を問う。イングランドへ。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "bg",
+   "src": "banquet",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "banquet"
+  },
+  {
+   "op": "nar",
+   "text": "王となったマクベスの宴。広間には貴族たちが並び、ひとつだけ空いた席がある。"
+  },
+  {
+   "op": "show",
+   "actor": "kotetsu",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "kotetsu",
+   "text": "私が罪を犯し、王冠だけが友の子へ渡るなど耐えられない。バンクォーには、刺客を送った。"
+  },
+  {
+   "op": "nar",
+   "text": "宴の最中、マクベスの目にだけ、血まみれのバンクォーが空席に座っているのが見えた。"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "恐れに王冠をかぶせても、恐れは臣下にはならない。"
+  },
+  {
+   "op": "say",
+   "actor": "kotetsu",
+   "text": "友よ、予言がなければ、お前を恐れずに済んだのか。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "私を斬るのは予言ではない。お前が恐れに渡した手だ。"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "say",
+   "actor": "kotetsu",
+   "text": "その席に座るな。血に濡れた顔で、私を見つめるな！",
+   "eyes": "surprise",
+   "mouth": "open"
+  },
+  {
+   "op": "show",
+   "actor": "rei_rider_red",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider_red",
+   "text": "空席に叫んでいるのはあなただけ。皆が恐れ始めている。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider_red",
+   "text": "皆さま、王はお若い頃からの持病です。どうか、お帰りを。"
+  },
+  {
+   "op": "say",
+   "actor": "kotetsu",
+   "text": "血は血を呼ぶ。ここまで歩いてきた。戻るのも、渡りきるのも、同じだけ遠い。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "kotetsu"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_rider_red"
+  },
+  {
+   "op": "bg",
+   "src": "cavern",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "cavern"
+  },
+  {
+   "op": "nar",
+   "text": "魔女の洞窟。煮えたぎる大鍋の湯気の中に、次々と幻が浮かぶ。"
+  },
+  {
+   "op": "show",
+   "actor": "kotetsu",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "extra_wizard",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "kotetsu",
+   "text": "もう一度言え。私の行く末を、隠さずに。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "マクダフに用心せよ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "女から生まれた者を恐れるな。誰もマクベスを倒せぬ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "そしてバーナムの森が、ダンシネインの丘へ攻めてくるまで、お前は敗れない。"
+  },
+  {
+   "op": "say",
+   "actor": "kotetsu",
+   "text": "ならば私は無敵だ。あり得ぬ条件が私を守る。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "kotetsu",
+   "text": "だが、マクダフは気に入らぬ。あの男はイングランドへ逃げた。ならば、残した家族を……。",
+   "eyes": "anger"
+  },
+  {
+   "op": "hide",
+   "actor": "kotetsu"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_wizard"
+  },
+  {
+   "op": "bg",
+   "src": "castle",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "castle"
+  },
+  {
+   "op": "show",
+   "actor": "rei_rider_red",
+   "pos": "center"
+  },
+  {
+   "op": "nar",
+   "text": "夜更け。眠ったまま歩くマクベス夫人が、蝋燭を手に現れた。両手をこすり続けている。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider_red",
+   "text": "まだ落ちない。小さな染みなのに、夜じゅう手に残る。",
+   "eyes": "crying"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider_red",
+   "text": "アラビアの香料を全部使っても、この小さな手の匂いは消えない。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider_red",
+   "text": "私たちは強くなるために始めたのに、互いから遠ざかった。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider_red",
+   "text": "済んだことは、済んだこと。……寝ましょう。門を叩く音がする。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_rider_red"
+  },
+  {
+   "op": "bg",
+   "src": "birnam",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "birnam"
+  },
+  {
+   "op": "nar",
+   "text": "夜明けの城外。イングランド軍を率いたマルカムとマクダフが、バーナムの森に陣を張る。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "兵の数を隠すため、各自がバーナムの枝を持て。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "遠くから見れば森が動く。予言の言葉が現実になる。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "妻と子が殺されたと聞いた。……悲しむのは男らしくないと言う者がいる。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "だが、まず人として、それを感じねばならない。そのあとで、剣を取る。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "show",
+   "actor": "kotetsu",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "kotetsu",
+   "text": "妃が死んだと知らせがあった。明日が来て、次の明日が来て、また次が、這うようにやって来る。"
+  },
+  {
+   "op": "say",
+   "actor": "kotetsu",
+   "text": "生きるとは、うろつく影法師だ。舞台で少し騒いだ役者が、幕のあと誰にも思い出されぬように。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "nar",
+   "text": "見張りが叫んだ。バーナムの森が、動いてくる、と。"
+  },
+  {
+   "op": "say",
+   "actor": "kotetsu",
+   "text": "森が……。だが、女から生まれた者には負けぬ。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "振り向け、地獄の犬め。"
+  },
+  {
+   "op": "say",
+   "actor": "kotetsu",
+   "text": "お前とは戦いたくない。お前の家族の血で、私はもう十分に重い。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "私は母の腹から、時を待たず取り出された。言葉の隙間は閉じた。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "kotetsu",
+   "text": "予言ではなく、私の選択がここへ運んだのだ。ならば、剣で答える。",
+   "eyes": "closed"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "マクダフは、マクベスに降伏を迫る",
+     "jump": "m_yield",
+     "set": "yielded"
+    },
+    {
+     "text": "マクダフは、すぐに剣を振るう",
+     "jump": "m_strike"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "m_yield"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "降れ。そして見世物として生きよ。"
+  },
+  {
+   "op": "say",
+   "actor": "kotetsu",
+   "text": "若造の足元にひれ伏すくらいなら、最後まで戦う。来い、マクダフ！",
+   "eyes": "anger"
+  },
+  {
+   "op": "jump",
+   "to": "m_end"
+  },
+  {
+   "op": "label",
+   "id": "m_strike"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "剣を取れ！　お前が奪った者たちの分まで！",
+   "eyes": "anger",
+   "mouth": "open"
+  },
+  {
+   "op": "label",
+   "id": "m_end"
+  },
+  {
+   "op": "nar",
+   "text": "剣の音がやみ、霧の中から、マクダフだけが戻ってきた。"
+  },
+  {
+   "op": "hide",
+   "actor": "kotetsu"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "悪夢の夜は明けた。皆の働きに、ふさわしい名で報いよう。"
+  },
+  {
+   "op": "if",
+   "flag": "yielded",
+   "to": "end_yield"
+  },
+  {
+   "op": "jump",
+   "to": "end_go"
+  },
+  {
+   "op": "label",
+   "id": "end_yield"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "降れと言われても、あの男は剣を選んだか。……最後の一つだけは、予言ではなく、自分で選んだのだな。",
+   "eyes": "closed"
+  },
+  {
+   "op": "label",
+   "id": "end_go"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "失われた命は戻らない。だから、二度と同じ影に王冠を渡さぬ国にする。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "『マクベス』、これにて幕です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "予言は扉を指さしただけでした。開けて、中へ入ったのは、マクベス自身です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "そして一度汚した手は、どんな海の水でも洗い落とせませんでした。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "帰り道、森が動いて見えても、それはきっと、ただの風です。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

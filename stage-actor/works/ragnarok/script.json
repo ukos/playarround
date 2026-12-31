@@ -1,0 +1,641 @@
+{
+ "meta": {
+  "id": "ragnarok",
+  "title": "ラグナロク ―滅びの後の緑―",
+  "original": "『古エッダ』『スノッリのエッダ』ラグナロク（古典）",
+  "adaptation": "moderate",
+  "format": "v3",
+  "minutes": 22,
+  "synopsis": "フィンブルの冬の後、フェンリルとロキが縛めを破り、巨人と死者の船が進む。ヘイムダルが角笛を吹き、神々は最後の会議へ。オーディンは大狼フェンリルに呑まれ、トールは大蛇と相討ちになる。スルトの火が世界を覆う。",
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "生存者リーヴ",
+   "actor": "rei_casual",
+   "costume": "default"
+  },
+  {
+   "role": "オーディン",
+   "actor": "extra_elder",
+   "costume": "default"
+  },
+  {
+   "role": "トール",
+   "actor": "iwao",
+   "costume": "default"
+  },
+  {
+   "role": "ロキ",
+   "actor": "tanurio",
+   "costume": "default"
+  },
+  {
+   "role": "フェンリル",
+   "actor": "kurogane",
+   "costume": "default"
+  },
+  {
+   "role": "ヘイムダル",
+   "actor": "shiro",
+   "costume": "default"
+  },
+  {
+   "role": "スルト",
+   "actor": "homura",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "winter": "bg/fimbulwinter-2048x1152.webp",
+  "break": "bg/bonds-breaking-2048x1152.webp",
+  "bifrost": "bg/bifrost-last-march-2048x1152.webp",
+  "battle": "bg/vigrid-final-battle-2048x1152.webp",
+  "renewal": "bg/green-world-renewal-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "世界の終わりを、北の人々は「ラグナロク」と呼びました。神々の運命、という意味です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "神々は、その日が来ることを知っていました。誰と戦い、誰に倒されるかまで。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "それでも、彼らは持ち場へ向かいます。今夜は、終わりの日と、その翌朝の物語です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "最後まで見ていてください。終わりのあとにも、続きがあります。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "winter",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "winter"
+  },
+  {
+   "op": "nar",
+   "text": "雪の集落。夏が来ないまま、冬が三年続いている。人々は食べ物を奪い合い、兄弟が刃を向け合う。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "三度目の冬。太陽は昇っても白いだけで、何も温めない。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "隣の家の兄弟が、最後の干し肉をめぐって斧を抜いた。父は止めに入って、戻らなかった。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "年寄りたちが言う。フィンブルの冬が来たら、世界の終わりは近いと。"
+  },
+  {
+   "op": "nar",
+   "text": "空で、狼が太陽を呑み込んだ。もう一頭が月をくわえた。星が、ひとつ、またひとつ落ちていく。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "暗い……。昼なのに、夜より暗い。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "森へ逃げよう。世界樹の根元なら、雪も届かないと、祖母が言っていた。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "リーヴスラシルも一緒だ。あの人は眠りが深い。幹の中でなら、冬も届かない。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "bg",
+   "src": "break",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "break"
+  },
+  {
+   "op": "nar",
+   "text": "大地が震え、山が崩れる。縛られていたものが、すべて解き放たれる。"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "ちぎれた……グレイプニルが、ちぎれた！",
+   "eyes": "anger",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "テュールの手と引き換えに結ばれた帯が、何千年もかかって、ようやく緩んだ。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "口が開く。上の顎が空に、下の顎が地に届く。オーディン、約束を覚えているか。",
+   "eyes": "anger"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "show",
+   "actor": "tanurio",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "やあ、待たせたね。岩の上で、蛇の毒をずっと浴びせられてた。おかげで、ずいぶん目が覚めたよ。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "死者の爪で作った船ナグルファルが、霧の海を進んでくる。舵を取るのは、この俺さ。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "バルドルが帰ってこなかった日から、こうなることは決まってた。……いや、もっと前からかな。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "tanurio"
+  },
+  {
+   "op": "bg",
+   "src": "bifrost",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "bifrost"
+  },
+  {
+   "op": "nar",
+   "text": "虹の橋ビフレスト。その端に、見張りの神ヘイムダルが立っている。"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "九つの世界の草が伸びる音まで聞こえる耳が、今日は一つの音しか拾わない。軍勢の足音だ。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "角笛ギャラルホルンを吹く！　神々よ、目を覚ませ！　その日が来た！",
+   "eyes": "anger",
+   "mouth": "open"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "left"
+  },
+  {
+   "op": "nar",
+   "text": "オーディンは泉のほとりで、賢者ミーミルの首に最後の助言を求めた。"
+  },
+  {
+   "op": "nar",
+   "text": "そして、ヴァルハラに集めた戦士たちを率い、黄金の兜をかぶって、馬に乗った。"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "親父、行くのか。狼の口に向かって。"
+  },
+  {
+   "op": "nar",
+   "text": "オーディンは静かにうなずいた。槍グングニルを握る手に、迷いはなかった。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "なら俺は、大蛇ヨルムンガンドをやる。何度も釣り上げそこねた、あの海の蛇を。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "私の相手はロキだ。昔から、あいつとは決着をつける運命だった。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "皆、自分が誰と相討ちになるか、知ってる。知ってて行く。それが、俺たちの持ち場だ。"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "bg",
+   "src": "battle",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "battle"
+  },
+  {
+   "op": "nar",
+   "text": "ヴィーグリーズの野。百ラストの広さの戦場に、神々と巨人と死者と怪物が、ぶつかり合う。"
+  },
+  {
+   "op": "show",
+   "actor": "homura",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "南のムスペルヘイムから来た。炎の剣を持つ、スルトだ。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "虹の橋は、我らの重さで砕けた。もう、誰も帰れぬ。",
+   "eyes": "anger"
+  },
+  {
+   "op": "hide",
+   "actor": "homura"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "right"
+  },
+  {
+   "op": "nar",
+   "text": "オーディンはフェンリルに槍を向けた。大狼は、天と地の間まで口を開いた。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "……あんたは、俺を縛った神々の王だ。でも、テュールの手の温かさは、まだ覚えてる。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "テュールの手は、もうない。残るのは、わしだけだ。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "……分かっている。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "来るがよい。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "それでも、予言は予言だ！",
+   "eyes": "anger",
+   "mouth": "open"
+  },
+  {
+   "op": "nar",
+   "text": "狼の口が閉じた。オーディンの姿は、そこになかった。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "……呑んだ。神々の王を、呑んだ。"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "蛇め、毒を吐け。……この槌で、頭を砕いてやる！"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "砕けた！　勝った……！",
+   "eyes": "anger",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "……九歩。毒の霧の中を、九歩だけ歩けた。それで、十分だ。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "tanurio",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "ヘイムダル。白い神。お前の耳は、俺の嘘もぜんぶ聞いてたんだろう。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "聞いていた。だから、最後まで、お前を見張るのが私の仕事だった。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "仕事熱心だな。……じゃあ、一緒に終わろうか。",
+   "eyes": "closed"
+  },
+  {
+   "op": "nar",
+   "text": "二人は互いに剣を受け、同時に倒れた。"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "hide",
+   "actor": "tanurio"
+  },
+  {
+   "op": "show",
+   "actor": "homura",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "残るは炎のみ。世界樹よ、燃えよ！　九つの世界よ、灰になれ！",
+   "eyes": "anger",
+   "mouth": "open"
+  },
+  {
+   "op": "nar",
+   "text": "スルトの火が大地を覆い、海が煮え立ち、すべてが沈んだ。"
+  },
+  {
+   "op": "hide",
+   "actor": "homura"
+  },
+  {
+   "op": "bg",
+   "src": "renewal",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "renewal"
+  },
+  {
+   "op": "nar",
+   "text": "長い静けさのあと。海の中から、緑の大地がゆっくりと浮かび上がってきた。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "……生きてる。世界樹の幹の中で、朝露を飲んで、ずっと眠っていた。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "nar",
+   "text": "隣では、もうひとりが、眠る前のままの姿勢で眠っていた。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "リーヴスラシル、起きて。外が、明るい。"
+  },
+  {
+   "op": "nar",
+   "text": "幹の向こうで、衣の擦れる音がした。続いて、小さく、欠伸のような息。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "……起きた？　聞こえたら、返事をして。"
+  },
+  {
+   "op": "nar",
+   "text": "向こう側から、幹を二度、とん、とんと叩く音が返ってきた。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "よかった。……二人とも、生きてる。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "新しい太陽。前の太陽が呑み込まれる前に産んだ、娘の太陽だって、木の声が言ってた。"
+  },
+  {
+   "op": "nar",
+   "text": "種をまいていないのに、畑に麦が実っていた。草の中に、古い金の駒が転がっていた。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "金の駒……神々が昔、遊んでいたもの？"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "リーヴは、金の駒を拾って持ち帰る",
+     "jump": "m_take"
+    },
+    {
+     "text": "リーヴは、金の駒を草の中に残しておく",
+     "jump": "m_leave"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "m_take"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "拾っておこう。いつか、これで遊ぶ子どもたちに、昔の話をしてあげられるように。"
+  },
+  {
+   "op": "jump",
+   "to": "m_end"
+  },
+  {
+   "op": "label",
+   "id": "m_leave"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "ここに置いておこう。持ち主が、帰ってくるかもしれないから。"
+  },
+  {
+   "op": "label",
+   "id": "m_end"
+  },
+  {
+   "op": "nar",
+   "text": "冥界から、光の神バルドルと、弟ホズが、手をつないで戻ってきた。生き残った若い神々も集まってきた。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "終わったんじゃない。終わりのあとで、始まったんだ。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "冬が三年続いた世界で、兄弟が斧を向け合った。今度は、麦を分け合って暮らそう。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "『ラグナロク』、これにて幕です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "神々は、負けると知っていて戦場へ行きました。それが自分の持ち場だったからです。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "そして炎のあと、海から緑の大地が現れ、二人の人間が、新しい朝を迎えました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "終わりの話には、たいてい、始まりの話がくっついています。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

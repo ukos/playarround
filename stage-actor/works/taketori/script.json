@@ -1,0 +1,1006 @@
+{
+ "meta": {
+  "id": "taketori",
+  "title": "竹取物語 ―月へ帰る日―",
+  "original": "『竹取物語』（作者未詳・著作権消滅）",
+  "adaptation": "moderate",
+  "format": "v3",
+  "minutes": 17,
+  "synopsis": "竹から生まれたかぐや姫は、五人の貴公子の求婚を難題で退け、帝の心も動かす。だが八月十五夜、月から迎えが来る。姫を「選ぶ人」として描いた竹取物語。観客は、別れのときに姫が何を残すかを選ぶ。",
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "かぐや姫",
+   "actor": "yui_origin",
+   "costume": "default"
+  },
+  {
+   "role": "竹取の翁",
+   "actor": "extra_elder",
+   "costume": "default"
+  },
+  {
+   "role": "嫗",
+   "actor": "extra_elf",
+   "costume": "default"
+  },
+  {
+   "role": "帝",
+   "actor": "rei_kimono",
+   "costume": "default"
+  },
+  {
+   "role": "月の使者",
+   "actor": "extra_wizard",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "bamboo": "bg/bamboo-2048x1152.webp",
+  "home": "bg/home-2048x1152.webp",
+  "suitors": "bg/suitors-2048x1152.webp",
+  "palace": "bg/palace-2048x1152.webp",
+  "farewell": "bg/farewell-2048x1152.webp",
+  "moonroad": "bg/moonroad-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "今は昔、竹取の翁という者がいました。……日本でいちばん古い物語の、書き出しです。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "竹の中から生まれた姫が、たくさんの求婚者を断り、帝の心も動かして、最後は月へ帰っていきます。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "誰もが知っているお話を、今夜は、姫が「選ぶ人」として生きた物語として演じます。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "八月十五夜の月が昇るまで、どうぞごゆっくり。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "bamboo",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "bamboo"
+  },
+  {
+   "op": "nar",
+   "text": "夕暮れの竹林。一本の竹だけが、根元から、ぼうっと光っている。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "野山に分け入って竹を取り、籠や笊を作って暮らしてきた。もう七十を過ぎた。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "……この竹だけ、内側から、朝のように光っておる。"
+  },
+  {
+   "op": "nar",
+   "text": "翁が竹を切ると、中に、三寸ほどの小さな女の子が座っていた。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "毎朝、毎晩、見ている竹の中におられた。わしの子になる人に違いない。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "手のひらに乗るほどの小ささ。籠に入れて、ばあさんのところへ連れて帰ろう。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "竹よ、ありがとう。長年お前を切ってきたが、こんな贈り物をもらうとは思わなかった。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "ばあさんは、子を持てなかったことを、ずっと寂しがっておった。驚いて、腰を抜かすぞ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "急いで帰ろう。日が落ちる前に。……いや、この子がいれば、夜道も明るいか。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "bg",
+   "src": "home",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "home"
+  },
+  {
+   "op": "nar",
+   "text": "翁と嫗の家。小さかった子は、三月ほどで、輝くように美しい娘に育った。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elf",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "yui_origin",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elf",
+   "text": "不思議な子。抱いていると、家の中まで明るくなる。名前をつけましょう。"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "なよ竹のかぐや姫。……きれいな名前。気に入りました。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elf",
+   "text": "お前が来てから、竹を切るたびに、節の間から黄金が出てくるの。おかげで、家も大きくなった。"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "私は月の名を知らない。でも、この手の温かさは知っています。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "拾ったのではない。家族として迎えたのだ。お前は、わしらの娘だ。"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "では私も、与えられた名を、自分のものとして生きます。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elf",
+   "text": "名付けの祝いに、近所の人を呼びましょう。三日三晩、歌って、踊って。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "黄金のおかげで、ご馳走も用意できる。竹に感謝せねばな。"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "お父さまとお母さまが笑っていると、私の胸の中まで明るくなります。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elf",
+   "text": "お前が笑うと、家の中の暗い所が、ひとつもなくなるのよ。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elf"
+  },
+  {
+   "op": "hide",
+   "actor": "yui_origin"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "show",
+   "actor": "yui_origin",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elf",
+   "pos": "right"
+  },
+  {
+   "op": "nar",
+   "text": "姫の美しさは都じゅうの噂になり、夜ごと、男たちが垣根の隙間から家をのぞきに来た。"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "都から届く文は増えるのに、私の心を尋ねる文は、一通もありません。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elf",
+   "text": "美しさを褒める声ほど、お前の沈黙を見落としてしまうね。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "姫や。人は、いつか誰かと連れ添うもの。五人の貴い方々が、どうしてもと言っておられる。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "誰の宝になるかではなく、お前が何を望むかを、話しておくれ。"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "私は、選ばれる品ではなく、選ぶ人でいたいのです。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "五人とも、毎晩、垣根の外で笛を吹いたり、歌を詠んだりして、帰ろうとせんのだ。"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "私の顔も、声も、ほとんど知らないのに。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elf",
+   "text": "噂というのは、本人より先に、大きくなって歩き回るものだからね。"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "では、五人の方々に、それぞれ一つずつ、見たいものを持ってきていただきましょう。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "見たいもの？",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "本当に私を思ってくださるなら、どれほど遠くても、探しに行ってくださるはず。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui_origin"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elf"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "bg",
+   "src": "suitors",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "suitors"
+  },
+  {
+   "op": "nar",
+   "text": "五人の貴公子に、五つの難題が出された。"
+  },
+  {
+   "op": "show",
+   "actor": "yui_origin",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "石作皇子には、天竺にある仏の石の鉢。車持皇子には、蓬莱の山の、根が銀、茎が金、実が真珠の枝。"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "右大臣には、火にくべても燃えない、火鼠の皮衣。大納言には、龍の首の五色の玉。"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "中納言には、燕が産む子安貝。"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "難題は意地悪ではありません。欲望が、真実を装うかどうかを見る鏡です。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui_origin"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "left"
+  },
+  {
+   "op": "nar",
+   "text": "石作皇子は、山寺の古い煤けた鉢を持ってきた。光るはずの鉢は、少しも光らなかった。"
+  },
+  {
+   "op": "nar",
+   "text": "車持皇子は、職人に作らせた偽の玉の枝を持ってきた。そこへ、代金を払ってもらえない職人たちが訴えに来た。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "偽物の宝は、持ち主の言葉まで軽くする。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "nar",
+   "text": "右大臣の皮衣は、火にくべるとめらめらと燃えた。大納言は嵐の海で死にかけ、中納言は燕の巣から落ちて腰を打った。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "五人が五人とも、宝を手に入れられなかった。……姫は、それで、ほっとしておるようだった。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "show",
+   "actor": "yui_origin",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "姫や。五人とも、ずいぶん無理をなさった。中納言さまは、腰を痛めて寝込んでおられるそうだ。"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "お気の毒です。私の言葉が、あの方々を危ない目に遭わせてしまいました。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "でも、偽物を本物と言い張る方と、一生を共にはできません。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "分かっておる。わしも、偽の玉の枝に、危うくだまされるところだった。"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "お父さまは、人がよすぎるのです。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "そう言われると、返す言葉もない。"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "中納言さまのお見舞いに、歌を送りましょう。お腰の痛みが、早く治りますようにと。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "断った相手に、歌を？"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "断ったのは、結婚です。その方の命まで、軽く思ったわけではありません。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "……姫は、わしより、よほど大人だ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "hide",
+   "actor": "yui_origin"
+  },
+  {
+   "op": "bg",
+   "src": "palace",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "palace"
+  },
+  {
+   "op": "nar",
+   "text": "帝の庭。噂を聞いた帝が、狩りにかこつけて、姫の家を訪れた。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "yui_origin",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "帝であっても、命令で心を得ることはできぬ。それは、分かっているつもりだ。"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "それならば、なぜ、宮仕えをせよと何度もお使いを。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "一度だけ、自分の目で、あなたに会いたかった。"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "会わずに退けることもできました。それでも来たのは、別れを嘘にしたくないからです。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "私は地位を置いて、一人の人として、あなたの答えを聞こう。"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "心は地上に育ちました。でも、この身体は、月の迎えを拒めないのです。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "月……？",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "私がこの家に来たのは、月の都で、罪を犯したからだと聞かされています。"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "どんな罪だったのか、覚えていません。ただ、つぐないの年月が、もうすぐ終わるのです。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "罪のつぐないが、この家の、こんなに温かい暮らしだったとは。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "ならば引き留めず、あなたが残した言葉を守ろう。文を交わすことだけは、許してほしい。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "はい。文なら、喜んで。",
+   "eyes": "joy"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "hide",
+   "actor": "yui_origin"
+  },
+  {
+   "op": "show",
+   "actor": "yui_origin",
+   "pos": "center"
+  },
+  {
+   "op": "nar",
+   "text": "それから三年。帝と姫は、季節ごとに文を交わした。桜の枝に結んだ文、紅葉を添えた文。"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "帝のお文には、いつも、その日の空の色が書いてある。命令の言葉は、一つもない。"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "地上の人の心の温かさを知るほど、月へ帰る日が、つらくなる。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "春の文には、宮中の梅が咲いた、と。秋の文には、夜通し虫の声を聞いていた、と。"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "私も、竹林の雪の音のことを書いた。帝は、その音を聞いてみたいと、返してくださった。",
+   "eyes": "joy"
+  },
+  {
+   "op": "hide",
+   "actor": "yui_origin"
+  },
+  {
+   "op": "bg",
+   "src": "farewell",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "farewell"
+  },
+  {
+   "op": "nar",
+   "text": "八月十五夜が近づく。姫は毎晩、月を見ては泣いている。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "yui_origin",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elf",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "姫や、どうして月を見て泣くのだ。"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "私は、月の都の者なのです。この十五日に、迎えが来ます。",
+   "eyes": "crying"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elf",
+   "text": "そんな……。ここがお前の家でしょう。",
+   "eyes": "crying"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "迎えが近づくほど、地上の匂いが、鮮やかになります。お二人の着物の匂い、竹の匂い、雨の匂い。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "帝に申し上げて、兵を出していただく。屋根にも塀にも、弓を持った者を並べて、迎えを追い返してやる。"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "お父さま、それは無理です。月の人々の前では、どんな弓も、引けなくなります。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "無理でも、やる。娘を連れて行かれるのを、黙って見ている親がいるものか。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elf",
+   "text": "わたしは、姫を抱いて、蔵の奥に隠れる。戸を閉めて、鍵を三つかけて。"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "……その気持ちだけで、十分です。",
+   "eyes": "crying"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "……親は子の道を塞ぐために育てたのではない。だが、寂しい。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elf",
+   "text": "泣くことは、引き留めることじゃないよ。愛した証だ。"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "月の都は、老いることも、悩むこともない所。でも、そこには、お母さまの手の荒れもない。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elf",
+   "text": "こんな荒れた手が、懐かしいなんて。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "洗い物の水で荒れた手です。私を育ててくれた手です。"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "私は忘れません。忘れないことまで奪う衣なら、着ません。"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "姫は、地上の思い出を手紙に書き残す",
+     "jump": "m_letter"
+    },
+    {
+     "text": "姫は、形見だけを静かに置いていく",
+     "jump": "m_keep"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "m_letter"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "筆と紙を。お父さま、お母さま、帝。それぞれに、言葉を残していきます。"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "書いているうちは、まだ、ここにいられる気がするから。"
+  },
+  {
+   "op": "set",
+   "flag": "f_letter"
+  },
+  {
+   "op": "jump",
+   "to": "m_moon"
+  },
+  {
+   "op": "label",
+   "id": "m_keep"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "言葉にすると、別れが本当になってしまう。形見の着物と、帝への不死の薬だけを、置いていきます。"
+  },
+  {
+   "op": "label",
+   "id": "m_moon"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "hide",
+   "actor": "yui_origin"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elf"
+  },
+  {
+   "op": "bg",
+   "src": "moonroad",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "moonroad"
+  },
+  {
+   "op": "nar",
+   "text": "十五夜の真夜中。空が昼より明るくなり、雲に乗った天人たちが、静かに降りてきた。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_wizard",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "yui_origin",
+   "pos": "right"
+  },
+  {
+   "op": "nar",
+   "text": "屋根の上の兵たちは、弓を引こうとしたが、手に力が入らず、ただ空を見上げるばかりだった。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "かぐや姫。地上での罪のつぐないの時は、終わりました。月へ帰りましょう。"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "罪……。私が月で何をしたのか、もう覚えていません。覚えているのは、この家のことばかり。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "汚れた地上に長くいると、そうなるのです。急ぎましょう。"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "汚れた、とおっしゃいますか。この家の人たちの涙を、汚れと。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "涙など、すぐに乾きます。月の都では、誰も泣きません。"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "泣かない都と、泣いてくれる人のいる家。……私は、どちらに育てられたか、忘れません。"
+  },
+  {
+   "op": "nar",
+   "text": "蔵の鍵は、ひとりでに外れ、扉が開いた。翁と嫗は、ただ泣いて姫の袖にすがった。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "この天の羽衣を着れば、地上の悲しみは、すべて消えます。"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "少しだけ、待ってください。",
+   "eyes": "anger"
+  },
+  {
+   "op": "if",
+   "flag": "f_letter",
+   "to": "m_write"
+  },
+  {
+   "op": "jump",
+   "to": "m_robe"
+  },
+  {
+   "op": "label",
+   "id": "m_write"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "帝への文と、不死の薬を。父母への言葉も、ここに置いていきます。"
+  },
+  {
+   "op": "label",
+   "id": "m_robe"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "悲しみだけ消せば、愛した記憶も、形を失います。"
+  },
+  {
+   "op": "if",
+   "flag": "f_letter",
+   "to": "proof_letter"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "置いていく着物も、この家で流した涙も、私が私だった証です。"
+  },
+  {
+   "op": "jump",
+   "to": "proof_go"
+  },
+  {
+   "op": "label",
+   "id": "proof_letter"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "帝への手紙も、父母への言葉も、私が私だった証です。"
+  },
+  {
+   "op": "label",
+   "id": "proof_go"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "帰る場所が一つでも、心の故郷は、一つとは限りません。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "nar",
+   "text": "羽衣が肩にかかると、姫の顔から、すっと悲しみが消えた。姫は振り返らずに、月へ昇っていった。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_wizard"
+  },
+  {
+   "op": "hide",
+   "actor": "yui_origin"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "あなたのいない世で、不死の薬など何になろう。"
+  },
+  {
+   "op": "if",
+   "flag": "f_letter",
+   "to": "burn_letter"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "姫の残した薬は、天にいちばん近い山で焼かせた。煙は、今も雲の中へ昇っている。"
+  },
+  {
+   "op": "jump",
+   "to": "burn_go"
+  },
+  {
+   "op": "label",
+   "id": "burn_letter"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "天にいちばん近い山の頂で、手紙と薬を焼かせた。その煙は、今も雲の中へ立ちのぼっている。"
+  },
+  {
+   "op": "label",
+   "id": "burn_go"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "人々は、その山を「ふじの山」と呼ぶようになった。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "兵たちを、たくさん連れて登らせたから、士に富む山。不死の薬を焼いたから、不死の山。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "どちらの名で呼ばれても、煙は、月へ届いているだろうか。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "『竹取物語』、これにて幕です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "かぐや姫は、五人の宝も、帝の位も選びませんでした。最後まで、自分で選ぶ人でいたのです。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "そして別れのとき、まわりの人たちも、引き留めずに見送りました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "今夜の月がきれいだったら、誰かの言葉を、ひとつ思い出してください。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

@@ -1,0 +1,678 @@
+{
+ "meta": {
+  "id": "perseus-medusa",
+  "title": "ペルセウスとメドゥーサ ―鏡の盾―",
+  "original": "ギリシャ神話「ペルセウス」（古典）",
+  "adaptation": "moderate",
+  "format": "v3",
+  "minutes": 19,
+  "synopsis": "母ダナエを守るため、ペルセウスはメドゥーサの首を求める無謀な旅へ出る。神々の盾、剣、兜、翼の履物を得て、グライアイから道を聞き、眠るゴルゴンへ鏡像で近づく。帰路でアンドロメダを救う。",
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "アンドロメダ／ダナエ",
+   "actor": "rei_casual",
+   "costume": "default"
+  },
+  {
+   "role": "ペルセウス",
+   "actor": "yui",
+   "costume": "default"
+  },
+  {
+   "role": "メドゥーサ",
+   "actor": "mizuchi",
+   "costume": "default"
+  },
+  {
+   "role": "ポリュデクテス王",
+   "actor": "iwao",
+   "costume": "default"
+  },
+  {
+   "role": "ヘルメス",
+   "actor": "sasuke",
+   "costume": "default"
+  },
+  {
+   "role": "グライアイ",
+   "actor": "extra_elder",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "seriphos": "bg/seriphos-court-2048x1152.webp",
+  "gray": "bg/graeae-cave-2048x1152.webp",
+  "gorgon": "bg/gorgon-island-2048x1152.webp",
+  "cliff": "bg/andromeda-cliff-2048x1152.webp",
+  "return": "bg/seriphos-return-hall-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "目を合わせただけで石になる。そんな怪物の首を、取ってこいと言われたら、どうしますか。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "ギリシャ神話の英雄ペルセウスは、母を守るために、その無茶な約束をしてしまいました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "武器は、神々から借りた盾と剣と、空飛ぶサンダル。そして、決して見ないという知恵。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "鏡に映る世界を、一緒にのぞいてみてください。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "seriphos",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "seriphos"
+  },
+  {
+   "op": "nar",
+   "text": "海辺の島セリポスの王宮。王ポリュデクテスが、宴を開いている。"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "皆の者、わしは近く妃を迎える。祝いの品として、各自、馬を一頭ずつ持ってまいれ。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "王さま、私の家には馬がございません。漁師の家で育ちましたので。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "ほう、ペルセウス。母のダナエを毎日わしから守っておる、立派な息子ではないか。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "馬がないなら、何を持ってくる。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "何でも持ってきます。馬でも、獅子でも……メドゥーサの首でも。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "聞いたか、皆の者！　メドゥーサの首だそうだ！　楽しみに待っておるぞ。",
+   "eyes": "joy",
+   "mouth": "open"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "ペルセウス、なんてことを。メドゥーサを見た者は、皆、石になるのよ。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "王は、私を島から追い出したかったんです。母さんを妃にするために。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "だから行きます。帰ってくるまで、王に何をされても、待っていて。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "帰ってこなかったら、私はどうすればいいの。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "帰ってきます。そうでなければ、母さんがひとりになってしまう。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "nar",
+   "text": "海辺でペルセウスがうずくまっていると、羽のついた帽子の若者が、空から降りてきた。"
+  },
+  {
+   "op": "show",
+   "actor": "sasuke",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "やあ、困った顔の英雄くん。神々の使い走り、ヘルメスだよ。",
+   "eyes": "fun"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "神さま……？",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "アテナからの預かり物。鏡のように磨いた青銅の盾。それから、僕の曲がった剣。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "ゴルゴンの首は硬いからね。普通の刃じゃ、通らない。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "どこへ行けば、メドゥーサがいるのですか。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "それを知っているのは、グライアイの三姉妹だけ。目と歯を一つずつ、三人で使い回してるお婆さんたちさ。"
+  },
+  {
+   "op": "hide",
+   "actor": "sasuke"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "bg",
+   "src": "gray",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "gray"
+  },
+  {
+   "op": "nar",
+   "text": "灰色の洞窟。三人の老女が、一つしかない目玉を、手から手へ渡している。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "left"
+  },
+  {
+   "op": "nar",
+   "text": "一人目の老女が、目玉を額に当ててあたりを見回し、二人目へ渡そうと手を伸ばした。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……今だ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "nar",
+   "text": "渡される一瞬、ペルセウスは目玉を横から受け取った。三人は、真っ暗の中で慌てふためいた。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "驚かせてすみません。目は、すぐにお返しします。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "ただ、教えてほしいのです。北の妖精たちの住む場所を。ゴルゴンの島への道を。"
+  },
+  {
+   "op": "nar",
+   "text": "老女たちは口々に文句を言いながら、やがて、北の妖精の住む谷の道を教えた。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "ありがとうございます。目はここに。……ちゃんと、三人で順番に使ってくださいね。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "nar",
+   "text": "北の谷の妖精たちは、ペルセウスに三つの品を貸してくれた。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "翼のついたサンダル。被れば姿が消える、冥王の兜。首を入れても破れない、銀の袋。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "神々も妖精も、私の無茶を、少しずつ支えてくれる。",
+   "eyes": "joy"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "bg",
+   "src": "gorgon",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "gorgon"
+  },
+  {
+   "op": "nar",
+   "text": "月夜の島。人の形、獣の形、たくさんの石像が、驚いた顔のまま並んでいる。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "これが皆、メドゥーサを見てしまった者たち。槍を構えたまま、石になっている。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "盾を前に。目は、盾の中だけを見る。"
+  },
+  {
+   "op": "nar",
+   "text": "磨かれた盾の表に、岩の上で眠るゴルゴン三姉妹が映った。真ん中の一人だけ、髪が蛇だ。"
+  },
+  {
+   "op": "show",
+   "actor": "mizuchi",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "mizuchi",
+   "text": "……風が、生き物の匂いを運んでくる。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "目を覚ました？　……いや、まだ寝言だ。"
+  },
+  {
+   "op": "say",
+   "actor": "mizuchi",
+   "text": "昔は、髪を自慢にしていたのに。神殿で、女神の怒りを買って、この姿にされた。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "mizuchi",
+   "text": "誰も、私を見ない。見たら石になるから。誰も、私の話を聞かない。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "盾の中の顔は、怪物というより、ひどく疲れた人の顔に見える。",
+   "eyes": "closed"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "ペルセウスは、兜をかぶって姿を消してから近づく",
+     "jump": "m_hide"
+    },
+    {
+     "text": "ペルセウスは、翼のサンダルで真上から近づく",
+     "jump": "m_above"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "m_hide"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "冥王の兜を。……これで、蛇の目にも私は見えない。"
+  },
+  {
+   "op": "jump",
+   "to": "m_cut"
+  },
+  {
+   "op": "label",
+   "id": "m_above"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "地面を歩けば、蛇が足音に気づく。上から行く。"
+  },
+  {
+   "op": "label",
+   "id": "m_cut"
+  },
+  {
+   "op": "nar",
+   "text": "盾に映る像だけを頼りに、曲がった剣がひと振り、空を切った。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……袋に。目を閉じたまま、袋の口を閉じる。"
+  },
+  {
+   "op": "nar",
+   "text": "姉たちが目を覚まし、叫び声を上げて飛び立った。ペルセウスは冥王の兜をかぶって姿を消し、夜空へ逃れた。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "mizuchi"
+  },
+  {
+   "op": "bg",
+   "src": "cliff",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "cliff"
+  },
+  {
+   "op": "nar",
+   "text": "海の断崖。若い娘が、岩に鎖でつながれている。沖の海面が、大きく盛り上がった。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "母が、海の妖精より私のほうが美しいと自慢したせいで。海神が怒って、国を海獣に襲わせた。",
+   "eyes": "crying"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "私を差し出せば、国は助かると。だから、ここで待っている。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "鎖を……。待っていてください。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "空から、人が？",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "名前を聞いても、いいですか。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "アンドロメダ。……あなたは、早く逃げて。あれが来る。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "逃げません。袋の中に、海獣より怖いものを持っています。でも、使わずに済むなら、剣で。"
+  },
+  {
+   "op": "nar",
+   "text": "ペルセウスは空から舞い降り、海獣の背に剣を突き立てた。波が赤く染まり、怪物は沈んだ。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "鎖を外します。もう、誰かの自慢の代わりに死ななくていい。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "ありがとう。……あなたは、どこへ帰るの。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "島に、待たせている人がいます。母です。一緒に、来てくれますか。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "bg",
+   "src": "return",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "return"
+  },
+  {
+   "op": "nar",
+   "text": "セリポスの王宮。王は、ダナエを無理やり妃にしようとしていた。そこへ、扉が開いた。"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "ほう、ペルセウス。生きて帰ったか。で、メドゥーサの首は。まさか、手ぶらではあるまいな。",
+   "eyes": "fun"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "約束の品を持ってきました。母さん、目を閉じて。皆さんも、目を閉じてください。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "何を言う。見せてみよ。どうせ、ただの袋だろう。",
+   "eyes": "anger"
+  },
+  {
+   "op": "nar",
+   "text": "ペルセウスは目を閉じたまま袋を開け、首を高く掲げた。王と、その取り巻きたちは、そのまま石になった。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "見ろと言ったのは、あなたです。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "nar",
+   "text": "島の家の戸が開き、母ダナエが駆け出してきた。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "ペルセウス……。終わったの？"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "終わりました。もう、誰も母さんを脅さない。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "首は、女神アテナに返します。この力は、人が持ち歩いていいものじゃない。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "帰ってきてくれた。約束どおり。",
+   "eyes": "joy"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "『ペルセウスとメドゥーサ』、これにて幕です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "見れば石になる相手に、英雄は盾に映る姿だけを見て近づきました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "まっすぐ見ないことで、救える命がある。神話はときどき、そんなことを教えてくれます。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "それから、どんなに強い力も、使い終わったら返す。ペルセウスのいちばんの知恵かもしれません。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

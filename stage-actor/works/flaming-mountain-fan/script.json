@@ -1,0 +1,926 @@
+{
+ "meta": {
+  "id": "flaming-mountain-fan",
+  "title": "西遊記・火焔山 芭蕉扇 ―炎を渡る三つの風―",
+  "original": "『西遊記』火焔山・芭蕉扇（古典・著作権消滅）",
+  "adaptation": "free",
+  "format": "v3",
+  "minutes": 21,
+  "synopsis": "火焔山に阻まれた悟空は鉄扇公主へ扇を借りに行くが、紅孩児の件で拒まれる。腹中へ入る策、偽扇、牛魔王との化け比べを経て本物を得る。三度扇ぎ、炎を消して雨を呼ぶ。",
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "鉄扇公主",
+   "actor": "rei_rider_red",
+   "costume": "default"
+  },
+  {
+   "role": "孫悟空",
+   "actor": "sasuke",
+   "costume": "default"
+  },
+  {
+   "role": "猪八戒",
+   "actor": "gou",
+   "costume": "default"
+  },
+  {
+   "role": "三蔵法師",
+   "actor": "yui",
+   "costume": "default"
+  },
+  {
+   "role": "牛魔王",
+   "actor": "iwao",
+   "costume": "default"
+  },
+  {
+   "role": "村長",
+   "actor": "extra_elder",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "flame": "bg/flaming-mountain-2048x1152.webp",
+  "village": "bg/drought-village-2048x1152.webp",
+  "cave": "bg/iron-fan-cave-2048x1152.webp",
+  "battle": "bg/bull-king-battle-2048x1152.webp",
+  "rain": "bg/mountain-rain-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "熱いお茶はお持ちですか？　今夜の舞台は、たぶん客席までちょっと暑くなります。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "『西遊記』より、火焔山の段。天竺へ向かう三蔵法師の一行の前に、燃える山が立ちはだかります。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "炎を消せるのは、鉄扇公主が持つ芭蕉扇だけ。ところがこの扇、なかなか貸してもらえません。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "借りに行くこと三度。悟空の知恵と、ちょっとの失敗をお楽しみください。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "village",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "village"
+  },
+  {
+   "op": "nar",
+   "text": "秋なのに汗が止まらない村。井戸は干上がり、畑の土はひび割れている。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "この暑さは何事でしょう。もう秋の半ばだというのに。"
+  },
+  {
+   "op": "nar",
+   "text": "村長は西の空を指さした。赤い光が、雲の底を焼いている。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "西に、山が燃えている……。あれを越えなければ、天竺へは行けない。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "show",
+   "actor": "gou",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "お師匠さま、あれは無理です。豚の丸焼きになるのは、宴会の皿の上だけで十分です。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "nar",
+   "text": "村長は、炎を消すには翠雲山の鉄扇公主から芭蕉扇を借りるほかない、と語った。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "扇で山火事を？　そんなことが。"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "ひと扇ぎで火が消え、ふた扇ぎで風が起き、み扇ぎで雨が降る。……と村の噂です。",
+   "eyes": "fun"
+  },
+  {
+   "op": "hide",
+   "actor": "gou"
+  },
+  {
+   "op": "show",
+   "actor": "sasuke",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "話は聞いたぜ、お師匠さま！　扇なら、ひとっ飛びで借りてくる。",
+   "eyes": "joy",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "悟空、ていねいにお願いするのですよ。乱暴は、いけません。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "分かってるって。礼儀正しく、ちょっとだけ急いで。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "hide",
+   "actor": "sasuke"
+  },
+  {
+   "op": "bg",
+   "src": "cave",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "cave"
+  },
+  {
+   "op": "nar",
+   "text": "翠雲山の芭蕉洞。扉の前で、悟空が大きな声で名乗った。"
+  },
+  {
+   "op": "show",
+   "actor": "sasuke",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "鉄扇公主どの！　孫悟空と申す者。芭蕉扇を、ちょっとお借りしたい！"
+  },
+  {
+   "op": "show",
+   "actor": "rei_rider_red",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider_red",
+   "text": "孫悟空……その名を、よくも私の前で口にできたわね。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "え？　どこかでお会いしましたっけ。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider_red",
+   "text": "私の息子、紅孩児を、観音のもとへ連れ去ったのはあなたでしょう。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider_red",
+   "text": "あの子は今、菩薩の弟子として修行の身。母の顔を見ることもできない。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "そ、それは……あいつがお師匠さまを食おうとしたからで……。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider_red",
+   "text": "理由など聞きたくない！　扇が欲しいなら、私の剣を受けてからにしなさい！",
+   "eyes": "anger",
+   "mouth": "open"
+  },
+  {
+   "op": "nar",
+   "text": "公主は剣で何度も斬りつけた。悟空は頭で受けて平然としていた。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider_red",
+   "text": "斬っても斬っても、石頭め……。ならば、これで飛んでいけ！"
+  },
+  {
+   "op": "nar",
+   "text": "公主が芭蕉扇をひと振りすると、悟空の体は紙くずのように五万里の彼方へ吹き飛ばされた。"
+  },
+  {
+   "op": "hide",
+   "actor": "sasuke"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_rider_red"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "sasuke",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "……どこだ、ここ。小須弥山？　一晩中飛ばされてたのか。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "こりゃ扇じゃなくて、台風だ。……だが、風に負けない玉を、ここの菩薩が持っていたはず。",
+   "eyes": "fun"
+  },
+  {
+   "op": "nar",
+   "text": "悟空は霊吉菩薩から、風を止める定風丹をもらい、再び芭蕉洞へ戻った。"
+  },
+  {
+   "op": "hide",
+   "actor": "sasuke"
+  },
+  {
+   "op": "bg",
+   "src": "cave",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "cave"
+  },
+  {
+   "op": "show",
+   "actor": "rei_rider_red",
+   "pos": "right"
+  },
+  {
+   "op": "show",
+   "actor": "sasuke",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider_red",
+   "text": "戻ってきた？　五万里も飛ばしたのに。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "今度は飛ばないぜ。何度扇いでも、どっしりだ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider_red",
+   "text": "……なら、扉を閉めて、相手をしないだけ。",
+   "eyes": "anger"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_rider_red"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "籠城か。……よし、別の入り口から入らせてもらおう。",
+   "eyes": "closed"
+  },
+  {
+   "op": "nar",
+   "text": "悟空は小さな羽虫に化け、公主が飲もうとしたお茶の泡の中に潜りこんだ。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_rider_red",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider_red",
+   "text": "喉が渇いた。お茶を……。……あら、何か入った？"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_rider_red"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "お腹の中から失礼。孫悟空でございます。",
+   "eyes": "fun"
+  },
+  {
+   "op": "show",
+   "actor": "rei_rider_red",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider_red",
+   "text": "いたっ、いたたた！　何、お腹の中で暴れているの！",
+   "eyes": "surprise",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "扇を貸してくれたら、すぐ出ていく。足踏み一回でも、結構痛いでしょう？"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider_red",
+   "text": "貸す、貸すから！　出てきて！",
+   "eyes": "crying"
+  },
+  {
+   "op": "hide",
+   "actor": "sasuke"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_rider_red"
+  },
+  {
+   "op": "show",
+   "actor": "sasuke",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "rei_rider_red",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider_red",
+   "text": "……持っていきなさい。これが芭蕉扇よ。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "ありがとう。これで、村も助かる。",
+   "eyes": "joy"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_rider_red"
+  },
+  {
+   "op": "nar",
+   "text": "悟空は意気揚々と火焔山へ向かい、扇で山をあおいだ。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "……あれ？　火が、大きくなった！　あちちち、毛が焦げる！",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "偽物だ！　あのおばさん、偽の扇をよこしやがった！",
+   "eyes": "anger"
+  },
+  {
+   "op": "hide",
+   "actor": "sasuke"
+  },
+  {
+   "op": "bg",
+   "src": "battle",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "battle"
+  },
+  {
+   "op": "nar",
+   "text": "岩原。悟空が三度目の策を練っていると、大きな角の男が現れた。"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "我が妻を腹の中から脅したのは貴様か。牛魔王が相手になってやろう。",
+   "eyes": "anger"
+  },
+  {
+   "op": "show",
+   "actor": "sasuke",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "おお、昔の義兄弟じゃないか。久しぶり。扇を貸してくれよ。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "息子を奪われ、妻を傷つけられ、今さら兄弟面とは。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "……だよなあ。じゃあ、ちょっと失礼して。",
+   "eyes": "closed"
+  },
+  {
+   "op": "nar",
+   "text": "悟空は牛魔王の姿に化け、芭蕉洞へ先回りした。"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "bg",
+   "src": "cave",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "cave"
+  },
+  {
+   "op": "show",
+   "actor": "rei_rider_red",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider_red",
+   "text": "あなた、お帰りなさい。悟空は追い払えた？",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "うむ、ばっちりだ。ところで、本物の扇はちゃんとしまってあるかね。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider_red",
+   "text": "ええ、口の中に。こうして小さくして、隠してあるの。ほら。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "さすがだ。どれ、ちょっと見せてごらん。",
+   "eyes": "fun"
+  },
+  {
+   "op": "nar",
+   "text": "扇を受け取った瞬間、悟空は元の姿に戻り、洞を飛び出した。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider_red",
+   "text": "だましたわね！",
+   "eyes": "anger",
+   "mouth": "open"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_rider_red"
+  },
+  {
+   "op": "bg",
+   "src": "battle",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "battle"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "待て、悟空！　今度は俺が化けてやる。"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "nar",
+   "text": "牛魔王は、八戒の姿に化けて戻ってきた。"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "兄貴、その扇は俺が持つ。お師匠さまの言いつけだ。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "おう、八戒。頼んだぜ。"
+  },
+  {
+   "op": "nar",
+   "text": "悟空が扇を差し出すと、豚の顔がみるみる牛魔王に戻った。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "かかったな、悟空！　扇はもらった！",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "牛魔王！　化けてやがったな！"
+  },
+  {
+   "op": "show",
+   "actor": "gou",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "本物の八戒はこっちだ！　悟空の兄貴、あっちの豚は偽物だ！",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "分かってる。本物は、もっと腹が出てる。"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "そこで見分けるな。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "扇は返してもらうぜ！"
+  },
+  {
+   "op": "nar",
+   "text": "悟空は扇をひったくり、岩の上へ飛び退いた。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "くっ……ならば力ずくだ！",
+   "eyes": "anger"
+  },
+  {
+   "op": "nar",
+   "text": "空が光り、天の神々の声が岩原に響き渡った。"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "兄貴、天の加勢だ！　あの雲の上、見えるか！",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "ああ。牛魔王、あんたの年貢の納め時だ。"
+  },
+  {
+   "op": "nar",
+   "text": "轟く声に押され、牛魔王は大きな白牛の姿に戻された。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "……参った。この俺が、参った。"
+  },
+  {
+   "op": "hide",
+   "actor": "sasuke"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "hide",
+   "actor": "gou"
+  },
+  {
+   "op": "show",
+   "actor": "rei_rider_red",
+   "pos": "right"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider_red",
+   "text": "もう争うのはやめましょう、あなた。扇は、お貸しするしかない。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "息子も、扇も、取られっぱなしだ。……だが、村の者たちに罪はない。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider_red",
+   "text": "悟空。三度扇げば、炎は消えて、雨が降る。それが本当の使い方です。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider_red",
+   "text": "使い終わったら、必ず返しに来て。あの子の顔を見られない私の、たった一つの宝だから。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_rider_red"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "bg",
+   "src": "flame",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "flame"
+  },
+  {
+   "op": "nar",
+   "text": "火焔山の麓。空まで赤い炎の壁が、轟々と音を立てている。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "sasuke",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "gou",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "これが本物の芭蕉扇なのですね。悟空、気をつけて。"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "悟空は、三度続けて思いきり扇ぐ",
+     "jump": "m_fast"
+    },
+    {
+     "text": "悟空は、ひと扇ぎごとに炎の様子を見る",
+     "jump": "m_slow"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "m_fast"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "いち、に、さん！　ええい、全部まとめて吹き飛べ！",
+   "eyes": "anger",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "兄貴、勢いがよすぎて、俺のよだれまで吹き飛んだ。"
+  },
+  {
+   "op": "jump",
+   "to": "m_rain"
+  },
+  {
+   "op": "label",
+   "id": "m_slow"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "ひと扇ぎ目。……火の勢いが、少しずつ弱まっていく。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "ふた扇ぎ目。涼しい風が、背中から吹き抜けていく。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "み扇ぎ目。……雲が、集まってきた。"
+  },
+  {
+   "op": "label",
+   "id": "m_rain"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "sasuke"
+  },
+  {
+   "op": "hide",
+   "actor": "gou"
+  },
+  {
+   "op": "bg",
+   "src": "rain",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "rain"
+  },
+  {
+   "op": "nar",
+   "text": "峠に雨が降り注ぐ。炎の消えた山肌から、白い湯気が立ちのぼる。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "sasuke",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "雨です。何年も降らなかった雨が、村に届く。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "涼しい！　生き返る！　八戒のやつ、今ごろ口を開けて雨を飲んでるぞ。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "扇は、約束どおりお返ししましょう。借りたものは、返すのが道です。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "……分かってる。あのおばさん、息子に会えないのが一番つらかったんだもんな。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "返しに行くついでに、紅孩児が元気にやってるって、伝えておくよ。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "それは、扇よりも大きな贈り物になるかもしれません。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "sasuke"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "『西遊記』火焔山の段、これにて幕です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "力ずく、潜りこみ、化けくらべ。三度目でようやく借りられた扇でした。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "でも最後に炎を消したのは、借りたものを返す約束と、母の気持ちへの小さな思いやりでした。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "皆さん、借りた傘、ちゃんと返していますか？"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

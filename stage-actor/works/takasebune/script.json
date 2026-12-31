@@ -1,0 +1,924 @@
+{
+ "meta": {
+  "id": "takasebune",
+  "title": "高瀬舟 ―裁きの水面―",
+  "original": "森鴎外『高瀬舟』（著作権消滅）",
+  "adaptation": "faithful",
+  "format": "v3",
+  "minutes": 26,
+  "synopsis": "弟殺しの罪で島流しになる喜助は、高瀬舟の上で晴れやかな顔をしている。護送の役人・庄兵衛は、その理由を尋ね、弟の最期の話を聞く。観客は、話を聞いた庄兵衛がどうするかを選ぶ。",
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "羽田庄兵衛",
+   "actor": "rei_kimono",
+   "costume": "default"
+  },
+  {
+   "role": "喜助",
+   "actor": "extra_porter",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "canal": "bg/canal-2048x1152.webp",
+  "moonwater": "bg/moonwater-2048x1152.webp",
+  "hut": "bg/hut-2048x1152.webp",
+  "magistrate": "bg/magistrate-2048x1152.webp",
+  "midstream": "bg/midstream-2048x1152.webp",
+  "dawn": "bg/dawn-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "京都の高瀬川を、夜、一艘の小舟が下っていきます。乗っているのは、遠い島へ流される罪人と、護送の役人。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "森鷗外の『高瀬舟』。罪人の名は喜助。弟を殺した罪で、島流しになりました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "ところがこの男、ちっとも悲しそうではないのです。むしろ、晴れやかな顔をしている。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "役人は、それが不思議でなりません。夜の川の上の、二人きりの問答をお聞きください。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "canal",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "canal"
+  },
+  {
+   "op": "nar",
+   "text": "京都、高瀬川の船着き場。春の宵。桜の花びらが、黒い水面に流れていく。"
+  },
+  {
+   "op": "nar",
+   "text": "縄をかけられた男が、桟橋に引き出されてきた。弟殺しの罪人。……その口元が、かすかに、笑っていた。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "同心の羽田庄兵衛。罪人を大坂まで送り届けるのが、今夜の役目だ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "島送りの罪人は、たいてい、親類と涙で別れる。舟の中でも、夜通し泣き言を聞かされる。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "嫌な役目だが、それも仕事だ。……今夜の罪人は、喜助という。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_porter",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "よろしくお願いいたします、お役人さま。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "見送りは、誰も来ていないのか。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "はい。身寄りは、もうおりません。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "罪状は、弟殺しと聞いている。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "はい。さようでございます。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "自分の弟を殺した男が、どうして、こうも穏やかに頭を下げられるのか。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "舟に乗れ。夜は長い。足元に気をつけろ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "ありがとうございます。お役人さまこそ、お足元を。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_porter"
+  },
+  {
+   "op": "bg",
+   "src": "moonwater",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "moonwater"
+  },
+  {
+   "op": "nar",
+   "text": "舟が岸を離れた。月の光が川面に揺れ、両岸の町並みが、黒く静かに流れていく。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "extra_porter",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "月が、きれいでございますね。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……お前、島へ流される身で、月を眺める気になれるのか。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "こうして舟に乗せていただいて、ただで月まで見られるのは、ありがたいことでございます。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "ありがたい？",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "顔に、少しの曇りもない。まるで、遊山の舟に乗っているようだ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "これまで、何人も島送りの罪人を乗せた。皆、うつむいて泣くか、お上を恨んで黙り込むか、どちらかだった。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "皆さま、つらい思いをしておられたのでしょう。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "お前は、つらくないのか。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "つらいことは、これまでに、ひと通り済ませてまいりましたので。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "喜助、お前は何を思っている。島での暮らしは、楽ではないぞ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "これまで私は、どこにいても、居場所がございませんでした。働いても働いても、借金を返すだけで。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "借りた家を追い出され、働き口を探して歩き、どこへ行っても、よそ者でございました。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "京都の町で、ずっとそうして暮らしてきたのか。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "はい。それが、今度は、お上が行き先を決めてくださいました。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "お上は、島で暮らせとおっしゃる。居てよい場所を、くださったのです。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "それに、島へ行く者には、お上から二百文の銭をくださいました。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "私は生まれてから、使わずに持っている銭というものを、持ったことがございません。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "この二百文を、島で仕事を始めるもとでにしたいと思っております。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……二百文で、これほど満ち足りるのか。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "その二百文で、何をするつもりだ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "鋤か、網か。島で何が要るのか分かりませんが、道具を一つ買えたら、それで食べていけます。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "食べていけたら、もう、誰にも借りを作らずに済みます。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "借りを作らずに……。わしは、毎月、誰かに借りを作っている。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_porter"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "わしにも妻と子がある。扶持はもらっているが、暮らしは、いつも足りない。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "妻の実家から援助を受けて、やっと、やりくりしている。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "妻は、実家から金をもらうたびに、わしの顔色をうかがう。わしは、それを見ないふりをする。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "子が熱を出せば医者代を、正月が来れば晴れ着代を数える。数えるたびに、胸が重くなる。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "喜助と自分の違いは、何だろう。扶持の額ではない。わしは、足りないと思い続けている。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "喜助は、二百文で、足りると思っている。……人は、どこまで行けば、足るを知るのだろう。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "喜助の満足の前に立つと、自分の不足が、ひどく小さく、ひどく大きく見える。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "bg",
+   "src": "hut",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "hut"
+  },
+  {
+   "op": "nar",
+   "text": "回想。京都の西陣のはずれ。粗末な小屋の中に、病で寝ついた弟がいる。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_porter",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "喜助。……弟殺しのことを、聞かせてくれぬか。言いたくなければ、言わずともよい。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "庄兵衛さま、お尋ねでございますから、お話しいたします。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "両親を早くに亡くし、弟と二人で、西陣の織場で働いておりました。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "小さいころから、弟とはいつも一緒でした。寒い夜は、一つの布団に二人でくるまって。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "弟は、私より手先が器用で、機の糸を結ぶのが上手でございました。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "二人で働けば、何とか、その日の米は買えました。貯えなど、一文もございませんでしたが。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "夜、弟がよく言いました。兄さん、いつか二人で、小さな店を持とう、と。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……仲のよい兄弟だったのだな。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "ところが弟が病気になって、働けなくなりました。私は弟の分まで働き、薬も買いました。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "ある日、仕事から戻ると、弟が布団の上で、苦しんでおりました。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "自分で命を絶とうとしたのです。兄さんに、これ以上苦労をかけたくない、と。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "けれど、死にきれずに、剃刀が刺さったまま、苦しんでおりました。",
+   "eyes": "crying"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "弟は、目で言うのです。早く抜いてくれ、抜いてくれれば、楽に死ねる、と。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "医者は。医者を呼ばなかったのか。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "呼ぼうとすると、弟は怒った目で、首を横に振りました。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "医者を呼べば、また金がかかる。それに、もう助からない。弟は、それを分かっておりました。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "弟の目は、ずっと私を見ておりました。早く、早く、と。怒っているような、頼んでいるような目で。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……お前は、どうした。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "どうしていいか分からず、しばらく、弟の顔を見ておりました。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "私は……剃刀の柄を握って、引き抜きました。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "弟は、ほっとしたように、目を閉じました。……ありがとう、と、唇が動いた気がいたします。"
+  },
+  {
+   "op": "nar",
+   "text": "そのとき、近所の老婆が戸口から入ってきて、すべてを見ていた。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "お婆さんは、悲鳴を上げて、外へ走っていきました。私は、弟の手を握ったまま、動けませんでした。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……それを、人は、弟殺しと呼んだのか。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_porter"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "bg",
+   "src": "magistrate",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "magistrate"
+  },
+  {
+   "op": "nar",
+   "text": "回想。奉行所の白州。喜助は、言い訳を一言もしなかった。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_porter",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "お白州では、ありのままを申しました。弟を楽にしてやりたかった、と。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "お奉行さまは、弟を殺したことに違いはない、とおっしゃいました。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "それで、島送りになったのでございます。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "弟の言ったことを、誰も聞いた者はおりません。私の言葉だけでございます。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "ですから、お裁きに不服はございません。……弟は、もう苦しんでおりませんから。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "お前は、弟を殺したと思っているのか。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "剃刀を抜いたのは、私でございます。抜かなければ、弟は、まだ少し生きていたかもしれません。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "ですが、抜かなければ、弟は、もっと長く苦しんだでしょう。……どちらが正しかったのか、私には分かりません。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "分からぬ、か。……わしにも、分からぬ。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_porter"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "bg",
+   "src": "midstream",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "midstream"
+  },
+  {
+   "op": "nar",
+   "text": "ふたたび夜の川。舟は、町を離れ、両岸に田畑が広がる。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "extra_porter",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……弟を楽にしてやったことが、罪なのだろうか。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "苦しんで死ぬのを待つほかに、道がないのなら。それを手伝ったことを、人殺しと呼べるのか。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "お役人さま、私には分かりません。ただ、あのときは、ああするしかないと思いました。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "お奉行さまのお裁きに、間違いはあるまい。……そう思おうとしても、腹の底が、承知しない。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "医者なら、もう助からぬと言っただろう。それでも、生かしておくのが、人の道なのか。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "死ぬほうが楽だと、本人が目で頼んだのなら。それを聞いてやったことは、情けではないのか。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "私は、学がございませんので、難しいことは分かりません。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "ただ、弟が苦しむのを、黙って見ていることだけは、できませんでした。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "わしも、子が苦しんでいたら、同じことをしたかもしれぬ。……いや、できなかったかもしれぬ。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "お役人さまは、お優しい方でございますね。罪人の話を、こんなに長く聞いてくださるとは。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "聞くのも、役目のうちだ。……いや、役目ではないな。わしが、聞きたかったのだ。"
+  },
+  {
+   "op": "nar",
+   "text": "舟べりを打つ水の音だけが、しばらく続いた。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "お上の裁きは、人の心の奥まで、見通せるものなのだろうか。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "いや、見通せぬからこそ、決まりに従って裁くのだ。それが、お上というものだ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "決まりがなければ、私のような者は、もっと勝手に裁かれていたかもしれません。"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "庄兵衛は、喜助に自分の考えを話す",
+     "jump": "m_talk",
+     "set": "talked"
+    },
+    {
+     "text": "庄兵衛は、黙って月を見上げる",
+     "jump": "m_silent"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "m_talk"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "喜助。わしには、お前が悪人には見えない。それだけは、言っておきたい。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "……ありがとうございます。そのお言葉を、島へ持ってまいります。",
+   "eyes": "crying"
+  },
+  {
+   "op": "jump",
+   "to": "m_dawn"
+  },
+  {
+   "op": "label",
+   "id": "m_silent"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……月が、高いな。"
+  },
+  {
+   "op": "nar",
+   "text": "庄兵衛は、何も言わなかった。言えば、お上の裁きに、口をはさむことになる。ただ、月を見上げていた。"
+  },
+  {
+   "op": "label",
+   "id": "m_dawn"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_porter"
+  },
+  {
+   "op": "bg",
+   "src": "dawn",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "dawn"
+  },
+  {
+   "op": "nar",
+   "text": "夜明け。川面が白み始め、舟は静かに下流へ進んでいく。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "extra_porter",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "夜が明けてまいりました。島へ着いたら、何の仕事をいたしましょう。漁も、畑も、やったことはございませんが。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "島では、まず、住む小屋を探さねばなるまい。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "雨風がしのげれば、どこでも結構でございます。これまでも、ずっとそうでございました。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "お前の言う「結構」は、わしが毎日言う「足りない」より、よほど重い。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "お前なら、どこでも働けるだろう。……達者でな。"
+  },
+  {
+   "op": "if",
+   "flag": "talked",
+   "to": "dawn_talk"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "はい。二百文を、大事にいたします。",
+   "eyes": "joy"
+  },
+  {
+   "op": "jump",
+   "to": "dawn_go"
+  },
+  {
+   "op": "label",
+   "id": "dawn_talk"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "はい。二百文と、悪人には見えないというお言葉を、大事にいたします。",
+   "eyes": "joy"
+  },
+  {
+   "op": "label",
+   "id": "dawn_go"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "お役人さまも、どうぞ、お達者で。お子さまに、よろしくお伝えください。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……子がいると、話したかな。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "舟の上で、お子さまが苦しんでいたら、と、おっしゃいましたので。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "罪人に、身の上を見抜かれるとは。……そうだ、帰ったら、子の額に手を当ててやろう。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "喜助、島には、春になると、どんな花が咲くのだろうな。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "見たことのない花でございましょう。咲いたら、弟に話して聞かせとうございます。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "弟に……。そうか。お前は、まだ、弟と二人で生きているのだな。",
+   "eyes": "closed"
+  },
+  {
+   "op": "nar",
+   "text": "庄兵衛は、自分より上の者の裁きに任せるほかないと、思うことにした。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "それでも、胸の奥に残ったものは、川の水のように流れてはいかなかった。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_porter"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "『高瀬舟』、これにて幕です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "二百文に満ち足りる男と、いつも足りないと感じている役人。二人を乗せた舟は、何も言わずに川を下りました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "苦しむ弟を楽にした兄は、罪人だったのか。鷗外は、答えを書きませんでした。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "答えの出ない問いを、ひとつ、今夜の川に浮かべて帰ってください。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

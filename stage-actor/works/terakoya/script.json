@@ -1,0 +1,1162 @@
+{
+ "meta": {
+  "id": "terakoya",
+  "number": 107,
+  "title": "菅原伝授手習鑑・寺子屋 ―身替りの首実検―",
+  "original": "歌舞伎『菅原伝授手習鑑』寺子屋の段（伝統演目・著作権消滅）",
+  "category": "能・歌舞伎",
+  "adaptation": "faithful",
+  "format": "v3",
+  "minutes": 44,
+  "synopsis": "菅原道真の跡取り・菅秀才をかくまう寺子屋の師匠・源蔵は、首を差し出せと迫られる。身替りを決めたその日、寺子屋に一人の新しい子が入ってきていた。観客は、子の亡骸を送る両親の姿を選ぶ。",
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "武部源蔵",
+   "actor": "rei_kimono",
+   "costume": "default"
+  },
+  {
+   "role": "戸浪",
+   "actor": "mei",
+   "costume": "default"
+  },
+  {
+   "role": "松王丸",
+   "actor": "iwao",
+   "costume": "default"
+  },
+  {
+   "role": "千代",
+   "actor": "yui",
+   "costume": "default"
+  },
+  {
+   "role": "小太郎",
+   "actor": "shiro",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "schoolroom": "bg/terakoya-schoolroom-2048x1152.webp",
+  "new_pupil": "bg/terakoya-new_pupil-2048x1152.webp",
+  "inspection": "bg/terakoya-inspection-2048x1152.webp",
+  "parents_grief": "bg/terakoya-parents_grief-2048x1152.webp",
+  "departure_cart": "bg/terakoya-departure_cart-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "右大臣、菅原道真は、政敵・藤原時平の讒言によって、遠い筑紫へ流されました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "時平は、道真の幼い跡取り、菅秀才の命まで、狙います。その子をかくまったのは、道真のかつての弟子、武部源蔵でした。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "歌舞伎『菅原伝授手習鑑』、寺子屋の段。……今宵の舞台は、ひとりの子の命を、別の子の命で、贖うお話でございます。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "忠義の名のもとに払われる犠牲を、ただの美談で、終わらせてはならない。……どうか、そのつもりで、ご覧ください。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "schoolroom",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "schoolroom"
+  },
+  {
+   "op": "nar",
+   "text": "芹生の里。山あいの、小さな寺子屋。机が並び、子どもたちの手習いの声が、響いている。"
+  },
+  {
+   "op": "nar",
+   "text": "源蔵が、外から、青ざめた顔で、帰ってきた。"
+  },
+  {
+   "op": "show",
+   "actor": "mei",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "mei",
+   "text": "お帰りなさいませ。……お顔の色が。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……戸浪。庄屋の家に、呼ばれた。"
+  },
+  {
+   "op": "say",
+   "actor": "mei",
+   "text": "何の、ご用で。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……時平の家来、春藤玄蕃が、来ておった。この寺子屋に、菅秀才さまが、かくまわれていると、知れたのだ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "mei",
+   "text": "若君の、居所が！",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "今日のうちに、首を、差し出せ、と。"
+  },
+  {
+   "op": "say",
+   "actor": "mei",
+   "text": "……若君の、首を。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "差し出さねば、寺子屋ごと、焼き払う。……検分役には、松王丸が、ついてくる。"
+  },
+  {
+   "op": "say",
+   "actor": "mei",
+   "text": "松王丸。……菅原さまの、ご恩を受けながら、時平に寝返った、あの。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "松王丸は、若君の顔を、知っておる。……ごまかしは、きかぬ。"
+  },
+  {
+   "op": "say",
+   "actor": "mei",
+   "text": "……どうなさるのです。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……寺子の中から、身替りを、選ぶ。"
+  },
+  {
+   "op": "say",
+   "actor": "mei",
+   "text": "……身替り。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "若君と、年格好の似た子を。……その首を、若君の首として、差し出す。"
+  },
+  {
+   "op": "say",
+   "actor": "mei",
+   "text": "あなた、……それは。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "わかっておる。……わかっておるが、ほかに、道がない。"
+  },
+  {
+   "op": "nar",
+   "text": "源蔵は、寺子たちの顔を、ひとりずつ、見回した。……誰も、田舎の子で、品のある若君とは、似ても似つかなかった。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……おらぬ。……身替りになれる子が、ひとりも。"
+  },
+  {
+   "op": "hide",
+   "actor": "mei"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "bg",
+   "src": "new_pupil",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "new_pupil"
+  },
+  {
+   "op": "nar",
+   "text": "昼すぎ。寺子屋の戸口に、品のよい女が、ひとりの男の子の手を引いて、立っていた。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "mei",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "ごめんくださいませ。……今朝、入門を、お願いしました、千代と申します。この子は、小太郎。"
+  },
+  {
+   "op": "say",
+   "actor": "mei",
+   "text": "……ああ、今朝の。どうぞ、お上がりくださいませ。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "小太郎、ご挨拶を。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "……小太郎で、ございます。よろしく、お願い、いたします。"
+  },
+  {
+   "op": "nar",
+   "text": "源蔵が、奥から、出てきた。子の顔を見て、息を、のんだ。……品のある、目元。整った、口元。"
+  },
+  {
+   "op": "hide",
+   "actor": "mei"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……この子は。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "何か。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……いや。よい、お子だ。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "ありがとう、ございます。……少し、用を足して、参ります。それまで、どうか、よろしく。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "母上、どこへ。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "すぐに、戻ります。……小太郎、先生の、おっしゃることを、よく、聞くのですよ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "……先生の、おっしゃることを。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……よく、聞くのですよ。"
+  },
+  {
+   "op": "nar",
+   "text": "千代は、子の頭を、一度だけ、撫でた。そして、振り返らずに、出ていった。"
+  },
+  {
+   "op": "nar",
+   "text": "小太郎は、文机の上に、手習いの道具を、きちんと、並べた。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……小太郎。そなた、年は。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "八つで、ございます。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……若君と、同じだ。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "若君？"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……いや。何でもない。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "先生。……わたしは、今日から、ここで、手習いを、するのですね。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……今日から、ここの子だ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "母上に、言われました。どんなことが、あっても、先生の、言うとおりに、しなさいと。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……どんなことが、あっても。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "はい。……わたしは、覚悟を、してまいりました。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……覚悟。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "手習いの、覚悟です。……字が、下手なので。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……手習いの、覚悟か。"
+  },
+  {
+   "op": "nar",
+   "text": "源蔵は、子の顔から、目を、そらした。拳が、膝の上で、震えていた。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "mei",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "mei",
+   "text": "あなた。……あの子を、身替りに。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……ほかに、道は、ない。"
+  },
+  {
+   "op": "say",
+   "actor": "mei",
+   "text": "あの子の母御は、今、戻ってまいります。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "戻ってくれば、……母御も、ともに。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "mei",
+   "text": "なんと、むごいことを！",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "子を一人、手にかけようという者が、母御一人を、恐れて、何とする。"
+  },
+  {
+   "op": "say",
+   "actor": "mei",
+   "text": "……あなたが、そんなことを、言うなんて。",
+   "eyes": "crying"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……すまぬ。……忠義のためだ。ご恩のためだ。……そう言い聞かせねば、刀が、持てぬ。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "hide",
+   "actor": "mei"
+  },
+  {
+   "op": "bg",
+   "src": "inspection",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "inspection"
+  },
+  {
+   "op": "nar",
+   "text": "夕刻。寺子屋の前に、駕籠が、着いた。春藤玄蕃と、病みあがりの様子の松王丸が、家来を連れて、入ってきた。"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "……武部源蔵。久しいな。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "松王丸。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "寺子どもを、ひとりずつ、出せ。……若君が、紛れておらぬか、改める。"
+  },
+  {
+   "op": "nar",
+   "text": "寺子たちが、ひとりずつ、表へ、出された。松王丸は、それぞれの顔を、じっと、見て、通した。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "……違う。……これも、違う。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "菅秀才の顔は、よう、覚えておる。……田舎の子とは、品が、違う。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……若君は、奥に。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "首を、討て。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……しばらく、お待ちを。"
+  },
+  {
+   "op": "nar",
+   "text": "源蔵は、奥の間へ、入っていった。……長い、長い、静けさ。"
+  },
+  {
+   "op": "nar",
+   "text": "やがて、刀の音が、一つ。"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "left"
+  },
+  {
+   "op": "nar",
+   "text": "源蔵が、首桶を、抱えて、戻ってきた。顔は、土のような色だった。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……菅秀才さまの、御首。……改められよ。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "……首桶を、これへ。"
+  },
+  {
+   "op": "nar",
+   "text": "松王丸は、首桶の蓋を、開けた。……長いあいだ、黙って、中を、見つめていた。"
+  },
+  {
+   "op": "nar",
+   "text": "源蔵は、刀の柄に、手をかけた。偽りが露見すれば、松王丸を、斬るつもりだった。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "……でかした、源蔵。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……でかした、だと。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "菅秀才の首に、相違ない。……よう、討った。"
+  },
+  {
+   "op": "nar",
+   "text": "松王丸は、蓋を閉じた。その手が、ほんのわずか、震えていたことに、気づいた者は、いなかった。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "玄蕃どの。……拙者は、病身ゆえ、これにて、引き取らせていただく。"
+  },
+  {
+   "op": "nar",
+   "text": "松王丸は、首桶を、家来に持たせ、駕籠に乗って、去っていった。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……通った。……なぜ、通った。"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "bg",
+   "src": "parents_grief",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "parents_grief"
+  },
+  {
+   "op": "nar",
+   "text": "夜。寺子屋。源蔵と戸浪が、力なく、座り込んでいる。戸口が、静かに、開いた。千代だった。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "mei",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……小太郎を、返していただきに。"
+  },
+  {
+   "op": "say",
+   "actor": "mei",
+   "text": "……千代さま。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "小太郎を、迎えに、まいりました。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……あの子は、もう。"
+  },
+  {
+   "op": "nar",
+   "text": "源蔵は、刀に、手をかけた。千代は、それを見て、……静かに、頷いた。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……お役に、立ちましたか。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……何と。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "お役に、立ちましたか。……あの子は。"
+  },
+  {
+   "op": "say",
+   "actor": "mei",
+   "text": "……千代さま、あなたは。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……知って、おりました。……知って、ここへ、連れてまいりました。",
+   "eyes": "crying"
+  },
+  {
+   "op": "nar",
+   "text": "千代は、文机の上の、小太郎の手習いの道具を、手に取った。……そこに、白い、死装束の帷子が、包んであった。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "hide",
+   "actor": "mei"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "right"
+  },
+  {
+   "op": "nar",
+   "text": "戸口に、もうひとり、男が、立っていた。駕籠で帰ったはずの、松王丸だった。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "……泣くな、千代。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……来て、くださったのですね。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "駕籠で去ったはずの、お主が！"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "源蔵。……斬るな。拙者は、小太郎の、父だ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……父。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "拙者は、時平に仕えた。……兄弟たちからは、裏切り者と、罵られた。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "だが、菅原さまの、ご恩を、忘れたことは、一日も、ない。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "若君を、救う道は、身替りしかない。……そして、身替りになれるのは、若君と、年格好の似た、品のある子。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "……拙者の、子しか、いなかった。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……あなたが、あの子を、ここへ、送れと。",
+   "eyes": "crying"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "送ったのは、拙者だ。……首を見て、偽りを言ったのも、拙者だ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……小太郎は、……最期に。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "言わずとも、よい。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……いや。言わせてくれ。……小太郎は、にっこりと、笑ったのだ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "首を、討つ前に。……自分から、首を、差し伸べた。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "……笑ったか。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……笑った。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "……そうか。……あいつは、笑ったか。"
+  },
+  {
+   "op": "nar",
+   "text": "松王丸は、笑おうとした。……顔が、ゆがんだ。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……あなた。わたしは、褒めませんよ。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "……褒めぬ、と。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "忠義の、ために、子を、差し出した。……世間は、きっと、美談だと、言うでしょう。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "でも、わたしは、褒めません。……あの子は、手習いの、覚悟を、してきたのです。字が、下手だから、と。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "八つの子が、死ぬ覚悟など、できるものですか。……あの子は、わたしたちを、喜ばせたかっただけです。",
+   "eyes": "crying"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "……わかっておる。わかっておるとも。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "わかっていて、送ったのですね。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "……わかっていて、送った。……だから、拙者は、一生、この首を、背負う。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……わたしも。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "……許してくれ。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "あやまらないで、ください。……あやまられたら、あの子が、悪いことを、したみたいに、なるから。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "bg",
+   "src": "departure_cart",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "departure_cart"
+  },
+  {
+   "op": "nar",
+   "text": "夜明け前。寺子屋の前。白い野辺送りの支度。小太郎の亡骸を乗せた車が、静かに、待っている。"
+  },
+  {
+   "op": "nar",
+   "text": "奥から、菅秀才を、守る者たちが、そっと、出立していった。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "mei",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "mei",
+   "text": "……若君は、無事に、お発ちに、なりました。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……無事に、発たれたか。"
+  },
+  {
+   "op": "say",
+   "actor": "mei",
+   "text": "あなた。……若君が、おっしゃいました。小太郎、という子の名を、一生、忘れぬと。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……忘れては、ならぬ。……あの子の、名は。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "mei",
+   "text": "……わたしたちも。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "寺子屋は、続ける。……小太郎の机は、そのまま、置いておく。"
+  },
+  {
+   "op": "say",
+   "actor": "mei",
+   "text": "誰も、座らない、机を。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……座らせぬ。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "hide",
+   "actor": "mei"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "right"
+  },
+  {
+   "op": "nar",
+   "text": "松王丸と千代が、車の両側に、立った。白い装束に、着替えている。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "……いろは、にほへと。……ちりぬるを。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……その歌は。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "小太郎の、手習いの、続きだ。……あいつは、ここまでしか、習えなかった。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……わかよ、たれそ。……つねならむ。",
+   "eyes": "crying"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "……うゐの、おくやま。……けふ、こえて。"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "二人は、子の名を呼びながら、野辺へ向かう",
+     "jump": "m_name"
+    },
+    {
+     "text": "二人は、黙って、野辺へ向かう",
+     "jump": "m_silent"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "m_name"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "小太郎。……小太郎。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "……小太郎。……すまぬ。……いや、ありがとう、と、言うべきか。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "どちらでも、ないわ。……ただ、名前を、呼んであげて。"
+  },
+  {
+   "op": "jump",
+   "to": "m_end"
+  },
+  {
+   "op": "label",
+   "id": "m_silent"
+  },
+  {
+   "op": "nar",
+   "text": "二人は、何も、言わなかった。車の轍の音だけが、夜明けの道に、響いた。"
+  },
+  {
+   "op": "nar",
+   "text": "その沈黙は、どんな言葉よりも、重かった。"
+  },
+  {
+   "op": "label",
+   "id": "m_end"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "寺子屋の段は、ここで、幕を引きます。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "忠義は、ひとりの若君の命を、救いました。……けれど、その代わりに、八つの子が、笑って、首を、差し伸べたのです。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "この物語を、美しいと思った方も、おられるでしょう。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "そのときは、どうか、小太郎という名前も、一緒に、覚えていてください。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

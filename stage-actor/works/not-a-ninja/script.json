@@ -1,0 +1,1195 @@
+{
+ "meta": {
+  "id": "not-a-ninja",
+  "number": 141,
+  "title": "忍者ではありません ―私服レイの一日―",
+  "original": "NONO座オリジナル新作漫才",
+  "category": "新作漫才",
+  "adaptation": "free",
+  "format": "v3",
+  "minutes": 23,
+  "synopsis": "休日に私服で街を歩きたいだけのレイ。ところが柴犬の騎士クロガネには、レイの何もかもが忍術に見えてしまう新作漫才。観客は、一日の終わりにレイがどうするかを選ぶ。",
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "yui_origin",
+   "costume": "default"
+  },
+  {
+   "role": "レイ／ツッコミ",
+   "actor": "rei_casual",
+   "costume": "default"
+  },
+  {
+   "role": "クロガネ／ボケ",
+   "actor": "kurogane",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "city_street": "bg/not-a-ninja-city_street-2048x1152.webp",
+  "cafe_order": "bg/not-a-ninja-cafe_order-2048x1152.webp",
+  "lost_keys": "bg/not-a-ninja-lost_keys-2048x1152.webp",
+  "rain_shelter": "bg/not-a-ninja-rain_shelter-2048x1152.webp",
+  "home_goodbye": "bg/not-a-ninja-home_goodbye-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "yui_origin",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "皆さま、こんばんは。幕開け役の、ユイ・オリジンです。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "今夜の出演は、私服のレイと、柴犬の騎士、クロガネ。"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "レイの望みは、一つだけ。今日は忍者と呼ばれずに、帰ること。"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "クロガネの望みも、一つ。レイの全てが、忍術に見えること。"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "そこで、勝負です。日が暮れるまで、クロガネが何回「忍術だ」と言うか。"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "わたくしが、数えております。……どうぞ、ごゆっくり。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui_origin"
+  },
+  {
+   "op": "bg",
+   "src": "city_street",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "city_street"
+  },
+  {
+   "op": "nar",
+   "text": "街角の時計台の下。休日の昼。黒いジャケットのレイが、立っている。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "……待ち合わせ、十二時。今、十一時五十八分。"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "来たな、レイ！　……いや、いつの間に来ていた！"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "クロガネは、さっきから、時計台を三周してた。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "見ておったのか！"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "見えてた。剣を背負った柴犬は、目立つ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "二分前から、ここにいた。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "気配がなかった！　人混みに溶けて、潜入成功だな。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "それ、一回目。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "何が、一回目だ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "「忍術だ」の数、一回目。ユイが、数えてる。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "ふむ。言わねばよいだけだ。……簡単な任務だ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "待ち合わせに、来ただけなのに。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "その「普通」が、恐ろしいの……いや、何でもない。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "今のも、危なかった。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "クロガネ。今日のわたし、私服。見えてる？"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "見えておる。黒に黄色。……闇と、月の色だな。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "ただの、好きな色。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "クロガネこそ、鎧じゃないのに、剣は背負ってる。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "騎士の休みとは、剣を抜かない日のことだ。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "持ってこない日のことでは、ない。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "……休みの日まで、重いのに。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "重くない。……少し、重い。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "bg",
+   "src": "cafe_order",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "cafe_order"
+  },
+  {
+   "op": "nar",
+   "text": "喫茶店。窓際の席。水の入ったコップが、二つ置かれた。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "right"
+  },
+  {
+   "op": "nar",
+   "text": "店員が、ご注文は、と聞いた。レイは、小さな声で、メニューを指さした。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "声も出さず、指で伝える。……合図だな。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "人見知りなだけ。それ、二回目。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "しまった。……レイは、何にする。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "ホットケーキ。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "丸い。……手裏剣の形だな。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "三回目。丸いのは、ホットケーキの形。"
+  },
+  {
+   "op": "nar",
+   "text": "レイが、コップの水を、ひとくち飲んだ。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "水遁の術！"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "四回目。水を、飲んだだけ。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "体に水をためて、霧のように吹くため……。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "喉が、渇いてただけ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "nar",
+   "text": "レイが、角砂糖を二つ取った。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "兵糧丸か！　小さな粒で、三日は戦える。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "五回目。角砂糖。紅茶に、入れる。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "溶かして、気配ごと消すのか。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "溶かして、甘くするの！",
+   "eyes": "anger"
+  },
+  {
+   "op": "nar",
+   "text": "ホットケーキが運ばれてきた。レイは、ナイフで八等分に切った。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "八方手裏剣の、構えだ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "六回目。食べやすく、切っただけ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "……クロガネも、食べる。"
+  },
+  {
+   "op": "nar",
+   "text": "クロガネが、一切れを丸ごと頬張った。頬が、丸く膨らんだ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "……頬袋。忍びの、貯蔵の術。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "む。……それは、違う。これは、ただの……。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "ただ、頬張っただけ。……ね。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "……ぐぬ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "クロガネの尻尾、揺れてる。嬉しい時の、合図。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "尻尾は、正直なだけだ！"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "合図、一回目。……わたしの数え方だと、ね。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "わしまで、数えられるのか。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "蜂蜜、かける。……罠じゃないよ。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "……かけてくれ。罠でも、うまそうだ。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "bg",
+   "src": "city_street",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "city_street"
+  },
+  {
+   "op": "nar",
+   "text": "商店街。本屋の店先。二人が、のぞきながら歩いている。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "本屋に、寄ってもいい。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "もちろんだ。……忍術の巻物を……いや、言わぬ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "料理の本。卵焼きの、新しい巻き方。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "巻き方。……巻物の……。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "卵の、巻き方。七回目に、しとく？",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "待て。今のは、言い切っておらぬ。……半分だ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "半分。……じゃあ、六回と、半分。"
+  },
+  {
+   "op": "nar",
+   "text": "店の前を、自転車が通りかかった。レイが、すっと半歩、横へよけた。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "今の身のこなし！　音もなく、半歩。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "よけないと、ぶつかる。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "普通の者は、慌ててから、よける。お前は、慌てる前に、よけた。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "……それは、ちょっと、忍者の癖かもしれない。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "やはり！"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "それは、認める。だから、数に入れない。……癖は、稽古のせい。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "休みでも、体が覚えてる。……抜けないものは、ある。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "癖と、本業と、休み。……人とは、ややこしいものだな。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "bg",
+   "src": "lost_keys",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "lost_keys"
+  },
+  {
+   "op": "nar",
+   "text": "喫茶店に引き返してきた二人。レイが、テーブルの下に、しゃがみ込んでいる。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "……鍵、落とした。家の鍵。さっき、ここで。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "なんと。床下へ、潜る……。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "クロガネ。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "……言わぬ。鍵がないと、家に入れぬのだったな。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "入れない。夕飯も、作れない。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "では、探すのが先だ。……騎士の誇りにかけて、床を這おう。"
+  },
+  {
+   "op": "nar",
+   "text": "クロガネが、四つん這いになって、くんくんと、床の匂いを嗅ぎ始めた。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "……クロガネ、それ、柴犬の探し方。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "騎士の探し方だ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "鼻で探す騎士、初めて見た。……でも、助かる。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "あった！　椅子の脚の陰に、鍵が。……猫の鈴が、ついておる。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "返して。それ、大事な鈴。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "鈴で、合図を送る……いや、これは、聞いてよいか。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "……妹が、くれた。誕生日に。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "……そうか。合図などでは、ないのだな。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "合図だったら、もっと、目立たない音にする。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "例えば。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "雀の鳴き声とか。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "鳥の声で、合図を！"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "詳しくない！　……今のは、七回目。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "しまった。……だが、鍵は、見つかった。"
+  },
+  {
+   "op": "nar",
+   "text": "クロガネは、鈴が鳴らないように、鍵を両手でそっと差し出した。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "……ありがとう。静かに、渡してくれた。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "大事な物は、静かに渡すものだ。……騎士の作法だ。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "bg",
+   "src": "rain_shelter",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "rain_shelter"
+  },
+  {
+   "op": "nar",
+   "text": "商店街の軒下。急な夕立。二人とも、肩を濡らして駆け込んできた。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "ひどい雨だ。……レイ、傘は持っておるか。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "持ってる。折りたたみ。"
+  },
+  {
+   "op": "nar",
+   "text": "レイが、鞄から小さな傘を出し、ぱっと開いた。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "煙幕！",
+   "eyes": "surprise",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "八回目。……傘。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "ばっと開いた瞬間、姿が隠れた。変わり身では……。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "九回目。雨を、よけてるだけ。入れ替わる相手も、いない。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "では、確かめよう。……レイ、好きな食べ物は。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "……卵焼き。甘いやつ。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "本物だ！　忍者の好物は、干し飯と梅干しだからな。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "忍者の好物、詳しいね。……どうして、そこまで。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "わしは、忍者に、憧れておるのだ。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "子どもの頃、修行がつらくて泣いておったら、屋根の上から、手拭いが落ちてきた。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "見上げても、誰もおらなんだ。……あれは、きっと、忍びの者だった。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "……そうなの。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "名乗らずに、誰かを守る姿が、かっこいいと思うのだ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "だから、わたしの何でも、忍術に見えるの。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "……そうかもしれぬ。すまぬ、レイ。今日は、休みなのにな。"
+  },
+  {
+   "op": "nar",
+   "text": "雨が上がり、商店街に、夕陽が差し込む。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "クロガネ。わたしは、舞台では、よく忍者の役をする。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "でも、休みの日は、ただのレイ。水を飲んで、鍵を落として、傘を差す、ただのレイ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "ただのレイの一日を、見てほしかった。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "……見ておった。だが、わしの目に、勝手に、忍者のめがねがかかっておった。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "屋根の上の人は、忍者だったかもしれない。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "……でも、ただの、優しい誰かだったかもしれない。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "……どちらでも、あの手拭いは、温かかった。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "残りの道は、数えぬ。めがねも、外す。……ふむ。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "黒いジャケットの、少し人見知りで、甘い卵焼きが好きな、ただのレイだ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "そう。それ。",
+   "eyes": "joy"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "レイは、今日の礼に、クロガネに何か言う",
+     "jump": "m_thanks",
+     "set": "f_thanks"
+    },
+    {
+     "text": "レイは、少しだけ忍者のふりをしてみせる",
+     "jump": "m_play",
+     "set": "f_play"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "m_thanks"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "鍵、見つけてくれて、ありがとう。……鼻で。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "騎士の鼻だ。……礼を言われるのは、忍術より、嬉しいな。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "jump",
+   "to": "m_home"
+  },
+  {
+   "op": "label",
+   "id": "m_play"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "……今日だけ。シュッ。"
+  },
+  {
+   "op": "nar",
+   "text": "レイは、指を組んで、小さく印を結ぶまねをしてみせた。クロガネの尻尾が、ぶんぶんと揺れた。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "やはり、本物の忍者だ！"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "今のは、サービス。……数には、入れないで。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "入れぬ。……これは、贈り物として、受け取る。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "jump",
+   "to": "m_home"
+  },
+  {
+   "op": "label",
+   "id": "m_home"
+  },
+  {
+   "op": "bg",
+   "src": "home_goodbye",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "home_goodbye"
+  },
+  {
+   "op": "nar",
+   "text": "夕暮れの住宅街。レイの家の前の路地。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "right"
+  },
+  {
+   "op": "nar",
+   "text": "クロガネは、背中の剣を下ろして、玄関の脇に立てかけ、ひと息ついた。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "じゃあ、ここで。……今日は、楽しかった。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "うむ。……レイ、家に帰るのだな。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "帰る。夕飯の支度。卵焼きを、作る。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "普通に、帰るのだな。屋根の上を走ったりせずに。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "玄関から、入る。"
+  },
+  {
+   "op": "if",
+   "flag": "f_play",
+   "to": "p_line"
+  },
+  {
+   "op": "jump",
+   "to": "p_done"
+  },
+  {
+   "op": "label",
+   "id": "p_line"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "さっきの印は、帰り道、思い出す。……贈り物は、長く残るのだ。"
+  },
+  {
+   "op": "label",
+   "id": "p_done"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "クロガネも、帰り道、気をつけて。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "騎士は、道に迷わぬ。……匂いで、帰れる。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "やっぱり、柴犬の帰り方。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "……では、手を振る。普通に、な。"
+  },
+  {
+   "op": "nar",
+   "text": "クロガネは、騎士の礼をしかけて、やめた。代わりに、大きく手を振った。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "……うん。それでいい。"
+  },
+  {
+   "op": "nar",
+   "text": "レイが、くるりと背を向け、玄関の戸を開けて、家の中へ入っていった。戸が、ぱたん、と閉まった。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "……任務、完……いや。ただの、いい休みだった。"
+  },
+  {
+   "op": "nar",
+   "text": "クロガネは、閉まった戸に向かって、もう一度だけ、手を振った。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "center"
+  },
+  {
+   "op": "nar",
+   "text": "二階の窓が開いて、レイが、顔を出した。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "クロガネ。……剣。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "む？"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "剣、忘れてる。玄関の脇。立てかけたまま。"
+  },
+  {
+   "op": "nar",
+   "text": "路地の端に、剣が立てかけてあった。クロガネは、あわてて取りに戻った。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "……休みの日に、剣を忘れるとは。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "それだけ、休めてたってこと。……また来週、ただの休みに、付き合って。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "承知した。……ただの休みに。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "ただの、休みに。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "……ただの休み。なんと、難しい。だが、悪くない。"
+  },
+  {
+   "op": "nar",
+   "text": "帰り道、クロガネは、角を曲がるたびに、背後を振り返った。……誰もいなかった。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "尾行もない。……さて、わしも、普通に帰るとするか。"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "yui_origin",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "新作漫才『忍者ではありません』、これにて、おしまいです。"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "クロガネの「忍術だ」は、九回と、半分。……最後の方は、数える前に、目が慣れたようで。"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "めがねは、外すより、慣れるものかもしれません。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "yui_origin",
+   "text": "水を飲む人は、たいてい、喉が渇いているだけです。……時々、確かめてみてください。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui_origin"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

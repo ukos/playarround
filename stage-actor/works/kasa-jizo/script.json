@@ -1,0 +1,656 @@
+{
+ "meta": {
+  "id": "kasa-jizo",
+  "title": "笠地蔵 ―真夜中の地蔵会議―",
+  "original": "日本昔話『笠地蔵』（伝統説話・著作権消滅）",
+  "adaptation": "free",
+  "format": "v3",
+  "minutes": 14,
+  "synopsis": "大晦日、売れ残った笠を峠の地蔵にかぶせ、足りない一体には自分の手ぬぐいを結んだお爺さん。真夜中、地蔵たちは石の会議を開いてお礼を決め、凍った坂を下って老夫婦の家へ運ぶ。",
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "お爺さん",
+   "actor": "extra_elder",
+   "costume": "default"
+  },
+  {
+   "role": "お婆さん",
+   "actor": "extra_elf",
+   "costume": "default"
+  },
+  {
+   "role": "市の餅屋",
+   "actor": "extra_villager",
+   "costume": "default"
+  },
+  {
+   "role": "地蔵議長",
+   "actor": "extra_skeleton",
+   "costume": "default"
+  },
+  {
+   "role": "六番目の地蔵",
+   "actor": "shiro",
+   "costume": "default"
+  },
+  {
+   "role": "力持ち地蔵",
+   "actor": "iwao",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "market": "bg/year-end-market-2048x1152.webp",
+  "jizo": "bg/snowy-jizo-pass-2048x1152.webp",
+  "cottage": "bg/old-cottage-night-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "大晦日のNONO座へ、ようこそ。今夜は、雪の峠に立つ六体のお地蔵さまのお話です。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "昼のお地蔵さまは、石のまま、じっと動きません。ところが、真夜中になると……"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "石の頭を寄せあって、会議をお開きになるのだそうで。昔話『笠地蔵』、NONO座流でございます。",
+   "eyes": "fun"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "cottage",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "cottage"
+  },
+  {
+   "op": "nar",
+   "text": "大晦日の朝。山あいの小さな家。米びつは空で、囲炉裏には細い火しかない。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elf",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elf",
+   "text": "お爺さん、とうとう米が一粒もなくなりましたよ。正月のお餅も、つけそうにない。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "夜なべに編んだ笠が五つある。これを町の市で売って、餅米を買ってこよう。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elf",
+   "text": "雪が降りそうな空ですよ。気をつけて。暗くなる前に帰ってきてくださいね。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "心配いらん。笠を売る者が、雪を怖がってどうする。",
+   "eyes": "joy"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elf"
+  },
+  {
+   "op": "bg",
+   "src": "market",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "market"
+  },
+  {
+   "op": "nar",
+   "text": "年の瀬の市。人々が餅や魚を抱えて、足早に行き交う。お爺さんは、道の端で笠を並べている。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "笠はいらんかね。編みたての菅笠だよ。雪にも、雨にも。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_villager",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "爺さん、大晦日に笠を買う者はいねえよ。皆が欲しいのは、餅と鰤だ。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "そうかね。……一つでも、売れんかね。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "笠は、うちじゃ買えん。……悪いが、今年は苦しくてな。代わりに、これをやる。"
+  },
+  {
+   "op": "nar",
+   "text": "餅屋は、売れ残りの、ひびの入った小さな餅を一つ、お爺さんの手に載せた。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "ありがたい。婆さんへの、いい土産になる。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "日が暮れるぞ。峠の雪は、早いからな。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_villager"
+  },
+  {
+   "op": "bg",
+   "src": "jizo",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "jizo"
+  },
+  {
+   "op": "nar",
+   "text": "夕暮れの峠。雪が激しく降り出した。道端に、六体の地蔵が、頭に雪を積もらせて並んでいる。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "おお、お地蔵さま。こんなに雪をかぶって、寒かろうに。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "売れ残りの笠だが、かぶってくだされ。……一つ、二つ、三つ、四つ、五つ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "六番目のお地蔵さまの分が、足りん。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "……わしの手ぬぐいで、こらえてくだされ。ほっかむりでも、ないよりはましじゃろう。",
+   "eyes": "closed"
+  },
+  {
+   "op": "nar",
+   "text": "お爺さんは、自分の頭の手ぬぐいを外して、六番目の地蔵の頭に結んだ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "よいお年を。……さて、わしは、餅一つ持って、帰るとしよう。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "bg",
+   "src": "cottage",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "cottage"
+  },
+  {
+   "op": "nar",
+   "text": "夜。雪まみれのお爺さんが、戸口に倒れ込むように帰ってくる。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elf",
+   "pos": "right"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elf",
+   "text": "お爺さん、頭が真っ白。手ぬぐいはどうしたの。",
+   "eyes": "surprise",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "笠は一つも売れなんだ。峠のお地蔵さまが寒そうで、みんなかぶせてきた。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "一つ足りなんで、わしの手ぬぐいも。……すまん。餅米は、買えなんだ。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elf",
+   "text": "……そう。お地蔵さまに。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elf",
+   "text": "それでいいんですよ。うちは寒くても、屋根がある。お地蔵さまには、ないもの。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "餅屋が、小さいのを一つくれた。これを、二人で分けよう。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elf",
+   "text": "お湯に浮かべて、雑煮のつもりにしましょう。今年の正月は、それで十分。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elf"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "bg",
+   "src": "jizo",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "jizo"
+  },
+  {
+   "op": "nar",
+   "text": "真夜中の峠。足音が消えると、笠をかぶった地蔵たちの石の目が、そっと開く。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_skeleton",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "right"
+  },
+  {
+   "op": "nar",
+   "text": "口をきくのは、議長と、力持ちと、六番目の三体。残る三体は、うなずくたびに、笠の雪をこぼしている。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_skeleton",
+   "text": "これより、峠六地蔵の、年越し臨時会議を開く。議題は一つ。今宵いただいた笠への、お礼じゃ。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "米俵を百俵！　どーんと、景気よく！",
+   "eyes": "joy",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "extra_skeleton",
+   "text": "却下。あの小さな家に百俵積めば、床が抜ける。恩返しで家を壊してはならぬ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "では小判を千両。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_skeleton",
+   "text": "却下。大晦日の夜に千両を担いで歩けば、峠の熊が会議に加わる。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "あの……わたしは、笠ではなく、手ぬぐいでした。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "六番目は、ほっかむり。いちばん泥棒みたいな格好だな。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "でも、この手ぬぐいは、お爺さんの頭の温かさが、まだ残っています。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "あの人は、自分の頭を雪にさらして、帰っていきました。笠より、ずっと重いお供えです。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "extra_skeleton",
+   "text": "……そうであったか。では、六番目に、お礼の中身を決めてもらおう。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "必要なものを、必要なだけ。米、味噌、薪、それから、お婆さんに、新しい手ぬぐいを。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "運ぶのは、わしにまかせろ。……ただ、雪が深い。峠を下る道は、凍っておる。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_skeleton",
+   "text": "石の足では、坂で止まれぬ。滑れば谷底じゃ。それでも行くか。"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "六体は、皆で手をつなぎ、凍った坂をそろそろと下る",
+     "jump": "slow"
+    },
+    {
+     "text": "六体は、大きな橇を作って、坂を一気に滑り下りる",
+     "jump": "sled",
+     "set": "sledded"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "slow"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "一歩ずつだ。わしが一番前。転んだら、皆で受け止める。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "議長、足が。……いえ、大丈夫。皆が引っぱってくれました。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "extra_skeleton",
+   "text": "夜明けまでに間に合えばよい。急ぐ恩返しは、たいてい落とし物をする。"
+  },
+  {
+   "op": "jump",
+   "to": "arrive"
+  },
+  {
+   "op": "label",
+   "id": "sled"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "橇だ！　俵を積んで、それっ！",
+   "eyes": "joy",
+   "mouth": "open"
+  },
+  {
+   "op": "nar",
+   "text": "石の地蔵を乗せた橇は、雪煙を上げて坂を駆け下り、曲がり角を二つ、勢いよく通り越した。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_skeleton",
+   "text": "止まれ、止まらぬ！　六番目、手ぬぐいで目をふさぐな！",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "ふさいでいません！　風で、ずれたんです！"
+  },
+  {
+   "op": "nar",
+   "text": "橇は、杉の木にぶつかって、ようやく止まった。俵は一つも落ちず、そこからは皆で担いで歩いた。"
+  },
+  {
+   "op": "jump",
+   "to": "arrive"
+  },
+  {
+   "op": "label",
+   "id": "arrive"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_skeleton"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "bg",
+   "src": "cottage",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "cottage"
+  },
+  {
+   "op": "nar",
+   "text": "夜明け前。小さな家の外で、ずしん、ずしんと、重い足音がする。歌声も聞こえる。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elf",
+   "pos": "right"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elf",
+   "text": "お爺さん、外で誰かが歌ってますよ。笠をくれた、爺さまの家はどこか、って。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "こんな夜中に。……戸を開けてみよう。"
+  },
+  {
+   "op": "nar",
+   "text": "戸口には、米俵、味噌樽、薪の束、そして畳んだ新しい手ぬぐいが、山のように積まれていた。"
+  },
+  {
+   "op": "if",
+   "flag": "sledded",
+   "to": "door_sled"
+  },
+  {
+   "op": "jump",
+   "to": "door_go"
+  },
+  {
+   "op": "label",
+   "id": "door_sled"
+  },
+  {
+   "op": "nar",
+   "text": "俵には杉の葉がささり、手ぬぐいの端は、少し焦げたように擦り切れていた。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elf",
+   "text": "……どなたか、ずいぶん急いで来てくださったようですね。",
+   "eyes": "fun"
+  },
+  {
+   "op": "label",
+   "id": "door_go"
+  },
+  {
+   "op": "nar",
+   "text": "遠ざかる雪道に、笠をかぶった五つの背中と、一つのほっかむりが見えた。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "……お地蔵さまだ。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elf",
+   "text": "あんな雪の中を、運んでくださったんだね。",
+   "eyes": "crying"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "手ぬぐい一枚の礼に、新しい手ぬぐいが返ってきた。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elf",
+   "text": "お爺さん、お餅がつけますよ。……そうだ、ついたら、峠へ持っていきましょう。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "うむ。お地蔵さまにも、お雑煮を。今年は、六つ、ちゃんと揃えてな。",
+   "eyes": "joy"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elf"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "売れ残りの笠と、一枚の手ぬぐい。お礼は、それを受け取ったお地蔵さまが、自分たちで相談して決めました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "峠の地蔵の手ぬぐいは、その後も毎年、少しずつ新しくなったそうです。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "笠地蔵、雪の夜の会議は、ここで閉会。皆さま、よいお年を。",
+   "eyes": "joy"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

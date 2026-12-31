@@ -1,0 +1,666 @@
+{
+ "meta": {
+  "id": "the-purloined-letter",
+  "title": "盗まれた手紙 ―見える場所の秘密―",
+  "original": "Edgar Allan Poe, The Purloined Letter（原作著作権消滅）",
+  "adaptation": "moderate",
+  "format": "v3",
+  "minutes": 14,
+  "synopsis": "王族の秘密を握る手紙が大臣Dに盗まれる。警視総監は徹底捜索しても発見できず、デュパンは相手が警察の方法を予測すると考える。訪問先で、わざと汚して置かれた手紙を見抜き交換する。",
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "デュパン",
+   "actor": "rei_trackcape",
+   "costume": "default"
+  },
+  {
+   "role": "語り手",
+   "actor": "nono_whitecat",
+   "costume": "default"
+  },
+  {
+   "role": "警視総監",
+   "actor": "kurogane",
+   "costume": "default"
+  },
+  {
+   "role": "大臣D",
+   "actor": "nibulus",
+   "costume": "default"
+  },
+  {
+   "role": "王妃",
+   "actor": "mei",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "study": "bg/dupin-study-2048x1152.webp",
+  "palace": "bg/royal-chamber-2048x1152.webp",
+  "search": "bg/minister-search-plan-2048x1152.webp",
+  "minister": "bg/minister-apartment-2048x1152.webp",
+  "exchange": "bg/letter-exchange-window-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "何かを隠すなら、どこに隠しますか。引き出しの奥、床板の下、本のページの間……。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "エドガー・アラン・ポーの『盗まれた手紙』。世界で最初の名探偵のひとり、デュパンの物語です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "警察が家じゅうを百回探しても見つからない、一通の手紙。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "その手紙は、じつは、誰にでも見える場所にありました。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "study",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "study"
+  },
+  {
+   "op": "nar",
+   "text": "パリ、暗い書斎。暖炉のそばで、デュパンと友人がパイプをくゆらせている。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_trackcape",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "nono_whitecat",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "nono_whitecat",
+   "text": "デュパン、灯りをつけようか。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "いや、考え事をするには、暗いほうがいい。",
+   "eyes": "closed"
+  },
+  {
+   "op": "nar",
+   "text": "扉を叩く音。パリ警視総監Gが、困りきった顔で入ってきた。"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "デュパン君、また知恵を貸してもらいたい。ごく単純な事件なのだ。単純すぎて、かえって困っている。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "単純すぎるから困る、というのは、よくあることです。",
+   "eyes": "fun"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_trackcape"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_whitecat"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "bg",
+   "src": "palace",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "palace"
+  },
+  {
+   "op": "nar",
+   "text": "宮廷の私室。ある貴婦人が手紙を読んでいるところへ、夫と、大臣Dが入ってきた。"
+  },
+  {
+   "op": "show",
+   "actor": "mei",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "mei",
+   "text": "……読みかけの手紙を、隠す暇がない。テーブルの上に、表を伏せて置くしかない。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "show",
+   "actor": "nibulus",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "ご機嫌うるわしゅう。……おや、その手紙の筆跡に、見覚えが。",
+   "eyes": "fun"
+  },
+  {
+   "op": "nar",
+   "text": "大臣は、ポケットから似た手紙を出して、しばらく公務の話をしたあと、テーブルの手紙を取り替えて出ていった。"
+  },
+  {
+   "op": "say",
+   "actor": "mei",
+   "text": "見ていたのに、止められなかった。夫の前で、あの手紙のことを口にするわけにはいかない。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "mei",
+   "text": "あの人は、これから手紙を盾に、私を思いのままに操るつもりだわ。"
+  },
+  {
+   "op": "hide",
+   "actor": "mei"
+  },
+  {
+   "op": "hide",
+   "actor": "nibulus"
+  },
+  {
+   "op": "bg",
+   "src": "search",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "search"
+  },
+  {
+   "op": "nar",
+   "text": "警視庁の一室。大臣の屋敷の図面、針、拡大鏡、分解した椅子の脚が並んでいる。"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "rei_trackcape",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "nono_whitecat",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "大臣が留守の夜、三か月かけて屋敷を調べた。床板をはがし、壁紙の継ぎ目を顕微鏡で見た。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "椅子の脚に穴を開け、本は全部のページをめくり、絨毯の下も、鏡の裏も見た。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_whitecat",
+   "text": "それでも、見つからない。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "大臣自身も、二度、追いはぎに見せかけて身体検査をした。手紙はない。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "総監、その大臣は詩人でもありましたね。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "詩人？　ああ、詩も書く。だから少し頭がおかしいのだ。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "詩人で、数学者。……警察のやり方を、よく知っている男だ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "手紙が見つかったら、五万フランの謝礼を出してもいい。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "では、今ここで小切手を書いてください。手紙は、私の手から、王妃さまへお返しします。"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_trackcape"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_whitecat"
+  },
+  {
+   "op": "nar",
+   "text": "総監が、小切手を残して、転がるように帰っていったあと。"
+  },
+  {
+   "op": "show",
+   "actor": "nono_whitecat",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "rei_trackcape",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "nono_whitecat",
+   "text": "デュパン、どうして見つけられたんだい。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "警視総監は、自分ならどこに隠すかを考えて探した。床下、椅子の脚、壁の中。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "だが大臣は、警察がそう探すことを知っている。だから、どこにも隠さなかった。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_whitecat",
+   "text": "隠さなかった？",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "地図の上で、いちばん見つけにくい文字は、いちばん大きく書かれた国の名前だ。大きすぎて、目に入らない。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_whitecat"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_trackcape"
+  },
+  {
+   "op": "bg",
+   "src": "minister",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "minister"
+  },
+  {
+   "op": "nar",
+   "text": "数日前。大臣Dの客間。豪華だが散らかっている。デュパンは、色眼鏡をかけて訪問した。"
+  },
+  {
+   "op": "show",
+   "actor": "nibulus",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "rei_trackcape",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "デュパン君、珍しいね。最近、目を悪くしたのかい。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "光がまぶしくて。……色眼鏡の奥なら、どこを見ているか、相手には分からない。"
+  },
+  {
+   "op": "nar",
+   "text": "暖炉の上に、安っぽい紙差しが下がっていた。名刺が数枚と、汚れて半分破れかけた手紙が一通。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "宛名の筆跡は、女のように細い。封印は黒く大きい。破れ目は、わざとつけたように不自然だ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "裏返して、折り直して、汚してある。持ち主が大事にしていない、ただの紙くずに見えるように。"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "何か、面白いものでもあったかい。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "いいえ。あなたの部屋は、いつも、とても趣味がいい。"
+  },
+  {
+   "op": "hide",
+   "actor": "nibulus"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "嗅ぎたばこ入れを、わざと置き忘れていく。明日、取りに来る口実だ。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_trackcape"
+  },
+  {
+   "op": "bg",
+   "src": "exchange",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "exchange"
+  },
+  {
+   "op": "nar",
+   "text": "その翌日。大臣の客間で、デュパンが話していると、窓の外で銃声と叫び声が上がった。"
+  },
+  {
+   "op": "show",
+   "actor": "nibulus",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "rei_trackcape",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "何事だ！",
+   "eyes": "surprise"
+  },
+  {
+   "op": "nar",
+   "text": "大臣が窓へ駆け寄ったすきに、デュパンは紙差しへ手を伸ばした。その瞬間、大臣が、振り返りかけた。"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "……デュパン君、君も見たまえ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "ええ、今、参ります。……眼鏡が、ずれまして。"
+  },
+  {
+   "op": "nar",
+   "text": "大臣がまた窓の外へ目を戻す。デュパンは、手紙を抜き取り、そっくりに作った偽物と入れ替えた。指先が、わずかに震えていた。"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "デュパンは、偽物の手紙に一行だけ書き添える",
+     "jump": "m_note"
+    },
+    {
+     "text": "デュパンは、何も書かずに入れ替える",
+     "jump": "m_blank"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "m_note"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "偽物の中に、ひとこと。大臣は、いつかこれを開いて、誰の仕業か知るだろう。",
+   "eyes": "closed"
+  },
+  {
+   "op": "jump",
+   "to": "m_back"
+  },
+  {
+   "op": "label",
+   "id": "m_blank"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "何も書かない。大臣が気づくのは、手紙を使おうとした、まさにその瞬間だ。"
+  },
+  {
+   "op": "label",
+   "id": "m_back"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "ただの酔っぱらいが、空砲を撃っただけだった。騒がせたね。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "物騒な世の中です。では、私はこれで。"
+  },
+  {
+   "op": "hide",
+   "actor": "nibulus"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_trackcape"
+  },
+  {
+   "op": "show",
+   "actor": "nono_whitecat",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "rei_trackcape",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "nono_whitecat",
+   "text": "窓の外の騒ぎは、君が雇った男かい。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "お察しのとおり。……大臣は、手紙がまだ手元にあると思って、強気のまま王妃を脅すだろう。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "そして、手紙を出そうとしたとき、自分の足元が崩れる。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "nono_whitecat",
+   "text": "隠すなら、見える場所。探すなら、相手の頭の中。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "総監は、手紙を探した。私は、大臣を探した。それだけの違いだよ。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_whitecat"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_trackcape"
+  },
+  {
+   "op": "show",
+   "actor": "mei",
+   "pos": "right"
+  },
+  {
+   "op": "show",
+   "actor": "rei_trackcape",
+   "pos": "left"
+  },
+  {
+   "op": "bg",
+   "src": "palace",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "palace"
+  },
+  {
+   "op": "nar",
+   "text": "宮殿の奥の一室。王妃が、ベールの奥から、デュパンの差し出した手紙を受け取った。"
+  },
+  {
+   "op": "say",
+   "actor": "mei",
+   "text": "……あの日のまま。誰かが、中を改めた跡もない。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "中身は、読んでおりません。見える場所に隠されたものを、見つけるのが仕事。読むのは、仕事ではありませんので。"
+  },
+  {
+   "op": "say",
+   "actor": "mei",
+   "text": "大臣は、この一枚で、一年、わたくしの眠りを奪いました。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "mei",
+   "text": "……あなたは、一度も開けずに、それを返してくださった。"
+  },
+  {
+   "op": "nar",
+   "text": "王妃は、手紙を、庭の火鉢にくべた。紙は、あっけなく、灰になった。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "一年の重さも、燃えれば、一枚分です。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "mei"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_trackcape"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "『盗まれた手紙』、これにて幕です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "警察は家じゅうを探し尽くしました。でも手紙は、汚れた紙くずの顔をして、暖炉の上にぶら下がっていました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "大事なものほど、目の前にありすぎて、見えなくなることがあります。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "なくしものが見つからないときは、いちばん目立つ場所を、もう一度だけ見てみてください。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

@@ -1,0 +1,894 @@
+{
+ "meta": {
+  "id": "sonezaki",
+  "title": "曽根崎心中 ―ことばの証文―",
+  "original": "近松門左衛門『曽根崎心中』（著作権消滅）",
+  "adaptation": "moderate",
+  "format": "v3",
+  "minutes": 19,
+  "synopsis": "醤油屋の手代・徳兵衛は、友に貸した金を証文ごと踏み倒され、逆に騙りの汚名を着せられる。頼れるのは遊女のお初だけ。二人を追いつめたものを、言葉で見つめる。観客は、お初が最後に何を望むかを選ぶ。",
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "お初",
+   "actor": "yui",
+   "costume": "default"
+  },
+  {
+   "role": "徳兵衛",
+   "actor": "rei_kimono",
+   "costume": "default"
+  },
+  {
+   "role": "九平次",
+   "actor": "nibulus",
+   "costume": "default"
+  },
+  {
+   "role": "主人",
+   "actor": "extra_elder",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "market": "bg/market-2048x1152.webp",
+  "loan": "bg/loan-2048x1152.webp",
+  "shrine": "bg/shrine-2048x1152.webp",
+  "street": "bg/street-2048x1152.webp",
+  "forest": "bg/forest-2048x1152.webp",
+  "darkstage": "bg/darkstage-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "元禄十六年、大坂。実際に起きた出来事を、近松門左衛門がひと月足らずで芝居にしました。『曽根崎心中』です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "醤油屋の手代、徳兵衛と、遊女のお初。二人は、互いのほかに頼れるもののない恋人でした。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "今夜の舞台は、二人の最期を美しい夢として飾りません。何が二人を追い詰めたのかを、見つめます。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "最後の場面は、暗い舞台の上で、言葉だけで描きます。どうぞ、最後までお聞きください。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "market",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "market"
+  },
+  {
+   "op": "nar",
+   "text": "堂島の町。朝の人通りの中で、お初と徳兵衛が、ひそやかに言葉を交わしている。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "徳兵衛さん、このところ、ちっとも顔を見せてくれなかった。何かあったの。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "主人で叔父の九右衛門さまが、縁談を決めてしまった。おかみさんの姪と、夫婦になれと。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "断ると言ったら、叔父は怒って、もう継母に持参金の銀を渡したと言う。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "その銀を返さなければ、大坂から追い出す、と。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "それで、どうしたの。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "継母の村まで行って、銀を取り返してきた。これを叔父に返せば、縁談は白紙だ。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "よかった……。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "私を選ぶなら、勢いではなく、明日の暮らしまで考えて。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "分かっている。金を返して、筋を通す。それから、迎えに来る。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "約束よ。……この前の観音巡り、楽しかった。三十三の札所を、一緒に回れたらいいのに。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "いつか回ろう。白い笈摺を着て、二人で。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "いつか、という言葉が、怖いの。遊女の身は、明日のことも自分で決められないから。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "私が決める。お前の明日も、私の明日も。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "徳兵衛さんの言葉は、いつも少し早足ね。でも、その早足が、好き。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "叔父の店に奉公に上がったのは、九つのときだった。真面目だけが取り柄だと、よく言われた。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "真面目に働けば、いつか報われる。そう信じて、十五年。……その十五年を、今度はお前のために使いたい。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "十五年分の真面目を、私に。ありがたくて、もったいない。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "銀は、いつ叔父さまに返すの。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "月末だ。あと四日。それまで、私が肌身離さず持っている。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "店の朋輩たちが、徳兵衛さんのことを、まじめすぎる人だって笑うの。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "でも、遊女の私に、嘘をひとつもつかない人なんて、ほかにいない。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "嘘をつくのが下手なだけだ。……そろそろ行かないと、店の者に見つかる。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "気をつけて。人ごみの中では、銀の包みを懐の奥に。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "bg",
+   "src": "loan",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "loan"
+  },
+  {
+   "op": "nar",
+   "text": "生玉神社の境内。茶屋の床几に、徳兵衛の友人、油屋の九平次が座っている。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "nibulus",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "徳兵衛、ちょうどいい所で会った。実は、月末の支払いに、どうしても銀が足りない。"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "三日だけ、貸してくれないか。証文も書く。判も押す。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "これは叔父に返す大事な銀だ。だが、お前とは兄弟同然の仲だ。……三日だけだぞ。"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "恩に着る。この証文を持っていてくれ。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "月末には、叔父に返さねばならぬ銀だ。必ず、三日目の朝には。"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "分かってる、分かってる。俺とお前の仲で、嘘をつくものか。"
+  },
+  {
+   "op": "hide",
+   "actor": "nibulus"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "九平次は、昔から、困ると俺のところへ来た。そのたびに、ちゃんと返してくれた。今度も、大丈夫だ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……叔父には、もう少し待ってもらおう。三日だけ。三日なら、何とかなる。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "nibulus",
+   "pos": "right"
+  },
+  {
+   "op": "nar",
+   "text": "三日後。同じ境内。九平次は、仲間を連れて、上機嫌で歩いている。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "九平次、約束の日だ。預けた銀を、返してくれ。"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "銀？　何の話だ。借りた覚えはない。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "証文がある。お前の判も押してある。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "その判は、三日前に落として、町に届け出たものだ。お前、拾った判で、偽の証文を作ったな。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "何を言う！　お前が、自分で押したんじゃないか！",
+   "eyes": "anger"
+  },
+  {
+   "op": "nar",
+   "text": "九平次の仲間たちが、徳兵衛を取り囲み、殴り倒した。見物人たちは、遠巻きに見ているだけだった。"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "皆さん、聞いてくれ。この男は、偽の証文で、人から銀をだまし取ろうとしたんだ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "証文と印があっても、声の大きい方が勝つのか……。",
+   "eyes": "crying"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "三日前、この境内で、お前は手を合わせて頼んだ。恩に着る、と言ったその口で。"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "夢でも見たんだろう。皆さん、この男は、酒に酔っているようだ。",
+   "eyes": "fun"
+  },
+  {
+   "op": "nar",
+   "text": "見物人たちは、顔を見合わせ、九平次の大きな声のほうへ、少しずつうなずいた。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "誰も、見ていなかったのか。……いや、見ていても、口をつぐむのか。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "nar",
+   "text": "九平次たちは、笑いながら去っていった。境内には、破れた証文と、徳兵衛だけが残された。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "叔父に、何と言えばいい。銀を、友に貸して、その友に、詐欺師にされたと。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "誰が信じる。真面目だけが取り柄の手代が、偽の証文を作ったと、町じゅうが言うだろう。",
+   "eyes": "crying"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "名を汚された商人は、もう二度と、大坂で商いはできない。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "hide",
+   "actor": "nibulus"
+  },
+  {
+   "op": "bg",
+   "src": "shrine",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "shrine"
+  },
+  {
+   "op": "nar",
+   "text": "その夜、天満屋。お初のいる遊女屋の店先。徳兵衛は、人目を避けて、縁の下に身を潜めている。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "徳兵衛さんは、縁の下にいる。……声を出せないなら、足先で答えて。"
+  },
+  {
+   "op": "nar",
+   "text": "お初は、店先の縁に腰をかけ、着物の裾の陰に、そっと素足を下ろした。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "町じゅうが、あの人を詐欺師だと言っている。でも、私は信じている。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "生玉で殴られたと聞いた。顔に傷を負って、どこかへ姿を消したと。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "私は、店から一歩も出られない。迎えに行くことも、探すこともできない身。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "nar",
+   "text": "縁の下から、冷たい手が、お初の足首にそっと触れた。"
+  },
+  {
+   "op": "show",
+   "actor": "nibulus",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "お初さん、聞いたかい。徳兵衛は、偽の証文で、人をだまそうとした男だ。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "あんな男は捨てて、俺を選べばいい。銀なら、いくらでもある。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "人の信用を奪った口で、愛まで買えると思わないで。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "強がっても、徳兵衛はもう、大坂では生きていけないさ。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "あの人が生きていけないのなら、それは、あなたのような人が、嘘を大声で言うからよ。"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "遊女のくせに、口の減らない女だ。今夜は帰る。だが、そのうち、お前のほうから頭を下げてくるさ。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "縁の下で、手が、ぎゅっと握られた。……泣いているのね。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "nibulus"
+  },
+  {
+   "op": "nar",
+   "text": "縁の下の手が、かすかに震えていた。お初は、その手に、自分の足をそっと押し当てた。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "分かっている。今夜、ここを抜け出す。……そういう意味で、いいのね。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "right"
+  },
+  {
+   "op": "nar",
+   "text": "天満屋の主人が、帳場から顔を出し、今夜は早く休めとお初に告げた。徳兵衛を店に近づけるな、とも。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "はい、旦那さま。……今夜は、少し、頭が痛みますので。"
+  },
+  {
+   "op": "nar",
+   "text": "主人は、何も気づかぬふりをして、奥へ引っ込んだ。気づいていたのかもしれない。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "bg",
+   "src": "street",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "street"
+  },
+  {
+   "op": "nar",
+   "text": "真夜中の大坂の町。夜回りの拍子木の音が、遠く響いている。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "町じゅうが、私を詐欺師と呼ぶ。働く場所も、戻る家も、もうない。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "世間の声は大きい。でも、私たちの命より正しいわけではない。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "叔父に返す銀もない。証文は偽物にされた。どこへ訴えても、九平次の仲間が嘘を言う。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "逃げる道、生きて訴える道、終わらせる道。……頭の中で、三つの道が争っている。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "今夜の決断を、美しい物語にしてごまかさないで。お初、お前だけでも、逃げてくれ。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "逃げてどこへ行くの。年季が明けるまで、私は天満屋のもの。逃げれば、追手がかかる。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "私が、もう少し強ければ。もう少し、ずる賢ければ。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "ずる賢いあなたなら、好きにならなかった。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "いや。あなたを置いていく道なら、どれも選ばない。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "奉行所へ行けば、九平次の嘘が分かるかもしれない。でも、判はあいつが先に届け出ている。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "偽の判を作った詐欺師として、牢に入れられるのは、あなたのほう。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "正しいことを言う口を、誰も聞いてくれない。この町の仕組みが、そうなっている。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "誰か一人でも、あなたの話を最後まで聞いてくれる人がいたら……。"
+  },
+  {
+   "op": "nar",
+   "text": "二人は、手を取り合って、店の戸をそっと開け、曽根崎の森の方へ歩き出した。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "bg",
+   "src": "forest",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "forest"
+  },
+  {
+   "op": "nar",
+   "text": "曽根崎の森。夜明け前の暗さ。遠くで、七つの鐘が鳴りはじめる。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "この森は静かすぎて、町の苦しみまで、夢に見える。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "夢ではない。だから最後まで、互いの名を呼ぼう。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "七つの鐘のうち、六つが鳴った。残る一つが、今生の鐘。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "恐ろしい。愛しているからこそ、恐ろしい。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "私もだ。勇気ではなく、追い詰められた弱さも抱えている。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "お初、生玉の観音巡りの約束を、果たせなかった。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "心の中で、もう回ったわ。三十三の札所を、あなたと二人で。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "叔父にも、継母にも、詫びたい。九平次の嘘を、晴らしたかった。",
+   "eyes": "crying"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "晴らせなかったことを、誰かが覚えていてくれたら、それでいい。"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "お初は、二人の身の潔白を書き残そうと言う",
+     "jump": "m_write"
+    },
+    {
+     "text": "お初は、黙って徳兵衛の手を握る",
+     "jump": "m_hold"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "m_write"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "二人の真実を、言葉で残して。九平次の嘘を、誰かが、いつか読むように。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "帯に書きつけておこう。徳兵衛は人をだましていない、と。"
+  },
+  {
+   "op": "jump",
+   "to": "m_dark"
+  },
+  {
+   "op": "label",
+   "id": "m_hold"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "言葉は、もう要らない。あなたの手が、まだ温かい。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "その温かさだけで、十分だ。"
+  },
+  {
+   "op": "label",
+   "id": "m_dark"
+  },
+  {
+   "op": "nar",
+   "text": "夜が、明けようとしていた。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "bg",
+   "src": "darkstage",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "darkstage"
+  },
+  {
+   "op": "nar",
+   "text": "非写実の終幕。灯りは落ち、二人の姿は影になる。森の木も、鐘の音も、もう見えない。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "観客の皆さん、これは、死を勧める場面ではありません。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "助けを求める道が閉ざされた時代の、痛みの証言です。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "証文は偽物にされ、訴えは聞かれず、声の大きい嘘が、町を覆いました。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "私たちを、恋の理想にしないでください。追い詰めた仕組みを、覚えてください。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "暗転の先で、生きる人が、声を上げられる世を願います。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "私たちが森へ歩いたのは、聞いてくれる人が、ひとりもいなかったからです。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "天満屋の主人も、生玉の見物人も、本当は、何かに気づいていたのかもしれない。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "気づいた人が、ひと言だけ声をかけてくれていたら、私たちは、別の道を歩けたかもしれない。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "今、苦しい人がいたら、どうか、誰かにその苦しさを話してください。道は、ひとつではありません。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "そして、苦しそうな人を見かけたら、どうか、ひと言だけ、声をかけてあげてください。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "『曽根崎心中』、これにて幕です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "二人を追い詰めたのは、恋ではなく、偽の証文と、それを信じた町の大きな声でした。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "三百年前の大坂には、二人の言葉を聞いてくれる場所がありませんでした。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "今の私たちには、話を聞いてくれる人や場所があります。苦しいときは、ひとりで抱えずに、誰かに声をかけてください。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

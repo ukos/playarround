@@ -1,0 +1,657 @@
+{
+ "meta": {
+  "id": "prometheus-fire",
+  "title": "プロメテウスと人間への火 ―葦の灯―",
+  "original": "ギリシャ神話「プロメテウス」（古典）",
+  "adaptation": "moderate",
+  "format": "v3",
+  "minutes": 18,
+  "synopsis": "プロメテウスは弱い人間へ技術と希望を与えようとし、供犠の分配でゼウスを欺く。火を奪われた人間のため、太陽の火を葦へ隠して持ち帰る。ゼウスは彼を岩へ縛り、鷲に肝臓を食わせる。",
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "プロメテウス",
+   "actor": "rei_rider",
+   "costume": "default"
+  },
+  {
+   "role": "ゼウス",
+   "actor": "homura",
+   "costume": "default"
+  },
+  {
+   "role": "人間の娘",
+   "actor": "yui",
+   "costume": "default"
+  },
+  {
+   "role": "ヘラクレス",
+   "actor": "iwao",
+   "costume": "default"
+  },
+  {
+   "role": "鷲",
+   "actor": "kurogane",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "earth": "bg/fireless-earth-2048x1152.webp",
+  "olympus": "bg/olympus-flame-2048x1152.webp",
+  "reed": "bg/reed-fire-theft-2048x1152.webp",
+  "rock": "bg/prometheus-rock-2048x1152.webp",
+  "release": "bg/first-hearth-dawn-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "寒い夜、ストーブの前で手を温めるとき、その火がどこから来たか考えたことはありますか。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "ギリシャ神話では、火はもともと神々だけのものでした。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "それを人間に渡した神がいます。名はプロメテウス。「先に考える者」という意味です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "葦の茎の中に隠された、小さな灯の物語。どうぞご覧ください。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "earth",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "earth"
+  },
+  {
+   "op": "nar",
+   "text": "火のない人間の集落。人々は洞穴で肩を寄せ合い、冬の夜を震えながら過ごしている。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "冷たい肉を、歯でかじるしかない。夜は獣の声が近い。弟が、熱を出している。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "show",
+   "actor": "rei_rider",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "寒いだろう。お前たちを土から形づくったのは、この私だ。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "あなたは……誰？",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "プロメテウス。神々の中では、少し変わり者のティターンだ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "獣には牙を、鳥には翼を配ったが、人間に配るものが何も残らなかった。私の弟が、配る順番を間違えたのでな。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "私たちは、牙も翼もない。だから、こうして震えているのね。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "だから、私が考える。お前たちに足りないものを。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_rider"
+  },
+  {
+   "op": "bg",
+   "src": "olympus",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "olympus"
+  },
+  {
+   "op": "nar",
+   "text": "神々の高殿。中央の炉に、決して消えない火が燃えている。主神ゼウスが玉座にいる。"
+  },
+  {
+   "op": "show",
+   "actor": "homura",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "プロメテウス。人間どもが神々へ捧げる供え物を、どう分けるか決めよと言ったな。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_rider",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "はい。ここに二つの包みがございます。好きなほうをお選びください。"
+  },
+  {
+   "op": "nar",
+   "text": "一つの包みは脂身で美しく包まれ、もう一つは胃袋の皮で見苦しく包まれていた。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "もちろん、美しいほうだ。",
+   "eyes": "fun"
+  },
+  {
+   "op": "nar",
+   "text": "美しい包みの中身は骨ばかり。見苦しい包みの中に、肉がたっぷり入っていた。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "……プロメテウス。わしを欺いたな。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "人間は肉を食べなければ生きられません。神々は、煙の香りだけで足りるはずです。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "ならば罰だ。人間から、火を取り上げる。肉は手に入れても、生で食うがよい。",
+   "eyes": "anger",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "……火を。冬が、来るというのに。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "homura"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_rider"
+  },
+  {
+   "op": "bg",
+   "src": "earth",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "earth"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "弟の熱が下がらない。雪が、洞穴の中まで吹き込んでくる。",
+   "eyes": "crying"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "どうして神さまは、私たちに火をくれないの。どうして、冷たくするの。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "bg",
+   "src": "reed",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "reed"
+  },
+  {
+   "op": "nar",
+   "text": "夕日の葦原。プロメテウスが、一本の太い葦を切り取っている。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_rider",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "オオウイキョウの茎。外は青く硬く、中は柔らかい髄が詰まっている。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "この中に火を入れれば、外からは見えない。ゆっくり燃えて、長く持つ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "ゼウスに逆らえば、私はただでは済まない。……先に考える者には、それもよく見えている。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "それでも、凍える子どもを、ただ見ていることはできない。"
+  },
+  {
+   "op": "nar",
+   "text": "プロメテウスは太陽の車が通り過ぎる瞬間に、葦の先をそっと差し出した。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "……ついた。小さな、赤い灯。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "nar",
+   "text": "葦の中で、火は息をひそめるように燃え続けた。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_rider"
+  },
+  {
+   "op": "bg",
+   "src": "earth",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "earth"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "rei_rider",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "手を出してごらん。熱いから、近づけすぎないように。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "明るい……温かい……。これが、火？",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "薪をくべれば大きくなる。石で囲めば、風に消されない。肉を焼けば、柔らかくなる。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "土を焼けば器ができる。金属を溶かせば道具ができる。火は、お前たちの牙と翼の代わりだ。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "弟が、目を開けた。手が、温かくなってる。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "ただし、気をつけるんだ。火は家も森も焼く。守る力と同じだけ、壊す力がある。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "使い方を、間違えないようにする。……約束する。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_rider"
+  },
+  {
+   "op": "bg",
+   "src": "rock",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "rock"
+  },
+  {
+   "op": "nar",
+   "text": "カウカソスの岩山。雲の上の断崖に、プロメテウスが鎖で縛りつけられている。"
+  },
+  {
+   "op": "show",
+   "actor": "homura",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "rei_rider",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "火を盗んだ罰だ。お前は、永遠にここで鎖につながれる。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "毎日、鷲がお前の肝臓をついばむ。夜になれば、肝臓はまた元に戻る。終わりはない。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "構いません。人間は、もう火を持っている。あなたにも、取り上げることはできない。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "謝れば、許してやらぬこともない。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "謝れば、火を渡したことを、間違いだったと認めることになる。それは、できません。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "homura"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "center"
+  },
+  {
+   "op": "nar",
+   "text": "大きな鷲が、空から舞い降りてきた。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "……昼が、こんなに長いとは思わなかった。",
+   "eyes": "crying"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "遠くの谷に、煙が見える。人間の村の、炉の煙だ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "あの煙が上がっているかぎり、私は、この痛みを選んだことを悔やまない。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_rider"
+  },
+  {
+   "op": "bg",
+   "src": "release",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "release"
+  },
+  {
+   "op": "nar",
+   "text": "何千年もの時が流れたある朝。たくましい男が、岩山を登ってきた。"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "あなたが、火をくれた神か。私はヘラクレス。旅の途中で、あなたの話を聞いた。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_rider",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "……人の子か。こんな所まで、何をしに来た。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "鎖を切りに来た。鷲は、もう射落とした。"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "ヘラクレスは、すぐに鎖を断ち切る",
+     "jump": "m_cut"
+    },
+    {
+     "text": "ヘラクレスは、まずゼウスに許しを求めに行く",
+     "jump": "m_ask"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "m_cut"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "何千年分の重さだろうと、知ったことか！",
+   "eyes": "anger",
+   "mouth": "open"
+  },
+  {
+   "op": "nar",
+   "text": "何千年もの鎖が、ヘラクレスの一撃で砕け散った。"
+  },
+  {
+   "op": "jump",
+   "to": "m_free"
+  },
+  {
+   "op": "label",
+   "id": "m_ask"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "ゼウスの息子として、父に頼んできた。もう十分だ、と。父も、うなずいた。"
+  },
+  {
+   "op": "nar",
+   "text": "そしてヘラクレスは、鎖を断ち切った。"
+  },
+  {
+   "op": "label",
+   "id": "m_free"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "……立てる。足が、震えている。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "下の村へ行こう。あなたが渡した火で、今では誰もが温かい飯を食っている。"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_rider"
+  },
+  {
+   "op": "nar",
+   "text": "何千年ものち。あの娘の、ずっと後の子孫の家。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "rei_rider",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "いらっしゃい。……私の家の炉に、ずっと昔から伝わる話があるの。葦の茎で火を運んだ神さまの話。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "その神は、ずいぶん無茶をしたらしいな。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "でも、そのおかげで、私たちは冬を越せた。ここに座って。いちばん温かい席よ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "……いい火だ。家を焼いていない。人を温めている。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_rider"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "『プロメテウスと人間への火』、これにて幕です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "先に考える神は、自分が罰を受けることも分かっていて、火を渡しました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "そして火には、温める力と焼く力の両方があると、ちゃんと言い添えました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "今夜、台所のコンロに火をつけたら、それが人を温める火であるように。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

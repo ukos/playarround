@@ -1,0 +1,700 @@
+{
+ "meta": {
+  "id": "island-doctor-moreau",
+  "title": "モロー博士の島 ―法を唱える獣たち―",
+  "original": "H. G. Wells, The Island of Doctor Moreau（原典著作権消滅）",
+  "adaptation": "moderate",
+  "format": "v3",
+  "minutes": 21,
+  "synopsis": "プレンディックは漂流後、モンゴメリーと動物を積む船で島へ渡る。モローは手術で獣を人に近づけ、法の唱和で本能を抑えていた。脱走した豹人間、モローの死、法の崩壊を経て、プレンディックは筏で逃れる。",
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "プレンディック",
+   "actor": "rei_casual",
+   "costume": "default"
+  },
+  {
+   "role": "モロー博士",
+   "actor": "extra_wizard",
+   "costume": "default"
+  },
+  {
+   "role": "モンゴメリー",
+   "actor": "yui",
+   "costume": "default"
+  },
+  {
+   "role": "獣人の語り手",
+   "actor": "gou",
+   "costume": "default"
+  },
+  {
+   "role": "ムリング",
+   "actor": "kurogane",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "raft": "bg/moreau-raft-2048x1152.webp",
+  "compound": "bg/moreau-compound-2048x1152.webp",
+  "house": "bg/house-of-pain-2048x1152.webp",
+  "law": "bg/beast-people-law-2048x1152.webp",
+  "collapse": "bg/moreau-island-collapse-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "南の海の、どの地図にも載っていない小さな島。今夜はそこへ流れ着いた男のお話です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "H・G・ウェルズの『モロー博士の島』。百年以上前に書かれた、科学と生き物の物語。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "島には、人の言葉で「掟」を唱える獣たちが暮らしています。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "怖い場面は音と影だけでお見せします。人と獣の境目について、少し考えてみてください。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "raft",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "raft"
+  },
+  {
+   "op": "nar",
+   "text": "照りつける太平洋。小さなボートの上で、男が唇を割って横たわっている。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "エドワード・プレンディック。商船が沈み、ボートで何日漂ったか、もう数えていない。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "水がない。舌が、口の中で革のように固くなっている。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "nar",
+   "text": "一隻の小さな船が近づいてきた。甲板には、檻に入った犬や兎、ピューマまで積まれている。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "生きてるか？　しっかりしろ、水を飲め。ゆっくりだ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "……ありがとう。あなたは。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "モンゴメリー。医学をかじった、まあ助手のようなものだ。この船で、島へ動物を運んでいる。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "島？　こんなにたくさんの動物を、何のために。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "それは……着いてから、博士に聞いてくれ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "島へ着いたら、これを持っていてくれ。護身の銃だ。……獣が出る。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "bg",
+   "src": "compound",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "compound"
+  },
+  {
+   "op": "nar",
+   "text": "白い砂浜の奥に、高い柵で囲まれた施設。妙な姿の島民たちが、荷を運んでいる。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "島の人たちは、歩き方がどこかおかしい。腕が長すぎたり、顔が前に出すぎたり。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_wizard",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "ようこそ、プレンディック君。私はモロー。ロンドンでは、少しばかり有名だった男だ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "モロー……十年前、動物実験の残酷さで告発され、イギリスを追われた生理学者。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "覚えていてくれて光栄だ。ここでは誰にも邪魔されずに、研究を続けられる。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "あの扉の奥の部屋には、決して入らないでくれたまえ。君のためだ。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_wizard"
+  },
+  {
+   "op": "bg",
+   "src": "house",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "house"
+  },
+  {
+   "op": "nar",
+   "text": "夜。施設の奥の部屋から、長く、苦しげな鳴き声が、何度も聞こえてくる。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "ピューマの声だ。……いや、だんだん、人の悲鳴のように聞こえてくる。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "眠れない。耳をふさいでも、壁を通して響いてくる。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "もう我慢できない。扉の向こうで、何が行われているのか、確かめなければ。",
+   "eyes": "anger"
+  },
+  {
+   "op": "nar",
+   "text": "扉の隙間から、白い布に包まれた何かが見えた。モローが振り向いた。プレンディックは走って逃げた。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "島の住人たちは……人間を、獣に変えられたのか？　次は、私の番か？",
+   "eyes": "surprise"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "bg",
+   "src": "law",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "law"
+  },
+  {
+   "op": "nar",
+   "text": "密林の奥の谷。洞窟の前に獣人たちが輪になり、声を合わせて何かを唱えている。"
+  },
+  {
+   "op": "show",
+   "actor": "gou",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "掟を唱えよ。四つ足で歩くべからず。それが掟。我らは人ではないか。"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "水は舌ですするな。両手ですくえ。人は、そうする。"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "木の皮を爪ではがすな。肉も魚も口にするな。守れば、我らは人のまま。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "あなたたちは、もとは人間だったのか？"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "違う。我らは、はじめ獣だった。あの家で、手の家で、作り直された。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "掟を破ると、あの家へ戻される。痛い家へ。だから唱える。忘れないように。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "nar",
+   "text": "獣を人に変えていたのだった。人を獣にしていたのではない。プレンディックの恐怖は、形を変えた。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_wizard",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "分かっただろう。私は獣の体を切り、つなぎ、形を変えて、人に近づけている。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "痛みを与えて。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "痛みは、ただの信号だ。知識のためなら、気にすることはない。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "だが困ったことに、彼らはしばらくすると、獣に戻っていく。爪が伸び、言葉が崩れる。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "それでも、あなたは続けるのですか。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "完成させたいのだ。理性のある、完全な生き物を。"
+  },
+  {
+   "op": "hide",
+   "actor": "gou"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_wizard"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "ご主人。ムリングです。……谷で、兎が殺されています。誰かが、肉を食べた。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "豹の男です。掟を破りました。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "right"
+  },
+  {
+   "op": "nar",
+   "text": "掟を破った豹人間は捕らえられることを恐れ、森へ逃げた。"
+  },
+  {
+   "op": "nar",
+   "text": "プレンディックは、モンゴメリーから護身に渡されていた銃を握り、その目を見た。"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "プレンディックは、豹人間を楽に死なせる",
+     "jump": "m_mercy"
+    },
+    {
+     "text": "プレンディックは、豹人間を見逃す",
+     "jump": "m_free"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "m_mercy"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "あの家へ連れ戻されるくらいなら……。私は、銃の引き金を引いた。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "jump",
+   "to": "m_aftermath"
+  },
+  {
+   "op": "label",
+   "id": "m_free"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "逃げろ。……そう言いかけたとき、別の獣人が、彼に飛びかかった。"
+  },
+  {
+   "op": "label",
+   "id": "m_aftermath"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "bg",
+   "src": "collapse",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "collapse"
+  },
+  {
+   "op": "nar",
+   "text": "数日後。手術台のピューマが、鎖を引きちぎって、森へ逃げた。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_wizard",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "逃がしたか。……あれは、わしの最高の作品なのだ。連れ戻す。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "博士、森は危険です。掟を破る者が、増えています。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "わしの作った島で、わしが怖れるものなど、ない。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_wizard"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "博士！"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "……一人で、行ってしまった。"
+  },
+  {
+   "op": "nar",
+   "text": "森の奥で、ピューマの断末魔の声と、人の叫びが、重なって聞こえた。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "……声が、止んだ。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "博士が、死んだ。ピューマと相打ちになって。",
+   "eyes": "crying"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "掟は博士がいたから守られていた。痛みの家が、もうない。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "獣人たちにどう言えばいい。博士は、死なない存在だと信じさせていたのに。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "show",
+   "actor": "gou",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "手の家の主は、どこ？　掟は、まだあるの？",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "……博士は、天から見ている。掟は、まだある。"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "そう、か。でも、喉が渇く。四つ足のほうが、走りやすい。",
+   "eyes": "closed"
+  },
+  {
+   "op": "nar",
+   "text": "月日が流れ、獣人たちの言葉は崩れ、多くが四つ足に戻っていった。施設には火が回った。"
+  },
+  {
+   "op": "hide",
+   "actor": "gou"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "プレンディック、今夜は浜で飲む。獣人たちも、誘ってある。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "やめておけ。掟の崩れた獣人に、酒を渡すな。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "一杯だけだ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "駄目だ。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……あいつらも、寂しいんだよ。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "nar",
+   "text": "浜のほうで、笑い声が上がり、やがて、怒声と物音に変わった。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "……静かになった。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "モンゴメリーは、帰らなかった。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "私は筏を組み、島を離れた。波の上で、獣人たちの最後の呼び声を聞いた。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "ロンドンに戻ると、人々の顔が、あの島の住人に見えて仕方がない。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "掟を口では唱え、腹の底では獣のまま。私も、そうではないと言い切れるだろうか。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "今は郊外に住み、夜は星を眺め、本を読んで過ごしている。星は、何も唱えないから。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "『モロー博士の島』、これにて幕です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "獣に人の形と掟を与えても、心までは縫いつけられませんでした。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "そして島から戻った男は、人間の側にも、掟で抑えている獣を見てしまいました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "明るい場所に戻ったら、隣の人の笑顔を、どうか素直に信じてみてください。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

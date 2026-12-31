@@ -1,0 +1,818 @@
+{
+ "meta": {
+  "id": "theseus-minotaur",
+  "title": "テセウスとミノタウロス ―糸の帰路―",
+  "original": "ギリシャ神話「テセウスとミノタウロス」（古典）",
+  "adaptation": "moderate",
+  "format": "v3",
+  "minutes": 15,
+  "synopsis": "アテナイの若者テセウスは、供犠の一行に加わりクレタへ渡る。アリアドネから糸玉を受け、迷宮でミノタウロスを倒し、仲間を連れて脱出する。しかし帰路で白い帆へ替える約束を忘れる。",
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "アリアドネ",
+   "actor": "rei_casual",
+   "costume": "default"
+  },
+  {
+   "role": "テセウス",
+   "actor": "yui",
+   "costume": "default"
+  },
+  {
+   "role": "ミノス王",
+   "actor": "iwao",
+   "costume": "default"
+  },
+  {
+   "role": "ミノタウロス",
+   "actor": "gou",
+   "costume": "default"
+  },
+  {
+   "role": "アイゲウス王",
+   "actor": "extra_elder",
+   "costume": "default"
+  },
+  {
+   "role": "若者",
+   "actor": "shiro",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "athens": "bg/tribute-athens-2048x1152.webp",
+  "crete": "bg/minos-palace-2048x1152.webp",
+  "labyrinth": "bg/labyrinth-thread-2048x1152.webp",
+  "center": "bg/minotaur-center-2048x1152.webp",
+  "cape": "bg/aegeus-cape-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "入ったら二度と出られない迷宮。その真ん中に、牛の頭を持つ怪物が住んでいます。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "ギリシャ神話「テセウスとミノタウロス」。迷宮の名はラビュリントス。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "怪物と戦ったのは英雄ですが、生きて帰る道を作ったのは、一本の糸でした。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "そして英雄は、帰り道で、ひとつ大事な約束を忘れてしまいます。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "athens",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "athens"
+  },
+  {
+   "op": "nar",
+   "text": "アテナイの港。黒い帆を張った船が、出航を待っている。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "right"
+  },
+  {
+   "op": "nar",
+   "text": "年老いた王アイゲウスは、息子の手を握って離さなかった。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "父上、九年ごとに、七人の若者と七人の娘がクレタへ送られ、怪物の餌にされる。今年で三度目です。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "私も、その十四人の一人として行きます。そして、怪物を倒して、皆を連れて帰ります。"
+  },
+  {
+   "op": "nar",
+   "text": "王は、船の黒い帆を指さし、それから白い布を息子に手渡した。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "生きて帰るときは、黒い帆を白い帆に替える。父上は岬から、毎日、海を見ていてください。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "必ず、白い帆で帰ってきます。",
+   "eyes": "joy"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "bg",
+   "src": "crete",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "crete"
+  },
+  {
+   "op": "nar",
+   "text": "クレタの王宮。巨大な石の柱と、赤く塗られた回廊。ミノス王が、生け贄の一行を見下ろしている。"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "アテナイの子らよ。お前たちは、明日、迷宮に入る。中には、我が妃の産んだ子が待っている。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "迷宮を作った名工ダイダロスでさえ、入ったら出口が分からなくなったという。",
+   "eyes": "fun"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "私はアテナイの王子、テセウス。迷宮の怪物を倒しに来た。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "王子が自ら生け贄に？　面白い。明日、真っ先に入れてやろう。",
+   "eyes": "anger"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "……あなたが、怪物を倒すと言った人ね。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "あなたは。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "ミノス王の娘、アリアドネ。……ミノタウロスは、私の、父違いの弟。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "誰にも愛されず、暗い迷宮に閉じ込められて、人を食べることしか知らない。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "あなたを助けたい。その代わり、私をこの国から連れ出して。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "必ず連れ出します。この国の外の、明るい海へ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "これを。糸玉です。入口に端を結んで、ほどきながら進むの。帰りは、糸をたどればいい。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "それから、この短剣も。……使うなら、あの子を、長く苦しませないで。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "bg",
+   "src": "labyrinth",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "labyrinth"
+  },
+  {
+   "op": "nar",
+   "text": "巨大な迷宮。どこまでも同じ石の壁と、曲がり角。テセウスの手から、細い糸が後ろへ伸びている。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "どこを曲がっても、同じ壁です。もう、どっちから来たか分からない。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "大丈夫。糸がある。この糸が、入口までずっとつながっている。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "暗い……。生臭い匂いがする。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "怪物が近い。皆は、ここで待っていてくれ。糸を握ったまま。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "帰ってきてください。でないと、私たちも出られない。",
+   "eyes": "crying"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "帰ってくる。この糸の端を、父上の白い帆まで、つなげてみせる。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "bg",
+   "src": "center",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "center"
+  },
+  {
+   "op": "nar",
+   "text": "迷宮の中心。天井の穴から一筋の光が差し込む石の広間。牛の頭を持つ巨体が、うずくまっている。"
+  },
+  {
+   "op": "show",
+   "actor": "gou",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "……誰？　また、食べ物が来た？"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "私はテセウス。お前を倒しに来た。"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "倒す？　僕は、ここから出たことがない。母さんの顔も、ほとんど覚えてない。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "皆、僕を怪物と呼ぶ！　なら、怪物らしく食べてやる！",
+   "eyes": "anger",
+   "mouth": "open"
+  },
+  {
+   "op": "nar",
+   "text": "怪物が突進した。テセウスは横へ跳んだが、角が肩をかすめ、石の柱が砕けた。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……速い！　この巨体で。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "逃げても無駄だよ。ここは僕の家だ。曲がり角は、全部知ってる。",
+   "eyes": "fun"
+  },
+  {
+   "op": "nar",
+   "text": "テセウスの手から、糸の玉が転がり落ちた。暗い通路の奥へ、ころころと転がっていく。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……糸が！　あれを失えば、皆、出られなくなる。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "ほら、糸が逃げていく。君も、ずっとここで暮らせばいい。僕と同じように。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "断る。……私には、帰りを待つ者がいる！",
+   "eyes": "anger"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "テセウスは、素手で組み伏せる",
+     "jump": "m_hands"
+    },
+    {
+     "text": "テセウスは、アリアドネから預かった短剣を使う",
+     "jump": "m_sword"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "m_hands"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "剣はいらない。この腕で、終わらせる！",
+   "eyes": "anger",
+   "mouth": "open"
+  },
+  {
+   "op": "nar",
+   "text": "テセウスは牛の角をつかみ、怪物を床に押し倒した。長い格闘の末、怪物は、床に伏したまま、もう起き上がれなかった。"
+  },
+  {
+   "op": "jump",
+   "to": "m_done"
+  },
+  {
+   "op": "label",
+   "id": "m_sword"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "アリアドネから預かった短剣だ。……約束どおり、苦しませずに、終わらせる。"
+  },
+  {
+   "op": "label",
+   "id": "m_done"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "……光が、まぶしい。最後に、空の色が見たかった。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "gou"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "怪物は、ずっと、閉じ込められた子どもだったのかもしれない。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "nar",
+   "text": "テセウスは、通路の奥で、転がった糸玉を拾い上げた。糸は、まだ切れていなかった。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "糸をたどろう。皆が、待っている。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "bg",
+   "src": "labyrinth",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "labyrinth"
+  },
+  {
+   "op": "nar",
+   "text": "糸を巻き取りながら、テセウスは、暗い通路を戻っていく。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "糸が、引かれている。……皆が、まだ、握っていてくれる。"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "テセウス様！　帰ってきた！"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "皆、無事か。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "糸を、離しませんでした。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "怪物は、もういない。……入口へ、行こう。"
+  },
+  {
+   "op": "nar",
+   "text": "通路の先に、かすかな光が、見えてきた。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "……光だ。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "入口だ。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "bg",
+   "src": "labyrinth",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "labyrinth"
+  },
+  {
+   "op": "nar",
+   "text": "迷宮の入口。外の光が、通路に差し込んでいる。糸の端は、柱に、結ばれたままだった。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "……糸が、動いた。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "アリアドネ！"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "帰ってきた！　糸が、ちゃんとつながっていた！",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "あなたの糸のおかげだ。さあ、船へ。夜のうちに、この国を出よう。"
+  },
+  {
+   "op": "nar",
+   "text": "糸の端は、柱に結ばれたまま、風に、小さく揺れていた。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "ねえ、途中のナクソス島で、少しだけ休ませて。……疲れが、たまらないの。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "ああ。波の音を聞きながら、休もう。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "nar",
+   "text": "ナクソス島の夜。船は沖に泊まり、浜には、波の音だけがあった。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "明日の朝には、出航ね。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "ああ。アテナイは、もう近い。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "糸の端は、もう、結ばなくていいのね。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "ああ。もう、二度と迷わない。"
+  },
+  {
+   "op": "nar",
+   "text": "アリアドネは、波の音の中で、安心したように、眠りについた。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "その夜、テセウスの夢に、酒の神ディオニュソスが現れました。「その娘は、わが花嫁となる。置いて行け」。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "行けと。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……許せ、アリアドネ。"
+  },
+  {
+   "op": "nar",
+   "text": "夜明け前。テセウスは、眠るアリアドネを一度だけ振り返り、浜を離れた。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "……テセウス？"
+  },
+  {
+   "op": "nar",
+   "text": "浜に、答える声は、なかった。"
+  },
+  {
+   "op": "nar",
+   "text": "島にひとり残された王女は、やがて、酒の神の花嫁になったと伝えられる。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "bg",
+   "src": "cape",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "cape"
+  },
+  {
+   "op": "nar",
+   "text": "アテナイの岬。年老いた王が、毎日、海を見つめている。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "center"
+  },
+  {
+   "op": "nar",
+   "text": "水平線に、船影が見えた。帆の色は……黒。"
+  },
+  {
+   "op": "nar",
+   "text": "王は、息子が死んだと思い込み、悲しみのあまり、岬から海へ身を投げた。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "岬に、誰もいない……。父上？",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "帆……。白い帆に、替えていない。勝利に浮かれて、忘れていた。",
+   "eyes": "crying"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "糸は一本も手放さなかったのに。島に残した人との約束も、父上との約束も、忘れていた。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "この海を、これからはアイゲウスの海と呼ぶ。父上の名を、忘れないように。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "「テセウスとミノタウロス」、これにて幕です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "迷宮から帰る道は、アリアドネの糸がつないでくれました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "でも、白い帆に替えるという小さな約束を、英雄は勝利の喜びの中で忘れてしまいました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "うれしいことがあった日ほど、待っている人との約束を、ひとつ思い出してください。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

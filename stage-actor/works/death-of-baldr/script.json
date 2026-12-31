@@ -1,0 +1,707 @@
+{
+ "meta": {
+  "id": "death-of-baldr",
+  "title": "バルドルの死 ―ヤドリギの枝―",
+  "original": "『古エッダ』『スノッリのエッダ』バルドルの死（古典）",
+  "adaptation": "moderate",
+  "format": "v3",
+  "minutes": 18,
+  "synopsis": "死の夢に悩むバルドルを守るため、母フリッグは万物から誓いを得る。神々は彼へ物を投げて遊ぶが、ロキは誓いから漏れたヤドリギを知り、盲目のホズを利用する。バルドルは倒れる。",
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "フリッグ",
+   "actor": "rei_casual",
+   "costume": "default"
+  },
+  {
+   "role": "バルドル",
+   "actor": "yui",
+   "costume": "default"
+  },
+  {
+   "role": "ロキ",
+   "actor": "tanurio",
+   "costume": "default"
+  },
+  {
+   "role": "ホズ",
+   "actor": "shiro",
+   "costume": "default"
+  },
+  {
+   "role": "ヘル",
+   "actor": "extra_skeleton",
+   "costume": "default"
+  },
+  {
+   "role": "ヘルモーズ",
+   "actor": "hayate",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "dream": "bg/baldr-dream-hall-2048x1152.webp",
+  "oaths": "bg/frigg-oath-journey-2048x1152.webp",
+  "game": "bg/baldr-invulnerable-game-2048x1152.webp",
+  "hel": "bg/hel-road-2048x1152.webp",
+  "funeral": "bg/baldr-funeral-ship-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "北欧の神々の中で、いちばん美しく、いちばん愛された神がいました。光の神バルドルです。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "彼が笑うと、神々の館は昼のように明るくなったといいます。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "今夜は、その光が消えてしまった日の物語。小さな枝一本が、世界を傾けます。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "どうか、最後のひとりが泣くかどうかまで、見ていてください。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "dream",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "dream"
+  },
+  {
+   "op": "nar",
+   "text": "神殿の寝室。夜明け前の薄闇の中で、バルドルが汗をかいて目を覚ます。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "また同じ夢だ。暗い道を下っていく。誰かが私の名を、冷たい声で呼んでいる。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "三晩続けて。夢の終わりで、私の胸に、何かが刺さる。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "バルドル、うなされていたのね。また、あの夢？"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "母上。夢の中で、私は死の国の門をくぐるのです。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "そんなこと、あってはなりません。あなたは神々の光なのに。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "私が何とかします。世界中のものに、あなたを傷つけないと約束させましょう。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "世界中のもの、ですか。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "火も水も、鉄も石も、病も毒も、獣も鳥も。一つ残らず、です。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "bg",
+   "src": "oaths",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "oaths"
+  },
+  {
+   "op": "nar",
+   "text": "世界樹ユグドラシルへ続く道。フリッグは旅を続け、あらゆるものに語りかけた。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "火よ、約束して。バルドルを焼かないと。……ありがとう。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "鉄よ、銅よ、すべての金属よ。息子に刃を向けないと誓って。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "石も、土も、木も。熊も蛇も、病の霧も。……みんな、約束してくれた。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "ああ、これで安心。あの子は、もう誰にも傷つけられない。",
+   "eyes": "closed"
+  },
+  {
+   "op": "nar",
+   "text": "道の脇、ヴァルハラの西の樫の木に、小さなヤドリギが一株、寄生していた。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "あの枝は……まだ若い。小さくて、弱そう。誓わせるまでもないわね。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "show",
+   "actor": "tanurio",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "ほう。フリッグさまが、たった一つだけ素通りした。面白いことを見ちゃったぞ。",
+   "eyes": "fun"
+  },
+  {
+   "op": "hide",
+   "actor": "tanurio"
+  },
+  {
+   "op": "bg",
+   "src": "game",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "game"
+  },
+  {
+   "op": "nar",
+   "text": "神々の遊戯場。神々は輪になって、真ん中に立つバルドルへ、次々に物を投げつけている。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "石が来た。……当たって、ころん。痛くもかゆくもない。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "次は斧かい？　どうぞ。ほら、刃が肌の手前でくるりと逸れる。",
+   "eyes": "fun"
+  },
+  {
+   "op": "nar",
+   "text": "神々は大笑いした。何を投げても傷つかないバルドルを、皆が祝って遊んでいた。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "show",
+   "actor": "tanurio",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "楽しそうな遊びだね。……おや、ホズ。君は輪の外かい？"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "私は目が見えないから。投げても、どこへ飛ぶか分からない。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "それに、投げられる物も持っていない。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "それはいけない。兄さんを祝うのに、弟だけ仲間外れなんて。"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "これを使いな。小さな枝だよ。軽いから、君でも投げられる。方向は、僕が教えてあげる。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "ありがとう、ロキ。私も、兄さんを祝えるんだね。",
+   "eyes": "joy"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "ホズは、ロキに手を添えてもらって投げる",
+     "jump": "m_help"
+    },
+    {
+     "text": "ホズは、自分で兄の声のする方へ投げる",
+     "jump": "m_self",
+     "set": "selfthrow"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "m_help"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "腕をこう。少し右。……今だ。"
+  },
+  {
+   "op": "jump",
+   "to": "m_throw"
+  },
+  {
+   "op": "label",
+   "id": "m_self"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "兄さん、何か話して。声のする方へ投げるから。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "ここだよ、ホズ。思いきり投げておいで。",
+   "eyes": "joy"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "label",
+   "id": "m_throw"
+  },
+  {
+   "op": "nar",
+   "text": "ヤドリギの枝はまっすぐ飛び、バルドルの胸を貫いた。光の神は、音もなく倒れた。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "……どうしたの？　笑い声が、止まった。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "nar",
+   "text": "ロキは黙って、輪の外へ下がった。"
+  },
+  {
+   "op": "hide",
+   "actor": "tanurio"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "誰か、教えて。兄さんは？　兄さんは、どうして返事をしないの？",
+   "eyes": "crying"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "バルドル！　ああ、なぜ……すべてのものが約束したのに。",
+   "eyes": "crying"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "……ヤドリギ。あの小さな枝。私が、誓わせなかった枝。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "弱いから大丈夫だと思った。弱いものを、私は見くびった。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "show",
+   "actor": "hayate",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "フリッグさま。私が行きます。冥界まで、バルドルさまを迎えに。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "ヘルモーズ……お願い。どんな代価でも払うと、ヘルに伝えて。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "hide",
+   "actor": "hayate"
+  },
+  {
+   "op": "bg",
+   "src": "hel",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "hel"
+  },
+  {
+   "op": "nar",
+   "text": "冥界への道。ヘルモーズは主神の八本足の馬に乗り、九夜のあいだ、深い谷を駆け下った。"
+  },
+  {
+   "op": "show",
+   "actor": "hayate",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "九つの夜、光のない谷を走った。金の橋を渡ると、番人が言った。生きた者の音がする、と。"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "門の向こうに、冥界の女王ヘルがいる。半身は生きた肌、半身は死者の色。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_skeleton",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_skeleton",
+   "text": "何をしに来た、生きた神よ。"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "バルドルを返していただきたい。神々が皆、彼の死を嘆いています。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_skeleton",
+   "text": "皆が？　本当に皆が嘆いているのか。"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "はい。神も、人も、獣も。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_skeleton",
+   "text": "ならば試そう。世界のすべてのものが、バルドルのために泣くなら、返してやる。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_skeleton",
+   "text": "ただ一つでも泣かぬものがあれば、彼はここに留まる。"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "すべてのもの……。それなら、すでにフリッグさまが一度、回られました。必ず。",
+   "eyes": "joy"
+  },
+  {
+   "op": "hide",
+   "actor": "hayate"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_skeleton"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "left"
+  },
+  {
+   "op": "nar",
+   "text": "神々の使いが世界中を回った。石も鉄も木も、獣も、朝露を涙にして泣いた。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "春の雪が溶けて流れるのは、皆がバルドルのために泣いているから。"
+  },
+  {
+   "op": "nar",
+   "text": "最後に、洞窟の奥で、セックという名の女巨人が見つかった。"
+  },
+  {
+   "op": "show",
+   "actor": "tanurio",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "泣け、だって？　バルドルが生きていても、死んでいても、あたしには何の得もない。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "乾いた涙で送ってやるよ。ヘルは、持っているものをそのまま持っていればいい。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "あなた……その声は。その目は。",
+   "eyes": "anger"
+  },
+  {
+   "op": "hide",
+   "actor": "tanurio"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "たったひとり。たったひとりが泣かなかったせいで、あの子は戻れない。",
+   "eyes": "crying"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "bg",
+   "src": "funeral",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "funeral"
+  },
+  {
+   "op": "nar",
+   "text": "夕日の海辺。巨大な船フリングホルニに、バルドルの亡骸が横たえられた。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "あの子の船を、海へ送りましょう。火をつけて、光のままで。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "母上。投げたのは、私です。",
+   "eyes": "crying"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "知っています。あなたは、何も見えなかった。……見えなかったのは、私も同じ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "if",
+   "flag": "selfthrow",
+   "to": "voice_self"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "兄さんの笑い声が、まだ耳に残っている。投げる直前まで、皆と笑っていた声が。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "jump",
+   "to": "voice_go"
+  },
+  {
+   "op": "label",
+   "id": "voice_self"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "兄さんの声が、まだ耳に残っている。ここだよ、ホズ、って。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "label",
+   "id": "voice_go"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "その声を覚えていて。それが、あの子が残してくれた最後の光です。"
+  },
+  {
+   "op": "nar",
+   "text": "船に火が放たれ、燃える船が沖へ流れていった。夕日と炎の区別がつかなくなった。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "光の神のいない世界は、少しずつ冷えていく。冬が長くなり、争いが増えていく。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "これが、終わりの始まりなのですね。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "『バルドルの死』、これにて幕です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "世界中のものに約束させた母が、小さな枝だけを見落としました。害がないと思い込んだからです。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "そして、たったひとりが泣かなかったことで、光は戻りませんでした。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "弱く見えるもの、黙っているひとり。その両方に、目を向けておきたいものです。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

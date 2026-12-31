@@ -1,0 +1,1026 @@
+{
+ "meta": {
+  "id": "pinocchio",
+  "title": "ピノッキオ ―木の心、ほんものの責任―",
+  "original": "Carlo Collodi, Le avventure di Pinocchio（原著・著作権消滅）",
+  "adaptation": "moderate",
+  "format": "v3",
+  "minutes": 24,
+  "synopsis": "丸太から作られた人形ピノッキオは、嘘をつけば鼻が伸び、約束を破っては寄り道を重ねる。父ジェッペットを探す旅の果てに、大きな鮫の腹の中で父と再会する。観客は、脱出のときを選ぶ。",
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "ピノッキオ",
+   "actor": "sasuke",
+   "costume": "default"
+  },
+  {
+   "role": "ゼペット",
+   "actor": "extra_craftsman",
+   "costume": "default"
+  },
+  {
+   "role": "こおろぎ",
+   "actor": "kogane",
+   "costume": "default"
+  },
+  {
+   "role": "青い妖精",
+   "actor": "akane",
+   "costume": "default"
+  },
+  {
+   "role": "狐",
+   "actor": "nibulus",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "workshop": "bg/workshop-2048x1152.webp",
+  "road": "bg/road-2048x1152.webp",
+  "field": "bg/field-2048x1152.webp",
+  "playland": "bg/playland-2048x1152.webp",
+  "whale": "bg/whale-2048x1152.webp",
+  "shore": "bg/shore-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "昔々、あるところに……王さまがいました、と皆さんは言うでしょう。いいえ、一本の丸太があったのです。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "カルロ・コッローディの『ピノッキオの冒険』。しゃべる丸太から作られた、木の人形のお話です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "嘘をつくと鼻が伸びる。約束を破ると、ろくなことにならない。それでも、ピノッキオは寄り道ばかり。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "木の人形が、本当の子どもになるまでの長い旅。どうぞ、ついてきてください。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "workshop",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "workshop"
+  },
+  {
+   "op": "nar",
+   "text": "貧しい木彫り職人ゼペットの仕事場。机の上に、しゃべる不思議な丸太が置かれている。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_craftsman",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "隣のさくらんぼ親方が、この丸太をくれた。しゃべって、気味が悪いと言ってな。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "この丸太で、踊ったり、剣を使ったりできる、すばらしい人形を作ろう。名前は、ピノッキオだ。"
+  },
+  {
+   "op": "nar",
+   "text": "ゼペットが目を彫ると、その目がきょろりと動いた。鼻を彫ると、鼻はぐんぐん伸びた。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "こら、伸びるな。……口を彫ったら、笑い出した。手を彫ったら、わしのかつらを取りおった。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "show",
+   "actor": "sasuke",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "やーい、ゼペットじいさんの、つるつる頭！",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "まだ足も作っていないのに、もう親を馬鹿にする。……まあ、子どもとは、そういうものか。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "nar",
+   "text": "足を彫り終えると、ピノッキオは仕事場を飛び出し、町の通りへ駆けていった。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "待て、ピノッキオ！　誰か、その人形を捕まえてくれ！",
+   "eyes": "surprise",
+   "mouth": "open"
+  },
+  {
+   "op": "nar",
+   "text": "憲兵がピノッキオの鼻をつまんで捕まえたが、見物人たちは、ゼペットが人形をいじめるのだと騒ぎ立てた。"
+  },
+  {
+   "op": "nar",
+   "text": "牢屋へ連れて行かれたのは、ゼペットのほうだった。ピノッキオは、ひとりで家へ帰った。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_craftsman"
+  },
+  {
+   "op": "hide",
+   "actor": "sasuke"
+  },
+  {
+   "op": "show",
+   "actor": "sasuke",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "kogane",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "kogane",
+   "text": "リー、リー、リー。……おい、木の坊や。ちょっと話を聞け。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "誰だ、お前。"
+  },
+  {
+   "op": "say",
+   "actor": "kogane",
+   "text": "もの言うこおろぎさ。この部屋に、百年以上住んでいる。"
+  },
+  {
+   "op": "say",
+   "actor": "kogane",
+   "text": "親の言うことを聞かずに家を飛び出す子は、決して幸せにはなれない。悪いことは言わない、学校へ行け。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "学校なんか、つまらない。おいらは、一日じゅう、食べて、飲んで、寝て、遊んでいたいんだ。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "kogane",
+   "text": "そういう子の行き着く先は、病院か、牢屋だよ。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "うるさい！",
+   "eyes": "anger",
+   "mouth": "open"
+  },
+  {
+   "op": "nar",
+   "text": "ピノッキオが木槌を投げつけると、こおろぎは、壁に張りついて目を回し、そのまま、どこかへ姿を消した。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "……あれ？　動かない。……おいら、何をしたんだろう。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "お腹がすいた。卵がひとつ。割ったら、ひよこが飛び出して、窓から逃げていった。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "こおろぎの言うとおりだったのかな。家を飛び出したら、ご飯もない。",
+   "eyes": "crying"
+  },
+  {
+   "op": "hide",
+   "actor": "sasuke"
+  },
+  {
+   "op": "hide",
+   "actor": "kogane"
+  },
+  {
+   "op": "show",
+   "actor": "extra_craftsman",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "sasuke",
+   "pos": "right"
+  },
+  {
+   "op": "nar",
+   "text": "夜。腹をすかせたピノッキオは、火鉢に足を乗せたまま眠り込み、朝には足が焼け落ちていた。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "ピノッキオ！　足が……。待っていなさい、新しい足を作ってやる。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "ごめんなさい、お父さん。これからは、いい子になる。学校にも行く。",
+   "eyes": "crying"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "学校へ行くには、本がいる。……よし、わしの上着を売って、ABCの本を買ってこよう。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "上着を？　外は、雪が降ってるよ。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "上着なんかなくても、お前が字を読めるようになれば、それでいい。",
+   "eyes": "joy"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_craftsman"
+  },
+  {
+   "op": "hide",
+   "actor": "sasuke"
+  },
+  {
+   "op": "bg",
+   "src": "road",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "road"
+  },
+  {
+   "op": "nar",
+   "text": "学校へ続く道。ABCの本を抱えたピノッキオの耳に、遠くから笛と太鼓の音が聞こえる。"
+  },
+  {
+   "op": "show",
+   "actor": "sasuke",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "学校は、明日でも行ける。人形芝居は、今日しか来ないかもしれない。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "本を売れば、入場料になる。……お父さん、ごめんなさい。少しだけ。"
+  },
+  {
+   "op": "nar",
+   "text": "人形芝居の座長は、最初こそピノッキオを薪にしようとしたが、ゼペットの話を聞いて泣き、金貨を五枚くれた。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "五枚の金貨！　これで、お父さんに新しい上着を買ってあげられる！",
+   "eyes": "joy"
+  },
+  {
+   "op": "nar",
+   "text": "帰り道、脚を引きずる狐と、目の見えないふりをした猫が、ピノッキオの前に立ちふさがった。"
+  },
+  {
+   "op": "show",
+   "actor": "nibulus",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "やあ、坊や。その金貨を、増やしたくはないかね。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "増やせるの？"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "「奇跡の野原」という所に、金貨を埋めて、水をやって、ひと晩待つ。朝には、金貨のなる木が生えている。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "五枚が、五百枚に？",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "二千枚かもしれん。わしらは、坊やのような正直な子を、助けるのが趣味でね。"
+  },
+  {
+   "op": "hide",
+   "actor": "nibulus"
+  },
+  {
+   "op": "show",
+   "actor": "kogane",
+   "pos": "right"
+  },
+  {
+   "op": "nar",
+   "text": "道の木の幹に、あのこおろぎが、ぼんやり光って見えた。"
+  },
+  {
+   "op": "say",
+   "actor": "kogane",
+   "text": "坊や、引き返しなさい。お金を一晩で増やせるなんて言う者を、信じてはいけない。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "こおろぎのお説教なんか、聞かないぞ。おいらは、二千枚の金貨を持って帰るんだ。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "二千枚あったら、お父さんに上着を百着。家を金ぴかに。こおろぎさんにも、ひとつ部屋を。"
+  },
+  {
+   "op": "say",
+   "actor": "kogane",
+   "text": "夜道には、人殺しが出る。気をつけるんだよ。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "hide",
+   "actor": "sasuke"
+  },
+  {
+   "op": "hide",
+   "actor": "kogane"
+  },
+  {
+   "op": "bg",
+   "src": "field",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "field"
+  },
+  {
+   "op": "nar",
+   "text": "青い妖精の家。森の中の白い小さな家で、ピノッキオは、ベッドに寝かされている。"
+  },
+  {
+   "op": "show",
+   "actor": "akane",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "sasuke",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "目が覚めた？　あなたは、森で強盗に吊るされていたのよ。もう少しで、死ぬところだった。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "強盗は、狐と猫が化けてたんだ。金貨を取られそうになって、口の中に隠したから、助かった。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "金貨は、今どこにあるの。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "……なくしちゃった。",
+   "eyes": "closed"
+  },
+  {
+   "op": "nar",
+   "text": "ピノッキオの鼻が、ぐんと伸びた。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "どこでなくしたの。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "森の中で。"
+  },
+  {
+   "op": "nar",
+   "text": "鼻が、もっと伸びた。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "……さっきの川で、落としたんだ。"
+  },
+  {
+   "op": "nar",
+   "text": "鼻は、扉につかえるほど、長く伸びた。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "鼻が！　扉から出られない！",
+   "eyes": "crying"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "嘘には、二種類あるの。足が短くなる嘘と、鼻が長くなる嘘。あなたのは、鼻が長くなるほう。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "本当は、ポケットの中にあるんだ。ごめんなさい。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "正直に言えたわね。……キツツキたち、鼻をつついて、元の長さに戻してあげて。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "妖精さん、どうしてそんなに優しいの。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "あなたがいつか、本当の男の子になる日を見たいから。私を、お母さんだと思っていいのよ。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "お母さん……。おいら、勉強する。お父さんを探して、一緒にここで暮らしたい。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "約束よ。寄り道をしないで、まっすぐ帰ってくること。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "一年、学校でがんばれたら、あなたを、本当の男の子にしてあげる。"
+  },
+  {
+   "op": "hide",
+   "actor": "akane"
+  },
+  {
+   "op": "hide",
+   "actor": "sasuke"
+  },
+  {
+   "op": "nar",
+   "text": "結局、ピノッキオは、また狐と猫にだまされ、奇跡の野原に金貨を埋め、すべてを盗まれた。"
+  },
+  {
+   "op": "show",
+   "actor": "sasuke",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "金貨の木なんて、生えなかった。……おいらは、ばかだ。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "お父さんに上着を買ってあげるはずだった金貨が、一枚も残っていない。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "裁判所に訴えたら、だまされた者が牢屋行きだって。……この国の決まりは、さかさまだ。"
+  },
+  {
+   "op": "hide",
+   "actor": "sasuke"
+  },
+  {
+   "op": "bg",
+   "src": "playland",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "playland"
+  },
+  {
+   "op": "nar",
+   "text": "それから一年。学校で一番になったピノッキオに、妖精は、明日、人間にしてあげると約束した。その前の晩。"
+  },
+  {
+   "op": "nar",
+   "text": "おもちゃの国。学校も先生も本もない。毎日が日曜日で、子どもたちが一日じゅう遊んでいる。"
+  },
+  {
+   "op": "show",
+   "actor": "sasuke",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "ここはいいなあ！　勉強しなくていい。朝から晩まで、こまを回して、馬跳びして。",
+   "eyes": "joy"
+  },
+  {
+   "op": "nar",
+   "text": "遊び場の壁に、白い影が、ぼんやり光って見えた。あのこおろぎだった。"
+  },
+  {
+   "op": "show",
+   "actor": "kogane",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "kogane",
+   "text": "遊ぶばかりで、何も学ばない子は、ロバになる。ここは、そういう国なんだ。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "今夜だけだよ。明日は、妖精さんが、おいらを人間にしてくれる日だもん。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "一年がんばって、一番の生徒になったんだ。……今夜だけ。"
+  },
+  {
+   "op": "hide",
+   "actor": "kogane"
+  },
+  {
+   "op": "nar",
+   "text": "ピノッキオは、こまを回し、馬跳びをして、夜まで遊び続けた。"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "bg",
+   "src": "playland",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "playland"
+  },
+  {
+   "op": "nar",
+   "text": "五か月目の朝。ピノッキオは、遊び場の隅で目を覚ました。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "……明日って、いつだっけ。帰るって、言ったのに。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "耳が、かゆい。……長く、なってない？"
+  },
+  {
+   "op": "nar",
+   "text": "通りの角に、白い影が、また、ぼんやり光って見えた。"
+  },
+  {
+   "op": "show",
+   "actor": "kogane",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "こおろぎさん？"
+  },
+  {
+   "op": "say",
+   "actor": "kogane",
+   "text": "坊や、耳を触ってごらん。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "耳が……？"
+  },
+  {
+   "op": "nar",
+   "text": "ピノッキオの耳が、ぐんと伸びて、ロバの耳になった。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "耳が！　長くて、毛だらけ！　……ヒーン！　声まで、ロバになった！",
+   "eyes": "surprise",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "こおろぎさん、助けて。もう遊ばない。学校へ行く。",
+   "eyes": "crying"
+  },
+  {
+   "op": "say",
+   "actor": "kogane",
+   "text": "遅すぎることはない。でも、今度こそ、約束を自分で守るんだよ。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "人間になれる前の日だったのに。妖精さん、きっと、がっかりしてる。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "hide",
+   "actor": "kogane"
+  },
+  {
+   "op": "nar",
+   "text": "白い影は、静かに光を失い、壁の中へ消えていった。"
+  },
+  {
+   "op": "nar",
+   "text": "ロバになったピノッキオは、サーカスに売られ、脚を痛め、海へ投げ込まれた。"
+  },
+  {
+   "op": "nar",
+   "text": "海の中で、魚たちがロバの皮を食べると、中から、元の木の人形が現れた。"
+  },
+  {
+   "op": "hide",
+   "actor": "sasuke"
+  },
+  {
+   "op": "bg",
+   "src": "whale",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "whale"
+  },
+  {
+   "op": "nar",
+   "text": "巨大な鮫の腹の中。暗闇の奥に、ろうそくの灯りが、ひとつだけ揺れている。"
+  },
+  {
+   "op": "show",
+   "actor": "sasuke",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "鮫に、呑み込まれた……。真っ暗だ。……あの灯りは、何だろう。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_craftsman",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "ピノッキオ……？　ピノッキオなのか！",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "その声……お父さん、ぼくだよ、ピノッキオだよ！",
+   "eyes": "crying"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "お前を探して、小舟で海に出たら、この鮫に呑まれてしまった。もう二年も、ここにいる。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "船の積み荷のろうそくも、これが最後の一本だ。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "ごめんなさい、お父さん。上着を売ってくれたのに、ぼくは学校へ行かなかった。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "もういい。こうしてまた会えた。わしには、それで十分だ。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "お父さん、ここから逃げよう。鮫は、口を開けて眠るんだ。そのすきに、口から外へ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "わしは泳げん。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "おいらが背中に乗せる。木だから、浮くんだ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "お前が、わしを？　あの、いたずらばかりしていた人形が。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "今度は、ぼくがお父さんを助ける番だ。"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "ピノッキオは、すぐに父を背負って泳ぎ出す",
+     "jump": "m_now"
+    },
+    {
+     "text": "ピノッキオは、鮫が深く眠るまで待つ",
+     "jump": "m_wait"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "m_now"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "今だ！　しっかりつかまって、お父さん！",
+   "eyes": "anger",
+   "mouth": "open"
+  },
+  {
+   "op": "jump",
+   "to": "m_swim"
+  },
+  {
+   "op": "label",
+   "id": "m_wait"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "鮫のいびきが、大きくなるまで待とう。……今だ、行こう！"
+  },
+  {
+   "op": "label",
+   "id": "m_swim"
+  },
+  {
+   "op": "nar",
+   "text": "ピノッキオは、父を背中に乗せ、鮫の歯の間をすり抜けて、夜の海へ泳ぎ出た。"
+  },
+  {
+   "op": "hide",
+   "actor": "sasuke"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_craftsman"
+  },
+  {
+   "op": "bg",
+   "src": "shore",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "shore"
+  },
+  {
+   "op": "nar",
+   "text": "夜明けの浜辺。小さな小屋。ピノッキオは、毎日、井戸の水を汲む仕事をして、父を養っている。"
+  },
+  {
+   "op": "show",
+   "actor": "sasuke",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "extra_craftsman",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "お父さん、今日は牛乳を一杯、買ってきたよ。水汲みを百杯して、もらったお金で。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "ありがとう。お前のおかげで、わしは、また起き上がれるようになった。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "夜は、こおろぎさんに、字を教えてもらってる。もう、本も少し読めるんだ。"
+  },
+  {
+   "op": "show",
+   "actor": "kogane",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "kogane",
+   "text": "坊やは、もう、私の言葉なしでも、自分で考えて歩けるね。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "こおろぎさん、あのときは、木槌を投げて、ごめんなさい。"
+  },
+  {
+   "op": "say",
+   "actor": "kogane",
+   "text": "謝ってくれる日を、ずっと待っていたよ。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "妖精さんが病気だって聞いた。貯めたお金、全部、妖精さんに送るよ。上着は、また今度。"
+  },
+  {
+   "op": "say",
+   "actor": "kogane",
+   "text": "その言葉を、妖精さんは、きっとどこかで聞いている。"
+  },
+  {
+   "op": "hide",
+   "actor": "sasuke"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_craftsman"
+  },
+  {
+   "op": "hide",
+   "actor": "kogane"
+  },
+  {
+   "op": "show",
+   "actor": "sasuke",
+   "pos": "center"
+  },
+  {
+   "op": "nar",
+   "text": "ある朝、目を覚ますと、ピノッキオは、木の人形ではなく、本当の男の子になっていた。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "手が……温かい。ほっぺが、柔らかい。……人間の子どもに、なってる！",
+   "eyes": "surprise"
+  },
+  {
+   "op": "nar",
+   "text": "部屋の隅の椅子に、古い木の人形が、ぐったりともたれかかっていた。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "木の人形だったころのおいらは、ずいぶん、おかしな顔をしていたんだな。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "いい子になれて、よかった。……いや、いい子になろうとし続けられて、よかった。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "お父さんも、元気になって、また木を彫ってる。今度は、ふつうの、しゃべらない木を。"
+  },
+  {
+   "op": "hide",
+   "actor": "sasuke"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "『ピノッキオ』、これにて幕です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "嘘をついて、寄り道して、だまされて、ロバにまでなった木の人形。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "本当の子どもになれたのは、最後に、自分の力で、父親を背負って泳いだからでした。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "鼻が伸びそうになったら、その前に、ひと言「ごめんなさい」を。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

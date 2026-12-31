@@ -1,0 +1,988 @@
+{
+ "meta": {
+  "id": "dracula",
+  "title": "ドラキュラ ―夜を綴る者たち―",
+  "original": "Bram Stoker, Dracula（原著・著作権消滅）",
+  "adaptation": "free",
+  "format": "v3",
+  "minutes": 30,
+  "synopsis": "若い弁理士ジョナサンがトランシルヴァニアの古城で見たものは、やがて霧のロンドンを脅かす。ばらばらの日記と手紙を一つに綴じたとき、伯爵の姿が浮かび上がる。観客は、ミナが追跡にどう加わるかを選ぶ。",
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "ジョナサン",
+   "actor": "rei",
+   "costume": "default"
+  },
+  {
+   "role": "ミナ",
+   "actor": "yui",
+   "costume": "default"
+  },
+  {
+   "role": "ドラキュラ伯爵",
+   "actor": "extra_skeleton",
+   "costume": "default"
+  },
+  {
+   "role": "ヴァン・ヘルシング",
+   "actor": "extra_wizard",
+   "costume": "default"
+  },
+  {
+   "role": "ルーシー",
+   "actor": "extra_elf",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "castle": "bg/castle-2048x1152.webp",
+  "demeter": "bg/demeter-2048x1152.webp",
+  "lucyroom": "bg/lucyroom-2048x1152.webp",
+  "archive": "bg/archive-2048x1152.webp",
+  "abbey": "bg/abbey-2048x1152.webp",
+  "mountainpass": "bg/mountainpass-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "この物語には、語り手がひとりもいません。あるのは、日記と、手紙と、電報と、船の航海日誌だけです。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "ブラム・ストーカーの『ドラキュラ』。トランシルヴァニアの古城から、霧のロンドンへ。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "一人で読めば、ただの奇妙な書き付け。けれど、皆の記録を一つに綴じたとき、怪物の姿が浮かび上がります。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "今夜は、その「綴じる」ことを軸に、自由に組み直しました。最初の一枚は、若い弁理士の日記です。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "castle",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "castle"
+  },
+  {
+   "op": "nar",
+   "text": "カルパチア山脈の峠。夜。四頭立ての黒い馬車が、狼の遠吠えの中を走り、崩れかけた城の門の前で止まった。"
+  },
+  {
+   "op": "show",
+   "actor": "rei",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "rei",
+   "text": "五月五日。ロンドンの事務所の命で、伯爵にロンドンの屋敷を売る契約に来た。宿の女主人が、十字架を首にかけてくれた。"
+  },
+  {
+   "op": "say",
+   "actor": "rei",
+   "text": "今日は聖ゲオルギウスの日の前夜。悪いものが、地上を歩き回る夜だと、泣きながら。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_skeleton",
+   "pos": "right"
+  },
+  {
+   "op": "nar",
+   "text": "白い口ひげの、背の高い老人が、ランプを手に、門の内に立っていた。黒い服。部屋の中で、影が見えない。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_skeleton",
+   "text": "ようこそ、わが家へ。ご自分の意志で、お入りなさい。そして、あなたが運んできた幸せを、少し置いていきなさい。"
+  },
+  {
+   "op": "say",
+   "actor": "rei",
+   "text": "ドラキュラ伯爵ですね。ホーキンズ事務所の、ジョナサン・ハーカーです。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_skeleton",
+   "text": "お疲れでしょう。夕食を用意させた。私は、もう済ませたので、ご一緒はできぬが。"
+  },
+  {
+   "op": "nar",
+   "text": "握手をした伯爵の手は、氷のように冷たかった。手のひらの真ん中に、毛が生えていた。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_skeleton",
+   "text": "ロンドンの屋敷の話を聞かせてくれ。あの混雑した通りを、人の群れの中を、私は歩いてみたいのだ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_skeleton",
+   "text": "夜の子どもたちの声をお聞きなさい。……なんという音楽だ。都会の方には、お分かりになるまいが。"
+  },
+  {
+   "op": "nar",
+   "text": "遠くで、狼が一斉に吠えた。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_skeleton"
+  },
+  {
+   "op": "show",
+   "actor": "rei",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "rei",
+   "text": "五月八日。この城には、鏡が一枚もない。髭を剃っていたら、伯爵が背後に立っていた。手鏡に、伯爵が映らなかった。"
+  },
+  {
+   "op": "say",
+   "actor": "rei",
+   "text": "剃刀で顎を切ると、伯爵の目が、燃えるように光った。十字架の鎖に手が触れたとたん、身を引いた。"
+  },
+  {
+   "op": "say",
+   "actor": "rei",
+   "text": "扉という扉に、鍵がかかっている。私は、客ではない。……囚人だ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "rei",
+   "text": "伯爵に言われて、日付を先にした手紙を三通書かされた。六月十二日、十九日、二十九日。……私の命日の予定表だ。"
+  },
+  {
+   "op": "nar",
+   "text": "夜。窓から下を見ると、伯爵が、城の壁を、頭を下にして、蜥蜴のように這い降りていくところだった。"
+  },
+  {
+   "op": "say",
+   "actor": "rei",
+   "text": "人間ではない。……あれは、何だ。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "rei",
+   "text": "地下の礼拝堂に、土を詰めた木箱が五十個。その一つに、伯爵が、目を開けたまま横たわっていた。息もせずに。"
+  },
+  {
+   "op": "say",
+   "actor": "rei",
+   "text": "唇の端から、赤い滴が垂れていた。若返ったように、髪が黒くなっていた。"
+  },
+  {
+   "op": "say",
+   "actor": "rei",
+   "text": "五十の箱は、明日、ロンドンへ運ばれる。……あの者は、何百万もの人がいる街で、餌を探すつもりだ。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "rei",
+   "text": "ミナ、もし私が帰れなかったら、この日記を。……城の壁を伝って、逃げる。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei"
+  },
+  {
+   "op": "bg",
+   "src": "demeter",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "demeter"
+  },
+  {
+   "op": "nar",
+   "text": "海辺の町ウィトビー。崖の上の修道院の廃墟。ミナは、親友ルーシーの家に、夏を過ごしに来ている。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "七月二十六日。ジョナサンから、ひと月以上、手紙が来ない。最後の一通は、変に短くて、字も他人のようだった。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "私は、速記とタイプを練習している。結婚したら、夫の仕事を手伝えるように。……それに、何でも書き留めておく癖がついた。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elf",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elf",
+   "text": "ミナ、三人から、一日で求婚されたの。お医者のスワード先生、テキサスのモリスさん、それからアーサー。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elf",
+   "text": "どうして、三人と結婚できないのかしら。……ごめんなさい、今の、聞かなかったことにして。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "アーサーを選んだのね。顔に書いてあるわ。",
+   "eyes": "fun"
+  },
+  {
+   "op": "nar",
+   "text": "嵐の夜。ロシアの帆船デメテル号が、港に吹き寄せられた。舵輪には、死んだ船長が、十字架を握ったまま、縛りつけられていた。"
+  },
+  {
+   "op": "nar",
+   "text": "船倉から、大きな黒い犬が飛び出して、崖の階段を駆け上がり、消えた。積み荷は、土を詰めた木箱五十個だった。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "船長の航海日誌が、新聞に載った。乗組員が一人ずつ消えていった。甲板に、背の高い痩せた男がいた、と。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "最後のページには、こう書いてあった。私は、この舵を離れない。……神よ、お救いください。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elf",
+   "text": "ミナ、変な夢を見るの。誰かが、窓の外から、私を呼んでいる。"
+  },
+  {
+   "op": "nar",
+   "text": "夜中、ミナが目を覚ますと、ルーシーの寝床が空だった。崖の上の墓地のベンチに、白い寝間着の姿があった。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "その上に、黒い影が、かがみ込んでいた。赤い目が、二つ。……近づくと、何もいなかった。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elf",
+   "text": "覚えていないの。ただ、苦くて、甘い水の中に、沈んでいくみたいだった。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elf"
+  },
+  {
+   "op": "bg",
+   "src": "lucyroom",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "lucyroom"
+  },
+  {
+   "op": "nar",
+   "text": "ロンドン。ルーシーの寝室。窓辺にはニンニクの花が飾られている。ルーシーは、日に日に青ざめていく。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elf",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elf",
+   "text": "夜になると、重い羽音がして、赤い目の何かが、窓を叩くの。……目が覚めると、喉が痛い。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "nar",
+   "text": "首に、小さな二つの赤い傷があった。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_wizard",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "私は、アムステルダムのヴァン・ヘルシング。スワード君の恩師だ。……ああ、この傷。私の恐れていたとおりだ。"
+  },
+  {
+   "op": "nar",
+   "text": "婚約者のアーサーが、蒼白な顔で、袖をまくった。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "輸血を。アーサー君、君の血を。愛する人の血は、愛する人を救う。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "窓と戸と、首のまわりに、ニンニクの花を。迷信だと笑ってもいい。だが、外すな。"
+  },
+  {
+   "op": "nar",
+   "text": "四人の男たちが、次々に、ルーシーに血を与えた。けれど、ある夜、見張りの隙に、ニンニクの花が取り払われた。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elf",
+   "text": "……苦しくない。ふわふわして、軽い。……アーサー、キスをして。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "いかん、離れなさい！　それは、もう、ルーシーさんではない！",
+   "eyes": "anger",
+   "mouth": "open"
+  },
+  {
+   "op": "nar",
+   "text": "ルーシーは、息を引き取った。その顔は、生きていたときより、美しかった。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elf"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "終わってはいない。……むしろ、ここから始まる。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_wizard"
+  },
+  {
+   "op": "show",
+   "actor": "extra_wizard",
+   "pos": "center"
+  },
+  {
+   "op": "nar",
+   "text": "数日後。ハムステッドの公園で、子どもたちが、「きれいなご婦人」に誘われ、喉に傷をつけて見つかる事件が続いた。"
+  },
+  {
+   "op": "nar",
+   "text": "ヴァン・ヘルシングは、アーサーを連れ出した。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "墓地へ行く。アーサー君、つらいだろうが、見てもらわねばならぬ。君が信じなければ、誰も信じない。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elf",
+   "pos": "right"
+  },
+  {
+   "op": "nar",
+   "text": "白い死装束のルーシーが、腕に子どもを抱いて、墓地の小道を歩いてきた。唇が、赤く濡れていた。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elf",
+   "text": "アーサー、いらっしゃい。腕が、あなたを待って、空っぽなの。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "十字架を。……見よ、ルーシーさんは、柩の中に戻れない。墓所の扉の隙間に、聖餅を塗り込めておいたからだ。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elf"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "あの人の魂を、解放してやらねばならぬ。それができるのは、彼女を愛した者の手だけだ。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "nar",
+   "text": "アーサーは、白木の杭を握った。翌朝、柩の中のルーシーは、穏やかな、生前の顔に戻っていた。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_wizard"
+  },
+  {
+   "op": "bg",
+   "src": "archive",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "archive"
+  },
+  {
+   "op": "nar",
+   "text": "スワード医師の病院の書斎。机いっぱいに、日記、手紙、蓄音機の蝋管、新聞の切り抜きが広げられている。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "ジョナサンは、ブダペストの病院に担ぎ込まれていた。脳炎で。私が迎えに行き、そこで結婚式を挙げました。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "彼の日記を、私は封を切らずに預かった。でも、今、読みました。……ヴァン・ヘルシング先生、これを。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_wizard",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "奥さん、あなたは、宝石だ。これほどの記録を、きちんと時の順に並べて、タイプしてくださった。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "スワード先生の蝋管の録音も、ルーシーの手紙も、船の日誌も。全部、日付ごとに綴じました。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "一つずつ読むと、悪夢です。でも、並べると、地図になる。伯爵が、どこから来て、どこへ箱を運んだか。",
+   "eyes": "closed"
+  },
+  {
+   "op": "show",
+   "actor": "rei",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "rei",
+   "text": "狂ったのは、私だと思っていた。夢を見たのだと。……ミナがタイプした紙の上に、私の悪夢が、他人の記録と一致した。"
+  },
+  {
+   "op": "say",
+   "actor": "rei",
+   "text": "私は、狂っていなかった。それだけで、また、立てる気がする。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "あの者は、力が強く、二十人分の怪力を持ち、霧にも、狼にも、蝙蝠にもなれる。だが、弱点がある。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "日の光の下では、力が弱まる。招かれねば、家に入れぬ。川の流れは、潮の変わり目にしか渡れぬ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "そして、故郷の土の箱がなければ、眠れぬ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "五十の箱を、一つ残らず、清めるのだ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei",
+   "text": "私は、もう一度、あの城の記憶の中に戻る。地図を描ける者は、私しかいない。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "私も、行きます。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "いや、奥さん。あなたは、病院で待っていてほしい。……男たちの仕事だ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "記録を作ったのは、私です。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "だからこそ、あなたを失うわけにはいかぬのだ。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_wizard"
+  },
+  {
+   "op": "hide",
+   "actor": "rei"
+  },
+  {
+   "op": "bg",
+   "src": "abbey",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "abbey"
+  },
+  {
+   "op": "nar",
+   "text": "ロンドン、カーファックスの廃屋の礼拝堂。腐った土の匂い。男たちは、聖餅を割って、箱に入れていく。"
+  },
+  {
+   "op": "show",
+   "actor": "rei",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "extra_wizard",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "二十九箱。……残りは、どこだ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei",
+   "text": "一つ、空の箱がある。土が、まだ温かい。"
+  },
+  {
+   "op": "say",
+   "actor": "rei",
+   "text": "ピカデリーの屋敷に九。マイル・エンドに六、バーモンジーに六。運送屋の帳簿に、全部、書いてある。"
+  },
+  {
+   "op": "nar",
+   "text": "その間、病院で、ミナは、一人で眠っていた。彼女の部屋の窓の外に、白い霧が、細く流れ込んでいた。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_wizard"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "center"
+  },
+  {
+   "op": "nar",
+   "text": "病院の夜。窓の外の霧に名を呼ばれた気がして、ミナは思わず「どうぞ」とつぶやいてしまった。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_skeleton",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_skeleton",
+   "text": "声を立てるな。……お前の夫たちは、私の家を荒らした。私の箱を。だから、私は、彼らの一番大切なものを、もらう。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "窓の霧が……人の形に……！",
+   "eyes": "surprise",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "extra_skeleton",
+   "text": "お前は、私の葡萄酒絞り器になる。しばらくの間は。そして、のちには、私の伴侶になる。"
+  },
+  {
+   "op": "nar",
+   "text": "伯爵は、自分の胸を爪で裂き、ミナの口を、そこへ押しつけた。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_skeleton"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "rei",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "extra_wizard",
+   "pos": "right"
+  },
+  {
+   "op": "nar",
+   "text": "男たちが部屋に飛び込んだとき、伯爵は、霧になって消えた。ミナの額に、聖餅を当てると、赤い焼き印のような痕が残った。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "汚れてしまった。私は、汚れてしまった。……ジョナサン、私に触れないで。",
+   "eyes": "crying"
+  },
+  {
+   "op": "say",
+   "actor": "rei",
+   "text": "触れる。君を離さない。君がどうなっても、私は、君と同じ道を行く。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "もし、私が、あの方のようになったら……ルーシーのように。その時は、ためらわないで。約束して。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "約束しよう。だが、そうはさせぬ。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "先生、私の頭の中に、伯爵の声が聞こえます。波の音。帆柱のきしみ。……あの方は、船の中です。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "奥さん、その繋がりを、逆に使えるかもしれない。あなたを通して、あの者の居場所を読む。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "ミナは、催眠で伯爵の居場所を読むと申し出る",
+     "jump": "m_trance"
+    },
+    {
+     "text": "ミナは、自分を置いて行くよう皆に頼む",
+     "jump": "m_leave"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "m_trance"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "毎日、日の出と日の入りに、私を眠らせてください。その時だけ、あの方の心が開きます。"
+  },
+  {
+   "op": "say",
+   "actor": "rei",
+   "text": "危険すぎる。君が、向こうに引き込まれたら。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "怖いです。でも、記録は、最後まで、私が取ります。"
+  },
+  {
+   "op": "jump",
+   "to": "m_chase"
+  },
+  {
+   "op": "label",
+   "id": "m_leave"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "私を、ここに置いていって。あの方は、私を通して、皆さんの計画も知ってしまう。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "いや。知られてもかまわぬ嘘を、あなたの前で話そう。それに、あなたの目なしでは、追えぬ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "label",
+   "id": "m_chase"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "rei"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_wizard"
+  },
+  {
+   "op": "bg",
+   "src": "mountainpass",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "mountainpass"
+  },
+  {
+   "op": "nar",
+   "text": "十一月六日。トランシルヴァニアの峠。雪。日没まで、あと一時間。ジプシーたちが、一つの箱を荷車に積んで、城へ急いでいる。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "extra_wizard",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "先生、私の額の痕が、燃えるように熱い。……城が、近い。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "伯爵は、船でヴァルナへ向かうと思わせて、ガラツへ入った。私の目を、逆に欺こうとしたのです。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "輪を描いた。聖餅で。あなたは、輪から出てはいけない。あの者の花嫁たちも、ここには入れぬ。"
+  },
+  {
+   "op": "nar",
+   "text": "吹雪の向こうから、白い女たちが三人、輪の外を歩き回り、歌うように、ミナを呼んだ。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "来なさい、と呼んでいる。……でも、私は、出ない。ジョナサンが来るまで、待つ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "show",
+   "actor": "rei",
+   "pos": "center"
+  },
+  {
+   "op": "nar",
+   "text": "銃声。馬の蹄。ジョナサンとモリスが、荷車に追いついた。箱の蓋がこじ開けられる。"
+  },
+  {
+   "op": "nar",
+   "text": "中に、土にまみれた伯爵が横たわっていた。沈みかけた夕日に、赤い目が、勝ち誇ったように光った。"
+  },
+  {
+   "op": "say",
+   "actor": "rei",
+   "text": "ミナを、返せ！",
+   "eyes": "anger"
+  },
+  {
+   "op": "nar",
+   "text": "ジョナサンの大きなナイフが、伯爵の喉を裂いた。同時に、モリスの短剣が、胸を貫いた。"
+  },
+  {
+   "op": "nar",
+   "text": "一瞬のうちに、伯爵の体は、塵となって崩れた。その顔に、最後に、安らぎのような表情が浮かんだ。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "額の痕が……消えた。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "nar",
+   "text": "モリスは、戦いの傷で、雪の上に倒れた。ミナの額を見て、微笑んで、息を引き取った。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "モリスさん……。私の額を、最後に見ていてくれた。",
+   "eyes": "crying"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_wizard"
+  },
+  {
+   "op": "hide",
+   "actor": "rei"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "rei",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei",
+   "text": "七年後の覚え書き。私たちには、男の子がいる。名前は、皆の名前をつないで、クインシーと呼んでいる。モリスの名だ。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "書類の山を、今、見返すと、ほとんどタイプ打ちの紙ばかり。本物の証拠は、ほとんどない。誰も、信じてはくれないでしょう。"
+  },
+  {
+   "op": "say",
+   "actor": "rei",
+   "text": "先生は、坊やを膝に乗せて言った。この子は、いつか、母さんがどれほど勇敢だったか知るだろう、と。"
+  },
+  {
+   "op": "say",
+   "actor": "rei",
+   "text": "それでいい。信じてもらうために、綴じたのではない。一緒に読むために、綴じたのだ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "一人ずつなら、きっと、誰も助からなかった。",
+   "eyes": "joy"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "rei"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "『ドラキュラ』、これにて幕です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "怪物は、人をひとりずつ孤立させました。城の囚人に。眠る娘に。夜の窓辺に。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "それに抗ったのは、銀の弾でも、白木の杭でもなく、互いの記録を、机の上に並べることでした。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "怖い夢を見た夜は、誰かに話してください。あなたの日記の一行が、別の誰かの一行と、つながるかもしれません。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

@@ -1,0 +1,683 @@
+{
+ "meta": {
+  "id": "lin-chong-snow-temple",
+  "title": "水滸伝・林冲風雪山神廟 ―雪夜の決別―",
+  "original": "『水滸伝』林冲風雪山神廟（古典・著作権消滅）",
+  "adaptation": "moderate",
+  "format": "v3",
+  "minutes": 19,
+  "synopsis": "禁軍教頭の林冲は高俅一派に陥れられ、刺配先でも命を狙われる。魯智深に救われながら滄州へ着き、草料場を任される。大雪で小屋が潰れ山神廟へ避難した夜、放火と暗殺の計画を耳にする。",
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "林冲",
+   "actor": "rei_rider",
+   "costume": "default"
+  },
+  {
+   "role": "魯智深",
+   "actor": "gou",
+   "costume": "default"
+  },
+  {
+   "role": "陸謙",
+   "actor": "nibulus",
+   "costume": "default"
+  },
+  {
+   "role": "高俅の使い",
+   "actor": "iwao",
+   "costume": "default"
+  },
+  {
+   "role": "酒屋の主人",
+   "actor": "extra_elder",
+   "costume": "default"
+  },
+  {
+   "role": "役人",
+   "actor": "kurogane",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "capital": "bg/linchong-capital-2048x1152.webp",
+  "wildwood": "bg/wild-boar-forest-2048x1152.webp",
+  "cangzhou": "bg/cangzhou-tavern-2048x1152.webp",
+  "fodder": "bg/fodder-depot-snow-2048x1152.webp",
+  "temple": "bg/mountain-god-temple-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "雪の夜の物語をひとつ。中国の長編『水滸伝』から、林冲という武人のお話です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "林冲は都の禁軍で槍棒を教える教頭。腕も立ち、人柄もよく、美しい妻もいました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "ところが、権力者の息子に妻を見初められたことから、運命が狂いはじめます。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "我慢に我慢を重ねた男が、雪の山神廟で、ついに堪忍袋の緒を切る夜。どうぞご覧ください。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "capital",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "capital"
+  },
+  {
+   "op": "nar",
+   "text": "都の武芸場。林冲の槍さばきを、若い兵たちが息を詰めて見ている。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_rider",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "槍は腕で突くのではない。腰で突き、足で引く。もう一度。"
+  },
+  {
+   "op": "show",
+   "actor": "nibulus",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "林冲兄貴、精が出るな。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "陸謙か。幼なじみが来てくれると、稽古場が明るくなる。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "……高太尉の屋敷で、兄貴の自慢の宝刀を見たいと言っている。持ってきてくれないか。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "高俅さまが？　分かった、すぐ届けよう。"
+  },
+  {
+   "op": "hide",
+   "actor": "nibulus"
+  },
+  {
+   "op": "nar",
+   "text": "林冲が通されたのは、白虎節堂。武器を持って入れば死罪となる、軍の評議の間だった。"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "刀を帯びて節堂に踏み込むとは。林冲、謀反のつもりか。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "違います！　太尉さまが刀を見たいと仰せだと、陸謙が……。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "陸謙など知らん。捕らえよ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "……そういうことか。若さまが妻に目をつけた。邪魔な夫を消すために、罠を。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "nar",
+   "text": "林冲は顔に入れ墨をされ、遠い滄州へ流されることになった。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_rider"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "bg",
+   "src": "wildwood",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "wildwood"
+  },
+  {
+   "op": "nar",
+   "text": "野猪林。昼でも薄暗い森の中、護送の役人二人が、林冲を木に縛りつけた。"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "rei_rider",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "悪く思うな。高太尉のお使いから、銀をもらっている。ここで死んだことにしてくれと。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "……役人にまで手を回していたか。都を出た日から、足の鎖が妙に重かった。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "恨むなら、美しい奥方を持ったことを恨め。"
+  },
+  {
+   "op": "nar",
+   "text": "役人が棍棒を振り上げたその時、森の奥から鉄の禅杖が飛んできて、松の木を打ち折った。"
+  },
+  {
+   "op": "show",
+   "actor": "gou",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "そこまでだ！　弱い者いじめの小役人め、その棒、へし折ってやろうか！",
+   "eyes": "anger",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "魯智深！　なぜここに。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "都を出たときから、ずっと後をつけていたのよ。兄弟分がどこで殺されるか、心配でな。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "ひ、ひいっ！　坊主のくせに、なんて力だ……。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "斬ってやろうか、兄弟？"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "やめてくれ。この者たちを斬れば、私は本当の罪人になる。"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "お前はお人好しすぎる。……分かった。滄州まで、わしがこやつらを見張ってやる。",
+   "eyes": "anger"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_rider"
+  },
+  {
+   "op": "hide",
+   "actor": "gou"
+  },
+  {
+   "op": "bg",
+   "src": "cangzhou",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "cangzhou"
+  },
+  {
+   "op": "nar",
+   "text": "滄州の小さな酒屋。雪の前の冷たい風が、戸板を鳴らしている。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_rider",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "right"
+  },
+  {
+   "op": "nar",
+   "text": "酒屋の主人は、かつて都で林冲に命を救われた男だった。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "李小二、まさか滄州でお前の店に来られるとは。"
+  },
+  {
+   "op": "nar",
+   "text": "主人は深く頭を下げ、酒と温かい肉を林冲の前に並べた。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "林教頭、お耳を。……昨夜、都の言葉を話す二人連れが来て、あなたさまの名を口にしておりました。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "都の者が？　……顔つきは。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "一人は痩せて背が低く、ひとりは尊大な使いの者。……陸謙、という名が、ちらりと。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "陸謙……。都からここまで、追ってきたのか。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "李小二、礼を言う。今夜から、刀を枕元に置いて眠ろう。"
+  },
+  {
+   "op": "nar",
+   "text": "その日、林冲は天王堂の番から、町はずれの大軍草料場の番へ移された。牢城の役人の、急な命令だった。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_rider"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "bg",
+   "src": "fodder",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "fodder"
+  },
+  {
+   "op": "nar",
+   "text": "大軍草料場。干し草の山が並ぶ広い敷地に、雪が降り積もっていく。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_rider",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "草料場の番。楽な役目だと、役人は笑っていた。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "小屋は傾いて、壁の隙間から雪が吹き込む。火鉢の炭も、心細い。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "酒を買いに行こう。近くの村まで、槍の先に瓢箪を下げて。"
+  },
+  {
+   "op": "nar",
+   "text": "林冲が戻ると、雪の重みで、小屋は屋根ごと押しつぶされていた。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "……小屋が潰れている。火鉢の火は、雪の下で消えたか。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "今夜の寝床がない。近くに古い山神廟があった。あそこで夜を明かそう。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_rider"
+  },
+  {
+   "op": "bg",
+   "src": "temple",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "temple"
+  },
+  {
+   "op": "nar",
+   "text": "山神廟。崩れかけた堂の中で、林冲は扉に大きな石を立てかけ、酒を飲んで横になった。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_rider",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "山の神よ、一晩だけ軒を借ります。雪がやんだら、出ていきます。",
+   "eyes": "closed"
+  },
+  {
+   "op": "nar",
+   "text": "夜更け、草料場のほうが真っ赤に燃え上がった。扉の外から、男たちの声がした。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "……火だ。扉の外に、人の気配がする。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "show",
+   "actor": "nibulus",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "うまくいった。干し草に火をつけた。あの男は今頃、小屋の中で焼け死んでいる。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "……陸謙。",
+   "eyes": "closed"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "骨を拾って都へ持ち帰れ。若さまがお喜びになる。"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "仮に逃げ出しても、草料場を焼いた罪で、どのみち死罪だ。逃げ場はない。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "……陸謙。幼い頃から兄弟と呼んだ男が、扉一枚向こうで、俺の死を笑っている。",
+   "eyes": "anger"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "林冲は、扉を開けて名乗る",
+     "jump": "m_name"
+    },
+    {
+     "text": "林冲は、黙って石をどける",
+     "jump": "m_silent"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "m_name"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "陸謙、聞こえたぞ！　林冲は、ここにいる！",
+   "eyes": "anger",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "な……生きて……！",
+   "eyes": "surprise"
+  },
+  {
+   "op": "jump",
+   "to": "m_fight"
+  },
+  {
+   "op": "label",
+   "id": "m_silent"
+  },
+  {
+   "op": "nar",
+   "text": "石の転がる音に、男たちが振り返った。雪明りの中に、槍を構えた林冲が立っていた。"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "ひっ……お、お前……！",
+   "eyes": "surprise"
+  },
+  {
+   "op": "label",
+   "id": "m_fight"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_rider"
+  },
+  {
+   "op": "hide",
+   "actor": "nibulus"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "nar",
+   "text": "扉が開き、雪明りの中に、三人が向かい合った。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_rider",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "nibulus",
+   "pos": "right"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "俺は、何度も耐えた。濡れ衣にも、入れ墨にも、森の縄にも。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "だが、焼き殺そうとした相手を、もう兄弟とは呼ばない。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "許してくれ！　命令だったんだ！　俺の意思じゃない！",
+   "eyes": "crying"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "意思でなかったなら、なおさら、許す理由がない。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "nibulus",
+   "text": "……林冲の、兄貴……。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "さらばだ。"
+  },
+  {
+   "op": "nar",
+   "text": "雪の夜、山神廟の前で、林冲の槍が三度ひらめいた。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_rider"
+  },
+  {
+   "op": "hide",
+   "actor": "nibulus"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "show",
+   "actor": "rei_rider",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "都へ戻る道は消えた。妻の顔を、もう一度見ることもないだろう。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "行こう。梁山泊へ。役人に追われた者たちが、水の上に砦を作っているという。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "今夜の雪は、俺の過去を全部埋めてくれる。足跡だけを、ひとつ残して。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_rider"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "『水滸伝』林冲、雪夜の山神廟、これにて幕です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "正しく生きようとした男が、罠に落ち、裏切られ、最後に槍を取りました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "林冲はこのあと梁山泊の好漢のひとりとなり、長い物語を生きていきます。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "耐えることと、怒ることの境目。雪の夜は、それを静かに問いかけてきます。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

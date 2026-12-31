@@ -1,0 +1,901 @@
+{
+ "meta": {
+  "id": "the-lost-world",
+  "title": "失われた世界 ―台地の生存者―",
+  "original": "Arthur Conan Doyle, The Lost World（原典著作権消滅）",
+  "adaptation": "moderate",
+  "format": "v3",
+  "minutes": 16,
+  "synopsis": "記者マローンはチャレンジャー教授の探検に参加し、サマリー、ロクストンと台地へ渡る。橋を失って孤立し、恐竜、猿人、先住民の争いに遭う。帰国後、証拠として翼竜が公開される。",
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "マローン",
+   "actor": "rei_trackcape",
+   "costume": "default"
+  },
+  {
+   "role": "チャレンジャー教授",
+   "actor": "iwao",
+   "costume": "default"
+  },
+  {
+   "role": "サマリー教授",
+   "actor": "extra_elder",
+   "costume": "default"
+  },
+  {
+   "role": "ロクストン卿",
+   "actor": "kurogane",
+   "costume": "default"
+  },
+  {
+   "role": "台地の若者",
+   "actor": "yui",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "lecture": "bg/challenger-lecture-2048x1152.webp",
+  "jungle": "bg/amazon-expedition-2048x1152.webp",
+  "plateau": "bg/lost-world-plateau-2048x1152.webp",
+  "camp": "bg/plateau-night-camp-2048x1152.webp",
+  "museum": "bg/pterosaur-reveal-hall-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "南米のジャングルの奥に、切り立った崖に囲まれた台地があります。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "その上では、恐竜がまだ生きている。――そう言い張る教授がおりました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "コナン・ドイルの『失われた世界』。怒りっぽい大教授と疑い深い老教授。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "狩りの名人の貴族と、若い新聞記者。四人の探検隊の冒険です。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "lecture",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "lecture"
+  },
+  {
+   "op": "nar",
+   "text": "ロンドンの動物学協会の講演会場。壇上で、大柄な髭の男が拳を振り上げている。"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "南米のアマゾン奥地に、ジュラ紀の生き物が生き残っている！"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "私はこの目で、翼竜を見た！"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "写真も、標本もないではないか。熱病の夢でも見たのだろう。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "写真はある！　だが、ぼやけている。湿気でな。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "では、誰かが行って確かめるしかあるまい。嘘か、本当か。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "よろしい！　調査隊を送れ！　私の言葉が正しいか、その目で見てくるがいい！"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "show",
+   "actor": "rei_trackcape",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "新聞社のマローンです。私が行きます。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "危険なことをして、好きな人に認めてもらいたいのです。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "動機が不純だ。だが、記者が要る。証人としてな。"
+  },
+  {
+   "op": "nar",
+   "text": "調査隊に加わったのは、サマリー教授、狩猟家のジョン・ロクストン卿、そしてマローンだった。"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_trackcape"
+  },
+  {
+   "op": "bg",
+   "src": "jungle",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "jungle"
+  },
+  {
+   "op": "nar",
+   "text": "南米の密林。巨大な崖の壁が、雲を突いてそびえている。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_trackcape",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "……首が痛くなります。高さは、どれくらいでしょう。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "百メートル以上だな。見上げると、空のほうが下に感じる。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "足がかりひとつない。教授は、いったいどうやって上がったのか。"
+  },
+  {
+   "op": "nar",
+   "text": "そのとき、崖の上を、大きな影が横切った。三人は同時に顔を上げた。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "あれは……鳥じゃない。翼に、指の骨が浮き出ている。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "……動くな。いや、わしが動けんのだ。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "nar",
+   "text": "腰の抜けたサマリー教授と入れ替わりに、先に着いていたチャレンジャー教授が茂みから現れた。"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "翼竜だ！　見たか、諸君。私の言ったとおりだろう！"
+  },
+  {
+   "op": "nar",
+   "text": "一行は、崖のそばに立つ一本の巨木を切り倒し、台地への橋にした。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "幹を渡る。下を見るなよ、マローン君。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "見るなと言われると、見たくなるのが記者の性分で……うわ、深い。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "見たな。では、もう前だけ見ろ。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_trackcape"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "bg",
+   "src": "plateau",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "plateau"
+  },
+  {
+   "op": "nar",
+   "text": "台地の上。シダの森、見たこともない巨大な足跡。背後で、轟音がした。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_trackcape",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "橋が！　木の橋が、谷底へ落ちた！",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "誰かが切り倒したな。……帰り道が、なくなった。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "僕たちは、太古の世界に閉じ込められたのか。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "nar",
+   "text": "茂みの向こうから、地響きが近づいてきた。木々の間を、灰色の山が動いていく。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "あれは……イグアノドン。……一頭、二頭、三頭。群れだ。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "静かにしろ。あの大きさで、こちらに気づいていない。今のうちに数えろ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "本の挿絵でしか見たことのないものが、目の前で、草を食べている。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "美しいが、食われる側の気持ちで見ておけ。肉食の連中もいるはずだ。"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "center"
+  },
+  {
+   "op": "nar",
+   "text": "崖沿いの巣から、翼竜の雛が落ちてきた。チャレンジャー教授が、両腕で受け止めた。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "おお、落ちるな。……よし、捕まえた。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "教授、それは。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "翼竜の雛だ。生きた証拠だぞ、マローン君。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "持って帰るんですか。ロンドンまで。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "もちろんだ。ぼやけた写真の代わりに、今度は本物を連れて帰る。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "籠に入れて、野営地で預かろう。騒ぐようなら、わしが見張る。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_trackcape"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "bg",
+   "src": "camp",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "camp"
+  },
+  {
+   "op": "nar",
+   "text": "夜の野営地。焚き火のまわりで、三人が身を寄せ合っている。サマリー教授はテントの中で眠っている。"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "rei_trackcape",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "今夜は僕が見張りです。……森の奥で、何かが光っている。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "目だ。一つ、二つ。……三つ目は、もっと高いところに。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "肉食竜だ。火を絶やすな。火の届くところまでしか、奴らは来ない。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "目が離れていく。……行ったか。今夜は、火の勝ちだ。"
+  },
+  {
+   "op": "nar",
+   "text": "夜明け前。吠える声と木の折れる音。猿人の群れが野営地を襲った。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "テントだ！　奴ら、テントごと引きずっていく！"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "教授！　ロクストン卿、教授たちが！",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "マローン、伏せろ！"
+  },
+  {
+   "op": "nar",
+   "text": "マローンは焚き火の陰に身を伏せ、難を逃れた。チャレンジャー教授も、テントもろとも闇へ引きずられていった。"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "……行ったか。残ったのは、我々二人だけだ。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "足跡は、崖の上の木立へ続いている。あれが奴らの村だろう。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "取り戻しに行くぞ。……お前の記者魂の、見せどころだ。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_trackcape"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "bg",
+   "src": "plateau",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "plateau"
+  },
+  {
+   "op": "nar",
+   "text": "猿人の村。崖の上の木々に、粗末な小屋が並ぶ。崖の縁に、縄で縛られた若者が突き出されていた。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_trackcape",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "ロクストン卿、崖の縁に、人が。猿人たちは、捕まえた者を崖から突き落とすんだ。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "次は、あの若者の番だ。教授たちは、その後ろに並ばされている。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "銃を撃てば、猿人が一斉にこっちへ来ます。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "それでいい。わしが引きつける。お前は、若者の縄を切れ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "……やってみます。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "こっちだ！　わしを追え！"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "nar",
+   "text": "銃声が森にこだました。猿人たちが一斉に吠え、音のほうへ駆け出した。マローンは崖の縁へ走った。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……誰なの、あなた。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "動かないで。今、縄を切る。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……空の色の目をした人。あなたたちは、どこから来たの。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "地上の、ずっと遠くから。……さあ、立てるか。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "立てる。仲間が、まだ二人、あの小屋に捕らえられている。一緒に来て。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "教授たちも助けなければ。順番に行こう。まず小屋の近くまで。"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "right"
+  },
+  {
+   "op": "nar",
+   "text": "騒ぎの中で縄を解いたチャレンジャー教授が、木立から駆けてきた。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "マローン君！　サマリーが小屋へ回って、捕まっていた若者たちの縄を解いた！"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "二人とも、無事なの。"
+  },
+  {
+   "op": "nar",
+   "text": "小屋の陰から、二つの影が飛び出し、村のほうへ走り抜けた。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……見えた。あれは、私の仲間だ。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "ああ、村のほうへ走っていった。あの爺さん、意外に足が速い。"
+  },
+  {
+   "op": "nar",
+   "text": "遠くで角笛が鳴った。若者の村の仲間が、弓を持って駆けつけてきた。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "私の村の者たちだ。猿人は、もう村には近づけない。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "銃声だ。ロクストンが、まだ戦っておる。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "弓の音もします。村の人たちが、押しています。"
+  },
+  {
+   "op": "nar",
+   "text": "探検隊の銃と先住民の弓に押され、猿人たちは森の奥へ退いていった。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……森が、静かになった。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_trackcape"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "rei_trackcape",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "助けてくれて、ありがとう。礼に、この台地から降りる秘密の洞窟を教えましょう。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "本当か。橋がなくても、降りられるのか。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "昔から、私たちの村だけが知っている道です。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "雛は野営地の籠の中だ。迎えに行って、そのまま洞窟へ向かおう。"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "探検隊は、すぐに洞窟から地上へ帰る",
+     "jump": "m_home"
+    },
+    {
+     "text": "探検隊は、もう少し台地を調べてから帰る",
+     "jump": "m_stay"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "m_home"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "帰ろう。証拠を持って帰らなければ、誰にも信じてもらえない。"
+  },
+  {
+   "op": "jump",
+   "to": "m_leave"
+  },
+  {
+   "op": "label",
+   "id": "m_stay"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "あと三日。いや、二日でいい。新種を十二は見つけてみせる。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "教授、食料はあと一日分です。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "……一日でいい！"
+  },
+  {
+   "op": "jump",
+   "to": "m_leave"
+  },
+  {
+   "op": "label",
+   "id": "m_leave"
+  },
+  {
+   "op": "nar",
+   "text": "一行は翼竜の雛の籠を抱え、若者に案内されて洞窟を抜け、地上へ降り立った。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_trackcape"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "bg",
+   "src": "museum",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "museum"
+  },
+  {
+   "op": "nar",
+   "text": "ロンドンの公開講演会場。人々は、探検隊の報告を疑いの目で聞いている。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_trackcape",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "私たちは見ました。恐竜を。翼竜を。猿人を。"
+  },
+  {
+   "op": "nar",
+   "text": "会場から、作り話だ、新聞の宣伝だ、とやじが飛んだ。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "ならば、見るがいい！"
+  },
+  {
+   "op": "nar",
+   "text": "教授が箱のふたを開けた。中から、灰色の翼竜が飛び出し、会場の天井を旋回した。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "船の中でずいぶん大きくなった、あの雛です。……あ、窓が開いている！"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "外へ……飛んでいった。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "逃げた。だが、何千人もの目が見た。これ以上の証拠はあるまい。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "……認めよう、チャレンジャー。わしの目も、今、見た。"
+  },
+  {
+   "op": "nar",
+   "text": "会場は大歓声に包まれ、探検隊の面々は群衆の肩に担がれて、通りへ運び出された。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "好きな人には、帰ってきたら、もう別の人と結婚していると言われたけれど。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "でも、いい。僕はもう一度、あの台地へ行きたい。誰かに認められるためじゃなく。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_trackcape"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "『失われた世界』、これにて幕です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "誰にも信じてもらえなかった話が、最後に一羽の翼竜で証明されました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "証拠の雛は空へ帰りましたが、見た人たちの目には、確かに残りました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "地図の余白を見つけたら、それは冒険の入口です。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

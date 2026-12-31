@@ -1,0 +1,761 @@
+{
+ "meta": {
+  "id": "ainu-little-wolf",
+  "title": "小狼の神「ホテナオ」",
+  "original": "知里幸惠編訳『アイヌ神謡集』所収（古典神謡）",
+  "adaptation": "faithful",
+  "format": "v3",
+  "minutes": 20,
+  "synopsis": "浜で遊ぶ小狼の神は小男の道を十二度さえぎる。怒った小男は岬と川の昔の名・今の名を問う。小狼は答え、さらに小男がオキキリムイの炉縁から生まれた魚だと素性を明かす。",
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "小狼の神",
+   "actor": "kurogane",
+   "costume": "default"
+  },
+  {
+   "role": "小男／炉縁魚",
+   "actor": "rei_casual",
+   "costume": "default"
+  },
+  {
+   "role": "オキキリムイ（回想）",
+   "actor": "yui",
+   "costume": "default"
+  },
+  {
+   "role": "神々（回想）",
+   "actor": "extra_elder",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "beach": "bg/ainu-wolf-beach-2048x1152.webp",
+  "cape": "bg/ainu-sacred-cape-2048x1152.webp",
+  "river": "bg/ainu-named-river-2048x1152.webp",
+  "memory": "bg/okikirmui-hearth-memory-2048x1152.webp",
+  "sea": "bg/red-fish-sea-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "いらっしゃいませ、NONO座へ。アイヌの神謡から、小さな神さまの歌をおひとつ。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "歌い手は小狼の神。サケヘは「ホテナオ」。跳ねるような、遊ぶような響きです。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "浜で遊ぶ子どもの神と、通りすがりの小男が、知恵比べをします。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "岬の名前、川の名前、そして相手の生まれ。言い当てたほうが勝ちです。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "beach",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "beach"
+  },
+  {
+   "op": "nar",
+   "text": "春の浜辺。白い砂に、波が細い線を引いては消していく。"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "ホテナオ。私は浜で遊んでいた。砂を掘り、貝を転がし、波を追いかけて。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "ホテナオ。父の狼神は山の上。私はまだ小さいから、浜で遊ぶのが仕事。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "打ち上げられた昆布を首に巻いて、首飾りのつもり。カモメに笑われても気にしない。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "足跡を波が消すのが面白くて、何度も何度も同じところを走る。ホテナオ。",
+   "eyes": "fun"
+  },
+  {
+   "op": "nar",
+   "text": "浜の向こうから、背の低い男がひとり、すたすたと歩いてきた。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "そこをどけ、小僧。わしは急いでいる。浜の東へ行かねばならん。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "ホテナオ。妙な男だ。顔が、火にあぶったように赤い。背中が、丸い。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "それに、すれ違うとき、ふっと煙の匂いがした。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "匂うか。……昔の仕事の匂いが、抜けんのだ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "どんな仕事。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "小僧に話すことではない。……さあ、どけ。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "ホテナオ。どこうか、どくまいか。私は男の前に、ひょいと跳んで立った。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "どけと言っておるのに。右へ回れば右へ、左へ回れば左へ。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "ホテナオ。もう一度、前に立つ。二度、三度、四度。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "五度目だぞ。六度目だぞ。いったい何のつもりだ。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "ホテナオ。七度、八度、九度。この男、からかうと面白い。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "十度！　十一度！　十二度！　ええい、もう我慢ならん！",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "お前のような小僧に、わしの用事が分かるものか。大事な、大事な用事なのだ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "日が沈むまでに、浜の東の果ての、黒い岬へ着かねばならん。……着かねば、わしは、二度と、帰れなくなる。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "ホテナオ。大事な用事なら、なおさら急がずに歩けばいい。転ぶと痛いよ。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "口の減らない小僧め。お前の親は、礼儀を教えなかったのか。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "小僧、そんなに暇なら答えてみろ。答えられなければ、わしの前から消えろ。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "ホテナオ。いいとも。何でも聞くがいい。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "bg",
+   "src": "cape",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "cape"
+  },
+  {
+   "op": "nar",
+   "text": "浜の途中にそそり立つ岬。東の果ての黒い岬は、まだ、ずっと先だ。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "風が冷たい。……わしは、寒いのがいちばん苦手でな。"
+  },
+  {
+   "op": "nar",
+   "text": "小男は、日の当たる岩に背中を押しつけ、両手をこすり合わせた。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "あの岬を見ろ。あれは昔、何と呼ばれていた。そして今は、何と呼ばれている。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "ホテナオ。昔の人は、あそこを「鳥の羽を休める岬」と呼んだ。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "渡り鳥が海を越える前に、必ずあの岩で羽を休めたからだ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "……では、今は。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "ホテナオ。今は「波の砕ける岬」。鳥が来なくなり、波の音ばかり大きくなったからだ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "小僧のくせに、よく知っておる。誰に習った。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "父の背中で聞いた。名前には、その土地で何があったかが残っている。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "名など、呼べればそれでよかろう。昔の名を覚えて何になる。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "ホテナオ。昔の名を忘れたら、鳥がいたことも忘れてしまう。忘れたら、戻ってこない。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "……ふん。屁理屈だけは一人前だ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "bg",
+   "src": "river",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "river"
+  },
+  {
+   "op": "nar",
+   "text": "岬の付け根に、細い川が海へ注いでいる。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "岬はまぐれだ。ではこの川はどうだ。昔の名と、今の名を言ってみろ。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "ホテナオ。昔は「鮭がひしめく川」。川面が背びれで埋まるほど、鮭が上ったからだ。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "今は「浅瀬の川」。上流で土が崩れて、川底が浅くなってしまった。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "……鮭がひしめいていたころを、わしは知らん。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "ホテナオ。お前が知らないのは当たり前。今の姿のお前は、まだ、生まれて間もないのだから。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "何だと？　わしを小僧扱いするか。わしのほうがずっと年上だ。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "答えてばかりで、いい気になるな。今度はわしが聞く。お前の父の山は、昔、何と呼ばれた。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "ホテナオ。「狼が月に歌う山」。今は「雪の消えぬ山」。父は、まだ歌っている。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "……親の山の名を、すらすらと言えるのだな。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "言えるさ。自分がどこから来たか、知っているから。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "では、今度は私が聞こう。お前はどこで生まれた。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "そ、それは……言う必要などない。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "生まれなど、どうでもよかろう。わしはわしだ。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "ホテナオ。さっきお前は、昔の名など要らぬと言った。では、自分の昔も要らないのか。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "……要らないとは、言っておらん。ただ、言いたくないだけだ。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "ホテナオ。言えないのなら、私が言ってやろう。",
+   "eyes": "fun"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "bg",
+   "src": "memory",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "memory"
+  },
+  {
+   "op": "nar",
+   "text": "ずっと昔の狩小屋。炉のそばで、若い英雄オキキリムイが木を削っている。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "冬が来る前に、炉の縁を新しくしよう。この榛の木なら、火にもよく耐える。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "削りくずは炉の火にくべて、神々へ煙を届けよう。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "オキキリムイよ、炉の縁は家の守り。木の神に礼を言ってから使うのだ。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "木の神よ、あなたの体を炉の縁にいただきます。家の火を守ってください。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "よかろう。榛は、丸く削れば火のそばで長く働く。大事にしてやれ。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "子どもたちが炉を囲んで眠るとき、この縁がいちばん近くで見守ってくれる。",
+   "eyes": "joy"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "nar",
+   "text": "長い年月、炉の縁は火にあぶられ、煙にいぶされた。"
+  },
+  {
+   "op": "nar",
+   "text": "やがて古くなった炉縁は外され、川に流された。それは水の中で、一匹の魚になった。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "bg",
+   "src": "river",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "river"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "ホテナオ。お前は、オキキリムイの家の炉縁だ。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "榛の木で作られ、火の番をし、古くなって川に流され、魚になった。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "だから顔は赤く、背が丸い。炉の火に長くあぶられた色が、まだ残っているのだ。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "煙の匂いも、寒がりも、火のそばで長く働いたからだ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "……なぜ、それを知っている。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "父の背中で聞いたと言っただろう。土地の名も、物の生まれも、同じように語り継がれる。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "人の姿を借りて、浜を歩いてみたかった。人のように偉そうにしてみたかった。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "ホテナオ。偉そうにしなければ、私も道をふさがなかった。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "わしの正体を知った者の前では、もうこの姿ではいられない。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "それに、ほら。……日が、もう、海に触れる。岬までは、もう間に合わぬ。ここから、海へ還るしかない。",
+   "eyes": "closed"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "小狼の神は、小男を引き止める",
+     "jump": "m_stay"
+    },
+    {
+     "text": "小狼の神は、黙って見送る",
+     "jump": "m_go"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "m_stay"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "待て。からかったのは悪かった。もう少し、一緒に浜で遊ばないか。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "ありがとう、小さな神よ。だが、知られた者は帰らねばならん。それが決まりだ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "jump",
+   "to": "m_after"
+  },
+  {
+   "op": "label",
+   "id": "m_go"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "ホテナオ。行くなら行け。名を知られた者は、元の姿に戻るものだ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "最後まで生意気な小僧だ。……だが、嫌いではなかったぞ。"
+  },
+  {
+   "op": "label",
+   "id": "m_after"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "bg",
+   "src": "sea",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "sea"
+  },
+  {
+   "op": "nar",
+   "text": "沖へ続く青い海。白い波頭が、どこまでも並んでいる。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "さらばだ、浜の小さな神。いつか鮭がまた川にひしめく日が来たら、思い出してくれ。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "nar",
+   "text": "小男は波打ち際から海へ飛び込んだ。水しぶきの中から、赤い魚が一匹、跳ねた。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "ホテナオ。赤い魚が沖へ泳いでいく。背を丸め、炉の火の色をして。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "あの男は、長いあいだ火の番をして、人の家を温めてきたのだ。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "偉そうに見えたのは、きっと、その仕事を誇りにしていたからだ。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "もっと丁寧に答えてやればよかった。名前は、からかうためのものではないのに。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "ホテナオ。私はまた浜で遊ぶ。でも、岬を見るたび、川を渡るたび、名前を思い出そう。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "と、小狼の神が、自分のことを歌いました。ホテナオ。"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "小狼の神の謡「ホテナオ」、これにてお開きです。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "岬にも川にも、昔の名と今の名があります。名前には、そこで起きたことが残っています。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "そして炉縁の魚のように、物にも生まれた場所がある。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "皆さんの町の、古い名前を誰かに聞いてみてください。きっと、知らなかった話が出てきます。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

@@ -1,0 +1,1252 @@
+{
+ "meta": {
+  "id": "ramayana",
+  "number": 121,
+  "title": "ラーマーヤナ ―森と橋と帰還―",
+  "original": "インド叙事詩『ラーマーヤナ』（伝統叙事詩）",
+  "category": "神話・叙事詩",
+  "adaptation": "moderate",
+  "format": "v3",
+  "minutes": 50,
+  "synopsis": "王位を目前に森へ追われた王子ラーマは、妻シーターを魔王ラーヴァナに奪われる。猿の勇士ハヌマーンとともに海に橋をかけ、ランカー島へ渡る。観客は、取り戻したシーターにラーマがどう向き合うかを選ぶ。",
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "ラーマ",
+   "actor": "rei_kimono",
+   "costume": "default"
+  },
+  {
+   "role": "シーター",
+   "actor": "yui",
+   "costume": "default"
+  },
+  {
+   "role": "ラクシュマナ",
+   "actor": "sasuke",
+   "costume": "default"
+  },
+  {
+   "role": "ハヌマーン",
+   "actor": "gou",
+   "costume": "default"
+  },
+  {
+   "role": "ラーヴァナ",
+   "actor": "homura",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "ayodhya_gate": "bg/ramayana-ayodhya_gate-2048x1152.webp",
+  "golden_deer": "bg/ramayana-golden_deer-2048x1152.webp",
+  "ocean_leap": "bg/ramayana-ocean_leap-2048x1152.webp",
+  "lanka_bridge": "bg/ramayana-lanka_bridge-2048x1152.webp",
+  "return_fire": "bg/ramayana-return_fire-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "古代インド、コーサラの国の都、アヨーディヤ。老いた王ダシャラタには、四人の王子がおりました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "長男のラーマは、弓の名手で、心正しく、誰からも、次の王にと、望まれていました。妻は、シーター。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "インドの叙事詩『ラーマーヤナ』。王位を目前にした王子が、森へ追われ、妻を奪われ、海を越えて、取り戻しに行くお話。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "義務を守ること。……そして、いちばん近くにいる人を、疑わないこと。その二つは、ときに、ぶつかり合うのでございます。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "ayodhya_gate",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "ayodhya_gate"
+  },
+  {
+   "op": "nar",
+   "text": "アヨーディヤの都の、城門。朝。即位の祝いの飾りが、通りに、まだ、残っている。"
+  },
+  {
+   "op": "nar",
+   "text": "ラーマが、樹皮の衣に着替えて、門の前に、立っていた。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "sasuke",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "兄上。……本当に、行かれるのですか。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "父上が、約束を、なさったのだ。……カイケーイー妃に、昔、二つの願いを、何でも叶えると。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "その願いが、兄上を、十四年、森へ追い、弟のバラタを、王にすること、だったとは！",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "父上は、約束を、破れない。……王が、約束を破れば、国の言葉は、すべて、軽くなる。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "だから、兄上が、黙って、去るのですか。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "父上の言葉を、守るのは、息子の、務めだ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "……では、私も、行きます。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "ラクシュマナ。お前には、お前の、暮らしが。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "兄上のそばにいることが、私の、暮らしです。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……妻を、置いていくのか。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "妻は、言いました。……兄上に、ついて行かぬなら、離縁する、と。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "hide",
+   "actor": "sasuke"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "sasuke",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……わたしも、まいります。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "シーター。……森は、獣が出る。雨も、日照りも、ある。宮殿の暮らしとは、まるで、違う。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "夫が、森にいるなら、森が、わたしの、宮殿です。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……つらい、旅になる。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "一人の、つらい旅より、二人の、つらい旅のほうが、半分、軽いでしょう。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "三人なら、三分の一です。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……ラクシュマナ、それは、計算が、違うわ。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "気持ちの、計算です。"
+  },
+  {
+   "op": "nar",
+   "text": "三人は、門をくぐった。都の人々が、泣きながら、見送った。"
+  },
+  {
+   "op": "nar",
+   "text": "……老王ダシャラタは、その数日後、悲しみのあまり、息を、引き取った。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "sasuke"
+  },
+  {
+   "op": "bg",
+   "src": "golden_deer",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "golden_deer"
+  },
+  {
+   "op": "nar",
+   "text": "森。ダンダカの森の奥。パンチャヴァティーの庵。数年の月日が、流れていた。"
+  },
+  {
+   "op": "nar",
+   "text": "……ある朝、庵の前の木立に、金色に輝く、鹿が、現れた。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……ラーマ。見て。……あんなに、きれいな、鹿。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……金色の、鹿か。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "捕まえて、くださいな。……毛皮を、都へ帰る日に、持って帰りたいの。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……森に、金色の鹿など、いるはずがない。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "だから、珍しいのよ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……わかった。追いかけて、みよう。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "ラクシュマナ。……シーターを、頼む。何が、あっても、そばを、離れるな。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "show",
+   "actor": "sasuke",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "……義姉上。あの鹿は、怪しい。羅刹の、化けたものかもしれません。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "兄上は、弓の名手よ。……心配、ないわ。"
+  },
+  {
+   "op": "nar",
+   "text": "森の奥から、悲鳴が、聞こえた。……ラーマの声だった。「シーター！　ラクシュマナ！　助けてくれ！」"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……ラーマ！",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "……あれは、兄上の声ではない。化け物の、声色です。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "どうして、そう言えるの！　……早く、助けに、行って！",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "兄上を、倒せる者など、この森には、おりません。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "兄上は、私に、ここで、義姉上を、守れと、言いました。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "あなたは、兄上が、死ねばいいと、思っているの！　……わたしが、欲しいの！"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "……そこまで、おっしゃいますか。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "nar",
+   "text": "ラクシュマナは、地面に、一本の線を、引いた。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "この線の内側に、いてください。……誰が来ても、決して、出てはなりません。"
+  },
+  {
+   "op": "nar",
+   "text": "ラクシュマナは、森の奥へ、走っていった。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "sasuke"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "homura",
+   "pos": "right"
+  },
+  {
+   "op": "nar",
+   "text": "庵の前。一人の、年老いた、托鉢僧が、現れた。……杖をつき、施しの鉢を、差し出している。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "……娘さん。……どうか、一口の、施しを。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……お待ちください。今、お持ちします。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "線の、外まで、持ってきてくださらんか。……年寄りの、足では、そこまで、届かぬ。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……托鉢の方に、施しを、拒むのは、罪。",
+   "eyes": "closed"
+  },
+  {
+   "op": "nar",
+   "text": "シーターは、一歩、線の外へ、踏み出した。……その瞬間、托鉢僧の姿が、膨れ上がった。十の頭。二十の腕。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "……わしは、ランカーの王、ラーヴァナ。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "十の、頭……！",
+   "eyes": "surprise",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "そなたの、美しさは、ランカーまで、聞こえておった。……わしの、妃に、なってもらう。"
+  },
+  {
+   "op": "nar",
+   "text": "ラーヴァナは、シーターを、空飛ぶ車に、乗せて、南の空へ、飛び去っていった。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "homura"
+  },
+  {
+   "op": "bg",
+   "src": "ocean_leap",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "ocean_leap"
+  },
+  {
+   "op": "nar",
+   "text": "南の海辺。マヘーンドラの山の上。ラーマとラクシュマナは、猿の王国の、軍勢と、手を結んでいた。"
+  },
+  {
+   "op": "nar",
+   "text": "……猿の勇士、ハヌマーンが、海を、見つめている。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "gou",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "ハヌマーン。……ランカーは、この海の、向こうか。"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "鳥の王の、弟が、教えてくれました。……あの島に、黒い城が、あると。"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "百ヨージャナの、彼方。……鳥でも、渡れぬ、遠さで、ございます。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……シーターは、あの島に、囚われている。……生きているかどうかも、わからない。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "……わしが、跳びましょう。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "跳ぶ？"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "わしは、風の神の子。……子どものころ、太陽を、果物と間違えて、跳びついたことが、ありましてな。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……傷が、残るほど、叱られたのか。"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "太陽に、叱られました。……顎に、傷が、残っております。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……頼む、ハヌマーン。シーターに、これを。"
+  },
+  {
+   "op": "nar",
+   "text": "ラーマは、自分の、指輪を、外して、渡した。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "私が、必ず、迎えに行くと。……伝えてくれ。"
+  },
+  {
+   "op": "nar",
+   "text": "ハヌマーンは、山の頂で、身をかがめた。山が、きしんだ。……そして、一跳びで、海の上へ、舞い上がった。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "hide",
+   "actor": "gou"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "gou",
+   "pos": "right"
+  },
+  {
+   "op": "nar",
+   "text": "ランカーの、アショーカの林。夜。シーターが、木の下に、座っている。"
+  },
+  {
+   "op": "nar",
+   "text": "羅刹の女たちが、見張っている。木の枝の上から、小さな猿が、そっと、降りてきた。"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "……シーターさま。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……猿が、しゃべった。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "ラーマさまの、使いの、ハヌマーンで、ございます。……これを。"
+  },
+  {
+   "op": "nar",
+   "text": "シーターは、指輪を、手に取った。……震える指で、何度も、撫でた。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……ラーマの、指輪。",
+   "eyes": "crying"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "必ず、迎えに来ると、おっしゃっていました。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……ラーヴァナは、毎日、わたしに、妃になれと、迫るの。……一年待って、承知しなければ、食べてしまう、と。"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "……今すぐ、わしの背に、お乗りください。海を越えて、お連れします。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……それは、できないわ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "お断りに、なる？",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "わたしを、さらったのは、ラーヴァナ。……取り返すのは、ラーマでなければ、なりません。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "猿の背に、こっそり乗って、逃げ帰ったら、……ラーヴァナの罪は、問われないままになる。"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "……さすがは、ラーマさまの、お妃さま。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "これを、ラーマに。……わたしの、髪飾り。わたしが、生きている、しるしに。"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "必ず、お届けします。……少しばかり、ランカーで、暴れてから。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……暴れるの？",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "尻尾に、火を、つけられる予定です。……そうしたら、町に、火の粉を、撒いてきます。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "gou"
+  },
+  {
+   "op": "bg",
+   "src": "lanka_bridge",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "lanka_bridge"
+  },
+  {
+   "op": "nar",
+   "text": "南の海辺。猿の軍勢が、岩を運び、木を運び、海に、投げ入れている。岩には、一つ一つ、ラーマの名が、刻まれていた。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "sasuke",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "gou",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "……ラーマさまの名を刻んだ岩は、沈みません。……海が、名を、浮かべるのです。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "五日で、百ヨージャナの、橋を架ける気だ。……猿たちの、働きぶりは、すさまじい。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……一匹の、小さな、栗鼠が、砂を、運んでいる。"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "栗鼠まで。……あいつも、手伝いたいのでしょう。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……大きな岩を運ぶ猿と、一粒の砂を運ぶ栗鼠。……どちらも、橋を、作っている。",
+   "eyes": "closed"
+  },
+  {
+   "op": "nar",
+   "text": "ラーマは、栗鼠を、手のひらに、乗せ、背中を、指で、そっと、撫でた。……栗鼠の背に、三本の、白い筋が、ついた。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "……白い筋が。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "礼だ。……小さな力に、礼を、言わぬ王に、大きな力は、ついてこない。"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "……わしの背中にも、撫でた跡を、つけて、いただけますか。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "お前の背中は、広すぎる。"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "……ひとつ、ランカーで聞いた話を。あの王は、頭を落とされても、死にません。命は、胸に、あるそうです。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "……四日と、半日。橋は、沖の真ん中を、越えました。"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "……向こう岸の、黒い城が、見えてきました。"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "bg",
+   "src": "lanka_bridge",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "lanka_bridge"
+  },
+  {
+   "op": "nar",
+   "text": "五日目の、夕方。橋は、あと一岩で、向こう岸に、届くところまで、来ていた。"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "置きます。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "頼む。"
+  },
+  {
+   "op": "nar",
+   "text": "ハヌマーンが、最後の一岩を、波間に、置いた。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "届いた！　兄上、橋が、向こう岸に、届きました！",
+   "eyes": "joy",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……シーター。……もうすぐだ。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "hide",
+   "actor": "sasuke"
+  },
+  {
+   "op": "hide",
+   "actor": "gou"
+  },
+  {
+   "op": "bg",
+   "src": "return_fire",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "return_fire"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "homura",
+   "pos": "right"
+  },
+  {
+   "op": "nar",
+   "text": "ランカーの、戦場。十の頭を持つ王と、弓を構えた王子が、向かい合っている。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "ラーマ。……猿どもを、連れて、海まで、渡ってくるとはな。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "シーターを、返せ。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "一人の女のために、ランカーを、灰にするつもりか。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "返せば、わしの、負けを、認めることになる。……わしは、ランカーの王だ。負けを認めて、生き延びる王は、王ではない。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……負けを、認められない王は、民を、道連れにする。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "小僧が、説教か！",
+   "eyes": "anger"
+  },
+  {
+   "op": "nar",
+   "text": "ラーヴァナの、十の頭が、一斉に、吼えた。ラーマの矢が、その一つを、射落とした。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……落ちた頭が、また、生えてくる。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "わしの頭は、千年の、修行で、得たもの。……そう、簡単には、落ちぬ。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……何度、射ても。"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "bg",
+   "src": "return_fire",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "return_fire"
+  },
+  {
+   "op": "nar",
+   "text": "ラーマは、最後の矢を、つがえた。……創造の神から、授かった、矢。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……ラーヴァナ。お前の、心臓を、狙う。……頭ではなく。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "来るがいい。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "放つ。"
+  },
+  {
+   "op": "nar",
+   "text": "矢が、放たれた。……ラーヴァナの胸を、貫いた。巨体が、ゆっくりと、倒れていった。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "……シーターを、一度も、無理やりには、しなかった。……それだけは、覚えておけ。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……覚えておこう。お前の、最後の、言葉として。",
+   "eyes": "closed"
+  },
+  {
+   "op": "nar",
+   "text": "……風の音だけが、戦場を、渡っていった。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "hide",
+   "actor": "homura"
+  },
+  {
+   "op": "bg",
+   "src": "return_fire",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "return_fire"
+  },
+  {
+   "op": "nar",
+   "text": "戦いの、あと。ランカーの都の、広場。シーターが、連れてこられた。猿の軍勢と、羅刹たちが、遠巻きに、見ている。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……来て、くださった。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……シーター。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "迎えに、来てくれた。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……シーター。……そなたは、一年近く、ラーヴァナの、もとにいた。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……何を、おっしゃるの。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "世間の者は、疑うだろう。……そなたが、清らかで、あったかどうかを。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……世間の者は。……あなたは。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "私は、王になる者だ。……王の妃は、民に、一点の、曇りも、疑われては、ならない。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……わたしを、疑うのですか。……わたしは、ラーヴァナの、林で、毎日、あなたの名前を、唱えていたのに。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……私が、疑っているのでは、ない。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "では、誰が。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……民が。……そして、王という、務めが。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "sasuke",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……ラクシュマナ。……薪を、積んでください。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "……何を、なさるおつもりです。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "火の神に、問います。……わたしが、清らかで、あったかどうか。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "夫が、自分の言葉で、わたしを、信じられないのなら。……火に、証してもらうしか、ないでしょう。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "……兄上！　止めてください！"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……止めて、どうなる。"
+  },
+  {
+   "op": "nar",
+   "text": "薪が、積まれた。火が、放たれた。……シーターは、まっすぐに、炎の中へ、歩いていった。"
+  },
+  {
+   "op": "nar",
+   "text": "炎は、シーターを、焼かなかった。……火の神、アグニが、シーターを、抱いて、炎の中から、現れた、と、伝えられている。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……これで、よろしいですか、王さま。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "……義姉上が、無事で。",
+   "eyes": "crying"
+  },
+  {
+   "op": "nar",
+   "text": "遠巻きに見ていた猿の軍勢が、皆、肩を、震わせていた。"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "ラーマは、シーターに許しを乞う",
+     "jump": "m_apologize"
+    },
+    {
+     "text": "ラーマは、王の務めを語る",
+     "jump": "m_duty"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "m_apologize"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……シーター。すまない。……私は、民の目を、恐れた。王になる、自分の、評判を、恐れた。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "そなたを、火に、歩かせたのは、私の、弱さだ。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……その言葉を、炎の前に、聞きたかった。",
+   "eyes": "closed"
+  },
+  {
+   "op": "jump",
+   "to": "m_end"
+  },
+  {
+   "op": "label",
+   "id": "m_duty"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "王は、民の疑いを、晴らさなければ、ならない。……それが、私の、務めだった。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……わたしの、務めは、何だったのでしょう。……夫を、信じること？　それとも、夫に、信じてもらうこと？"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……答えられない。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "答えられないなら、一緒に、考えて。……アヨーディヤへ、帰る道々。"
+  },
+  {
+   "op": "label",
+   "id": "m_end"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "sasuke"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "『ラーマーヤナ』の長い旅も、今宵は、ここで、筆を置きます。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "ラーマは、父の約束を守り、海を越え、妻を、取り戻しました。……けれど、その妻を、炎の中へ、歩かせました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "義務を守ることと、愛する人を信じること。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "……この古い物語は、何千年も、その問いを、手放さずに、語り継がれてきたのでございます。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

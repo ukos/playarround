@@ -1,0 +1,747 @@
+{
+ "meta": {
+  "id": "three-visits",
+  "title": "三国志演義・三顧の礼 ―雪中の草廬―",
+  "original": "『三国志演義』三顧の礼（古典・著作権消滅）",
+  "adaptation": "moderate",
+  "format": "v3",
+  "minutes": 16,
+  "synopsis": "徐庶の推薦を受けた劉備は、関羽・張飛と諸葛亮の草廬を三度訪ねる。留守と雪、同行者の苛立ちを越え、眠る孔明を待つ。孔明は天下三分の計を示し、民を救う志に応えて山を下りる。",
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "諸葛亮",
+   "actor": "rei_kimono",
+   "costume": "default"
+  },
+  {
+   "role": "劉備",
+   "actor": "yui",
+   "costume": "default"
+  },
+  {
+   "role": "関羽",
+   "actor": "kurogane",
+   "costume": "default"
+  },
+  {
+   "role": "張飛",
+   "actor": "gou",
+   "costume": "default"
+  },
+  {
+   "role": "童子",
+   "actor": "shiro",
+   "costume": "default"
+  },
+  {
+   "role": "徐庶",
+   "actor": "extra_craftsman",
+   "costume": "default"
+  },
+  {
+   "role": "畑の農夫",
+   "actor": "extra_villager",
+   "costume": "default"
+  },
+  {
+   "role": "孔明の弟・諸葛均",
+   "actor": "hayate",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "camp": "bg/liu-bei-camp-2048x1152.webp",
+  "path": "bg/longzhong-path-2048x1152.webp",
+  "cottage": "bg/empty-cottage-2048x1152.webp",
+  "snow": "bg/snowy-third-visit-2048x1152.webp",
+  "map": "bg/longzhong-plan-room-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "会いたい人に、三度会いに行って、二度会えなかったら。三度目、あなたは行きますか。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "『三国志演義』より「三顧の礼」。のちに蜀の皇帝となる劉備が、ひとりの若者を三度訪ねる話です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "若者の名は諸葛亮、字は孔明。草ぶきの小屋に住み、自分を「臥龍」、寝ている龍に例えていました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "待つことも礼のうち。雪の中の三度目まで、どうぞお付き合いください。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "camp",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "camp"
+  },
+  {
+   "op": "nar",
+   "text": "新野の陣営。質素な幕舎。劉備は、去りゆく軍師の徐庶を見送っている。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "extra_craftsman",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "母が曹操に捕らえられました。行かねばなりません。殿に仕えられず、申し訳ない。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "母上を大事にされよ。あなたの去ったあと、私の陣は、灯を失ったようになる。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "最後に一つ。隆中に、諸葛孔明という者がおります。臥龍と呼ばれる男です。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "私など、彼に比べれば、駄馬が麒麟の隣に立つようなもの。殿が自ら訪ねなければ、出てこないでしょう。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "自ら……。分かった。必ず、会いに行こう。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_craftsman"
+  },
+  {
+   "op": "bg",
+   "src": "path",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "path"
+  },
+  {
+   "op": "nar",
+   "text": "隆中へ続く冬の山道。劉備、関羽、張飛の三人が、馬を進めている。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "gou",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "兄者、たかが田舎の書生に、なぜ大将の兄者が会いに行くんです。呼びつければいい。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "呼んで来る人なら、臥龍とは呼ばれまい。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "古の聖王も、賢者を訪ねるには、自ら足を運んだと申します。"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "二人とも本の読みすぎだ。俺は腹が減った。",
+   "eyes": "fun"
+  },
+  {
+   "op": "nar",
+   "text": "畑の向こうで、鍬を振るう農夫が、のんびりと歌っている。"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "show",
+   "actor": "extra_villager",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "青い空は、丸い傘。大地は、四角い碁盤。世の人は、白と黒に分かれて、栄えと辱めを競う。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "見事な歌だ。誰が作った歌かな。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "臥龍先生でさあ。この辺りじゃ、子どもでも歌いますよ。先生は、畑も耕すし、膝を抱えて歌も詠む。"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "畑を耕す軍師なんぞ、聞いたことがねえ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "先生はね、自分を、昔の名宰相の管仲や楽毅に比べてなさる。皆、笑いますがね。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……笑う者のほうが、まだ先生の背丈が見えていないのかもしれぬ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "gou"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_villager"
+  },
+  {
+   "op": "bg",
+   "src": "cottage",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "cottage"
+  },
+  {
+   "op": "nar",
+   "text": "竹垣に囲まれた草廬。戸口から、小さな童子が顔を出した。"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "right"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "漢の左将軍、宜城亭侯、豫州の牧、劉備玄徳が、先生にお目にかかりに参った。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "そんなに長い名前、覚えられません。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……劉備が来た、とだけ伝えてくれればいい。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "先生は、今朝早く、どこかへお出かけになりました。いつ戻るかは、分かりません。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "そうか。……では、また来ると伝えておくれ。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "nar",
+   "text": "数日後、二度目の訪問。吹雪の中、草廬の戸口で、若者が書物を抱えて立っていた。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "hayate",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "先生でいらっしゃいますか。劉備玄徳が、ふたたび参りました。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "いえ、わたしは弟の諸葛均です。兄は、昨日、友人と遊山に出かけました。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……また、すれ違ったか。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "兄は言っておりました。本当に会いたい人なら、三度でも来る。来なければ、それまでの縁だ、と。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……試されておるのかな。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "さあ。兄は、何を考えているか、弟にも分かりません。"
+  },
+  {
+   "op": "hide",
+   "actor": "hayate"
+  },
+  {
+   "op": "show",
+   "actor": "gou",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "二度も留守だと？　居留守に決まってる。兄者を馬鹿にしてるんだ！",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "手紙を置いていこう。私が、どれほど先生に会いたいかを書いて。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "gou"
+  },
+  {
+   "op": "bg",
+   "src": "snow",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "snow"
+  },
+  {
+   "op": "nar",
+   "text": "雪の日。三度目の訪問。今度は、童子が「先生は、いらっしゃいます」と答えた。"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "でも、昼寝をしておられます。起こしましょうか。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "いや、起こさなくていい。お目覚めになるまで、ここで待とう。"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "show",
+   "actor": "gou",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "この雪の中で、昼寝が終わるまで待つ？　兄者、俺が裏へ回って、家に火をつけてやる！",
+   "eyes": "anger",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "翼徳、無礼を言うな。",
+   "eyes": "anger"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "劉備は、張飛を叱って外で待たせる",
+     "jump": "m_scold"
+    },
+    {
+     "text": "劉備は、張飛の雪を払ってなだめる",
+     "jump": "m_calm"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "m_scold"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "お前は門の外で待っていなさい。先生の眠りを、お前の声で破らせるわけにはいかない。"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "……へい。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "jump",
+   "to": "m_wake"
+  },
+  {
+   "op": "label",
+   "id": "m_calm"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "寒かろう。肩の雪を払ってやる。……あと少しだけ、つき合ってくれ。"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "兄者がそこまで言うなら。……くしゅん。",
+   "eyes": "closed"
+  },
+  {
+   "op": "nar",
+   "text": "張飛は、くしゃみが止まらず、自分から門の外へ出ていった。"
+  },
+  {
+   "op": "label",
+   "id": "m_wake"
+  },
+  {
+   "op": "hide",
+   "actor": "gou"
+  },
+  {
+   "op": "nar",
+   "text": "一刻ほどして、奥から、歌うような寝言が聞こえた。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "大いなる夢を、誰が先に覚えるか。生涯を、私は自ら知る。……おや、お客さまですか。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "劉備玄徳です。三度目に、ようやくお目にかかれました。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "雪の中を、お待たせしてしまった。どうぞ、中へ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "置いていかれたお手紙も、読みました。……三度目は、来られると思っておりました。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……裏へ回って火をつける、という勇ましいお声も、夢うつつに聞こえておりました。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……起きておられたのですか。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "半分は。将軍が、そのお声をどう扱われるか、残りの半分で聞いておりました。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……先生は、お人が悪い。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "人の悪い者でなければ、乱世の軍師は務まりませぬ。",
+   "eyes": "joy"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "bg",
+   "src": "map",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "map"
+  },
+  {
+   "op": "nar",
+   "text": "草廬の一室。孔明が、壁に大きな地図を広げている。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "漢の天下は乱れ、民は苦しんでいます。私は力が足りず、何度も負けて、こうして流浪している。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "それでも、民を救う道を、先生に教えていただきたい。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "北の曹操は、百万の兵と、天子を握っております。今は、正面から争ってはなりません。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "東の孫権は、三代にわたって江東を治め、民も懐いております。味方にすべきで、敵にしてはなりません。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "将軍が取るべきは、荊州と益州。西と南の土地を拠り所にして、力を蓄えるのです。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "天下を三つに分け、鼎の足のように立つ。それから、時を待って、北へ。これを天下三分の計と申します。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……霧が晴れて、青い空を見たような気がします。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "ですが、私は田畑を耕す身。世の中に出るつもりは、ございません。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "なぜです。これほどの策を、胸にしまっておかれるのか。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "策は、使う人を選びます。人を見誤れば、策は、民を殺す刃になる。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "将軍は、三度目も、私を責めずに雪の中で待たれた。……それでも、まだ、私は怖いのです。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "先生が出てくださらなければ、天下の民は、どうなるのですか。",
+   "eyes": "crying"
+  },
+  {
+   "op": "nar",
+   "text": "劉備の涙が袖を濡らした。孔明はしばらく黙って、それから、静かに頭を下げた。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "将軍がそれほどまでに民を思われるなら、この身を、犬馬の労としてお使いください。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "gou",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "兄者が泣いて、あの昼寝の先生が山を下りた。……兄者の涙は、俺の槍より強いな。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "殿は、先生を得て、水を得た魚のようだ。我らも、魚の泳ぎについていくとしよう。"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "hide",
+   "actor": "gou"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "「三顧の礼」、これにて幕です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "留守、留守、そして昼寝。三度目に、ようやく出会えた二人でした。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "劉備は、急がず、怒らず、待ちました。その待つ姿が、天下の才を動かしたのです。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "大事な人に会えなかった日は、また行けばいい。三度目に、何かが変わるかもしれません。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

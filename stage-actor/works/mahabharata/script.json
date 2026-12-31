@@ -1,0 +1,1209 @@
+{
+ "meta": {
+  "id": "mahabharata",
+  "number": 120,
+  "title": "マハーバーラタ ―骰子からクルクシェートラへ―",
+  "original": "インド叙事詩『マハーバーラタ』（伝統叙事詩）",
+  "category": "神話・叙事詩",
+  "adaptation": "moderate",
+  "format": "v3",
+  "minutes": 52,
+  "synopsis": "五人兄弟のパーンダヴァと百人兄弟のカウラヴァは、一つの王国をめぐって争う。骰子の勝負で国を失った兄弟は、やがてクルクシェートラの戦場に立つ。観客は、勝ったあとのユディシュティラの決断を選ぶ。",
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "ユディシュティラ",
+   "actor": "rei_kimono",
+   "costume": "default"
+  },
+  {
+   "role": "ドラウパディー",
+   "actor": "akane",
+   "costume": "default"
+  },
+  {
+   "role": "アルジュナ",
+   "actor": "hayate",
+   "costume": "default"
+  },
+  {
+   "role": "クリシュナ",
+   "actor": "homura",
+   "costume": "default"
+  },
+  {
+   "role": "ドゥルヨーダナ",
+   "actor": "iwao",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "dice_hall": "bg/mahabharata-dice_hall-2048x1152.webp",
+  "forest_exile": "bg/mahabharata-forest_exile-2048x1152.webp",
+  "peace_embassy": "bg/mahabharata-peace_embassy-2048x1152.webp",
+  "kurukshetra": "bg/mahabharata-kurukshetra-2048x1152.webp",
+  "ash_field": "bg/mahabharata-ash_field-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "古代インド。バラタ族の王家に、二つの家系がありました。五人兄弟のパーンダヴァと、百人兄弟のカウラヴァ。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "従兄弟同士の彼らは、ひとつの王国を、巡って、争うことになります。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "インドの叙事詩『マハーバーラタ』。世界で最も長い叙事詩の、ほんの一筋を、今宵は、たどってまいります。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "正義の側が、勝てば、それで、よいのか。……選んだ手段の、傷までも、勝者は、負わねばならないのです。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "dice_hall",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "dice_hall"
+  },
+  {
+   "op": "nar",
+   "text": "ハスティナープラの都。王宮の、大広間。中央に、骰子の盤が、置かれている。"
+  },
+  {
+   "op": "nar",
+   "text": "パーンダヴァの長兄、ユディシュティラと、カウラヴァの長兄、ドゥルヨーダナが、向かい合っている。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "ユディシュティラ。……お前は、骰子の誘いを、断れない男だと、聞いている。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "王が、挑まれた勝負を、断るのは、恥とされる。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "骰子は、叔父のシャクニが、振る。……わしの、代わりにな。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……かまわない。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "正直者は、扱いやすい。……褒めているのだぞ。"
+  },
+  {
+   "op": "nar",
+   "text": "骰子が、転がった。……ユディシュティラは、負けた。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "金の器を、一つ。……次は。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……宝石を。"
+  },
+  {
+   "op": "nar",
+   "text": "また、負けた。……馬を、賭けた。負けた。象を、賭けた。負けた。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "……顔色が、悪いぞ。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……王国を、賭ける。"
+  },
+  {
+   "op": "nar",
+   "text": "骰子が、転がった。……負けた。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "王国は、わしのものだ。……まだ、続けるか。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……弟たちを。"
+  },
+  {
+   "op": "nar",
+   "text": "一人、また一人。四人の弟たちが、賭けられ、失われていった。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……私自身を。"
+  },
+  {
+   "op": "nar",
+   "text": "負けた。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "……これで、お前たち、五人兄弟は、わしの、奴隷だ。……まだ、賭けるものは、あるか。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……賭けるものなど、もう。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "ある、だろう。……五人兄弟の、妻。ドラウパディーが。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……ドラウパディーを。"
+  },
+  {
+   "op": "nar",
+   "text": "骰子が、転がった。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "show",
+   "actor": "akane",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "right"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "left"
+  },
+  {
+   "op": "nar",
+   "text": "広間の扉が、乱暴に、開けられた。カウラヴァの弟が、ドラウパディーの髪をつかみ、引きずってきた。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "放しなさい！",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "賭けで、負けた。……お前は、もう、わしのものだ。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "……ユディシュティラ。あなたは、ご自分を、先に、賭けて、負けたのですか。それとも、わたしを、先に、賭けたのですか。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……私が、先だ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "ならば、問います。……自分を、すでに、失った者に、他の者を、賭ける資格が、ありますか。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "……小賢しい女だ。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "奴隷が、主人の妻を、賭けることは、できません。……この勝負は、成り立っていない。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "理屈を、こねるな！　……衣を、剥げ！",
+   "eyes": "anger"
+  },
+  {
+   "op": "nar",
+   "text": "男の手が、衣の端を、引いた。……引いても、引いても、衣は、尽きなかった。"
+  },
+  {
+   "op": "nar",
+   "text": "剥がれた衣の下から、また、新しい衣が、現れる。……広間の床に、衣の山が、積み上がっていった。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "……クリシュナ。……守ってくださって、いるのですね。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "……何だ、これは。……衣が、終わらぬ。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "nar",
+   "text": "広間は、静まり返った。誰もが、その不思議に、言葉を、失っていた。"
+  },
+  {
+   "op": "hide",
+   "actor": "akane"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "bg",
+   "src": "forest_exile",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "forest_exile"
+  },
+  {
+   "op": "nar",
+   "text": "森の中。粗末な小屋。賭けは、王の裁きで、やり直しとなり、最後に、パーンダヴァは、十三年の、森への追放を、言い渡された。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "akane",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "hayate",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "兄上。……十三年。……十二年を森で、最後の一年を、誰にも、正体を、知られずに。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……身に、しみている。"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "わかっているなら、なぜ、最後まで、骰子を、振ったのです！",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……王が、挑まれた勝負を、断るのは。"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "恥だと！　……恥より、ひどいことに、なったでは、ありませんか！"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "アルジュナ。……やめて。"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "ドラウパディー。……あなたは、怒っていないのか。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "怒っているわ。……毎日、毎晩。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "髪を、結わないと、決めたの。……あの広間で、引きずられた、この髪を。……ドゥルヨーダナの血で、洗う日まで。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……ドラウパディー。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "あなたを、責めているのでは、ないわ、ユディシュティラ。……あなたが、正しい人だということは、知っている。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "でも、正しい人が、間違った勝負に、正しく、応じたら。……傷つくのは、周りの人なのよ。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "hide",
+   "actor": "akane"
+  },
+  {
+   "op": "hide",
+   "actor": "hayate"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "homura",
+   "pos": "right"
+  },
+  {
+   "op": "nar",
+   "text": "夜。森の、焚き火。ユディシュティラが、ひとりで、火を、見つめている。"
+  },
+  {
+   "op": "nar",
+   "text": "いつのまにか、隣に、青い肌の男が、座っていた。クリシュナ。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "……眠れないのかい。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "クリシュナ。……私は、王として、正しいことを、してきたつもりだった。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "正しかったよ。……君は、嘘を、つかない。約束を、破らない。挑まれた勝負から、逃げない。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……その結果が、これだ。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "正しいことは、いつも、よい結果を、生むとは、かぎらない。……それでも、正しいことを、するかどうか。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……十三年後、私たちは、どうするべきだ。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "王国の、返還を、求めればいい。……約束どおり、十三年、耐えたのだから。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……返さなかったら。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "……そのときは、そのときに、考えよう。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……君は、いつも、先を、知っているような、顔をする。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "知っていても、言わないことは、ある。……君が、選ぶ前にはね。",
+   "eyes": "fun"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "hide",
+   "actor": "homura"
+  },
+  {
+   "op": "bg",
+   "src": "peace_embassy",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "peace_embassy"
+  },
+  {
+   "op": "nar",
+   "text": "十三年後。ハスティナープラの王宮。クリシュナが、和平の使者として、ドゥルヨーダナの前に、立っている。"
+  },
+  {
+   "op": "show",
+   "actor": "homura",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "ドゥルヨーダナ。……パーンダヴァは、約束どおり、十三年の追放を、終えた。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "……それで。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "王国の、半分を、返してほしい。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "一つも、返さぬ。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "……では、五つの村を。五人兄弟に、一つずつ。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "一村たりとも。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "……五軒の、家を。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "針の先ほどの、土地も、渡さぬ！",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "……承った。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "ドゥルヨーダナ。……君は、今、戦を、選んだ。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "戦なら、望むところだ。……わしの味方には、九十九人の弟と、ビーシュマ大叔父と、ドローナ師が、いる。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "……君の祖父と、君たちの師だ。……彼らは、パーンダヴァの、祖父でもあり、師でもある。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "だから、何だ。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "戦になれば、孫が祖父を、弟子が師を、殺すことになる。……それを、望むのか。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "……望むのは、勝つことだけだ。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "……では、戦場で、会おう。わたしは、武器を取らず、アルジュナの、御者を、務める。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "武器を取らぬ神など、恐れるに、足らん。"
+  },
+  {
+   "op": "hide",
+   "actor": "homura"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "bg",
+   "src": "kurukshetra",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "kurukshetra"
+  },
+  {
+   "op": "nar",
+   "text": "クルクシェートラの野。両軍が、向かい合っている。戦の始まりを告げる、法螺貝が、鳴り響いた。"
+  },
+  {
+   "op": "nar",
+   "text": "……戦車の上に、アルジュナ。御者を、クリシュナが、務めている。"
+  },
+  {
+   "op": "show",
+   "actor": "hayate",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "homura",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "……クリシュナ。戦車を、両軍の、真ん中へ。……敵の、顔を、見たい。"
+  },
+  {
+   "op": "nar",
+   "text": "戦車が、進んだ。……向かいの陣に、見慣れた顔が、並んでいた。"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "……ビーシュマ大叔父さま。……弓を、教えてくださった、ドローナ先生。……子どものころ、一緒に、遊んだ、従兄弟たち。"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "……私は、この人たちを、射るのか。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "nar",
+   "text": "アルジュナの手から、弓が、滑り落ちた。"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "……戦えない。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "アルジュナ。"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "王国など、いらない。……祖父や、師を、殺して、手に入れる王国に、何の意味がある。"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "戦わずに、殺されるほうが、まだ、ましだ。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "……震えているね。"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "恥ずかしいか。……弓の名手が、弓を、落とすのは。"
+  },
+  {
+   "op": "hide",
+   "actor": "hayate"
+  },
+  {
+   "op": "hide",
+   "actor": "homura"
+  },
+  {
+   "op": "show",
+   "actor": "hayate",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "homura",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "……アルジュナ。君は、今、二つのことを、混ぜている。"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "……二つ。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "戦うべきかどうか、という問いと。……戦った結果を、自分が、背負えるかどうか、という恐れと。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "結果を、恐れて、なすべきことから、逃げてはならない。……なすべきことを、なし、その結果を、手放せ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "……結果を、手放す。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "勝つためにでも、王国のためにでも、なく。……それが、君の、果たすべき務めだから、戦う。"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "……それで、殺した人々の、命は。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "……それでも、君は、その傷を、負う。……手放すとは、忘れることでは、ない。"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "……傷を、負いながら、戦う。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "そうだ。……迷いながら、戦うのでは、ない。迷いを、知った上で、戦うのだ。"
+  },
+  {
+   "op": "nar",
+   "text": "野を渡る風が、旗を、鳴らした。……アルジュナの手が、ゆっくりと、弓へ、伸びた。"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "……戦車を、前へ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "hayate"
+  },
+  {
+   "op": "hide",
+   "actor": "homura"
+  },
+  {
+   "op": "show",
+   "actor": "hayate",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "homura",
+   "pos": "right"
+  },
+  {
+   "op": "nar",
+   "text": "十日目の、夕方。……向かいの陣の、大旗が、ゆっくりと、傾いた。"
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "十日目に、ビーシュマ大叔父が、倒れました。……矢の床に、横たわりながら、なお、戦を、見ております。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "……あの旗は、大叔父さまの旗だ。……傾いていく。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "……倒れたのだよ、アルジュナ。……それでも、戦は、止まらない。"
+  },
+  {
+   "op": "nar",
+   "text": "十五日目。……戦車が止まり、兄ユディシュティラが、降りてきた。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……アルジュナ。……ドローナは、倒れた。……武器を、置いて、討たれた。"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "……先生が、武器を、置くなんて。……何が、あったのです。"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "……兄上。……言ってください。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……私には、言えない。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "……クリシュナ。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "……本当を、聞くかい。"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "……聞く。"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "……クリシュナ。……ドローナ先生に、息子が死んだと、嘘を、伝えたのは。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "……兄上の、ユディシュティラだ。……嘘を、つかぬ人の言葉だから、ドローナは、信じた。"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "……正義の側が、嘘で、勝ったのか。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "……否定は、しない。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "……それでも、正しかったと、言えるのか。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "言えない。……言えないことを、君たちは、ずっと、背負っていく。それが、この戦の、代価だ。"
+  },
+  {
+   "op": "nar",
+   "text": "……風が、倒れた旗を、一度だけ、鳴らした。"
+  },
+  {
+   "op": "hide",
+   "actor": "hayate"
+  },
+  {
+   "op": "hide",
+   "actor": "homura"
+  },
+  {
+   "op": "bg",
+   "src": "ash_field",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "ash_field"
+  },
+  {
+   "op": "nar",
+   "text": "十八日目の夕暮れ。戦場。煙と、灰。見渡すかぎり、倒れた兵士たち。"
+  },
+  {
+   "op": "nar",
+   "text": "ドゥルヨーダナが、腿を砕かれて、湖のほとりに、横たわっている。"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "……ユディシュティラ。……勝ったな。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……勝った。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "ビーマが、わしの、腿を、打った。……腰より下を、打つのは、掟破りだ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……見ていた。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "お前たちも、わしと、同じだ。……勝つために、掟を、破った。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……そのとおりだ。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "……はは。……正義の王が、そう、認めるか。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "認める。……私は、骰子で、王国を、失った。……そして、嘘と、掟破りで、取り戻した。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "……わしは、最後まで、自分の、欲しいもののために、戦った。……悔いは、ない。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "……王国は、どうだ。……灰の、王国は。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……誰も、いない。……九十九人の、お前の弟も、私の、息子たちも。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "nar",
+   "text": "ドゥルヨーダナは、目を閉じた。……空から、花が、降ってきた、と、伝えられている。"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "akane",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "hayate",
+   "pos": "right"
+  },
+  {
+   "op": "nar",
+   "text": "戦の、あと。焼け野原。ドラウパディーが、ゆっくりと、歩いてきた。……長い髪を、ほどいたままで。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "……ユディシュティラ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "ドラウパディー。……髪を、結うといい。……誓いは、果たされた。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "……誓いは、果たされた。……でも、わたしの五人の息子も、死んだわ。夜討ちで。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "……息子たちまで。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "髪を、洗う、血は、手に入った。……でも、洗いたいと、思わない。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "……勝ったのに、何も、戻らない。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……私は、王に、なる。"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "兄上、それは。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "王になって、……この灰の上に、もう一度、国を、建てる。死んだ者たちの、名前を、一人残らず、覚えて。"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "ユディシュティラは、王位に就く",
+     "jump": "m_crown"
+    },
+    {
+     "text": "ユディシュティラは、王位を辞して、森へ去ろうとする",
+     "jump": "m_forest"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "m_crown"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "勝った者が、王座を、捨てたら、……死んだ者の死は、何のためだったのか、わからなくなる。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "……背負うのね。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "背負う。……一生、重さを、感じながら。"
+  },
+  {
+   "op": "jump",
+   "to": "m_end"
+  },
+  {
+   "op": "label",
+   "id": "m_forest"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……王には、なれない。……この手で、国を、治める資格は、ない。"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "兄上！　……ここで、逃げたら、また、同じことです！　骰子の時と！",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……逃げる、のか。私は。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "逃げないで。……傷を、負ったまま、立っていて。それが、勝った者の、務めでしょう。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "……立っていよう。",
+   "eyes": "closed"
+  },
+  {
+   "op": "label",
+   "id": "m_end"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "hide",
+   "actor": "akane"
+  },
+  {
+   "op": "hide",
+   "actor": "hayate"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "インドの叙事詩『マハーバーラタ』より、骰子から、クルクシェートラまで。これにて、ひとまず、幕でございます。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "正義の側は、勝ちました。けれど、嘘と、掟破りと、数えきれない死を、背負うことに、なったのです。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "『マハーバーラタ』は、こう歌うそうです。……ここにあるものは、他の場所にもある。ここにないものは、どこにもない、と。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

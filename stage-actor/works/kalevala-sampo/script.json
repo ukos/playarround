@@ -1,0 +1,1184 @@
+{
+ "meta": {
+  "id": "kalevala-sampo",
+  "number": 122,
+  "title": "カレワラ・サンポ争奪 ―砕けた豊穣の臼―",
+  "original": "フィンランド叙事詩『カレワラ』（伝統叙事詩）",
+  "category": "神話・叙事詩",
+  "adaptation": "moderate",
+  "format": "v3",
+  "minutes": 42,
+  "synopsis": "回せば穀物も塩も金貨も湧き出る臼、サンポ。北の女主人ロウヒのもとからサンポを取り戻そうと、老歌い手ワイナミョイネンたちが船を出す。観客は、海で砕けたサンポのかけらをどうするかを選ぶ。",
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "ワイナミョイネン",
+   "actor": "extra_elder",
+   "costume": "default"
+  },
+  {
+   "role": "イルマリネン",
+   "actor": "extra_craftsman",
+   "costume": "default"
+  },
+  {
+   "role": "ロウヒ",
+   "actor": "akane",
+   "costume": "default"
+  },
+  {
+   "role": "レンミンカイネン",
+   "actor": "rei_rider",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "forge_sampo": "bg/kalevala-sampo-forge_sampo-2048x1152.webp",
+  "pohjola_hall": "bg/kalevala-sampo-pohjola_hall-2048x1152.webp",
+  "song_boat": "bg/kalevala-sampo-song_boat-2048x1152.webp",
+  "sampo_battle": "bg/kalevala-sampo-sampo_battle-2048x1152.webp",
+  "shore_fragments": "bg/kalevala-sampo-shore_fragments-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "北の国、フィンランド。湖と森の国で、長い冬の夜ごとに、歌い継がれてきた、古い歌がございます。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "叙事詩『カレワラ』。その中心にあるのは、サンポと呼ばれる、不思議な臼。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "……回せば、穀物と、塩と、金貨が、尽きることなく、湧き出るといいます。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "南のカレワの国の英雄たちと、北のポホヨラの国の女主人ロウヒ。……二つの国の、サンポを巡る、争いのお話。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "豊かさを、独り占めしようとすれば、宝そのものが、砕けてしまう。……さあ、冷たい北の海へ、漕ぎ出しましょう。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "forge_sampo",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "forge_sampo"
+  },
+  {
+   "op": "nar",
+   "text": "北の国、ポホヨラ。暗い空の下、鍛冶場の炉が、真っ赤に燃えている。"
+  },
+  {
+   "op": "nar",
+   "text": "鍛冶屋のイルマリネンが、汗まみれで、ふいごを、踏んでいる。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_craftsman",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "akane",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "イルマリネン。……約束を、覚えているね。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "覚えている。……サンポを、鍛え上げたら、あんたの娘を、嫁に、くれる。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "白鳥の羽の、先っぽ。……乳の出ない、牝牛の乳。……一粒の、大麦。それに、羊の毛の、一房。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "その四つから、サンポを、鍛えるのだ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "……無茶を、言う。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "白鳥の羽で、臼が、できるものか。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "天の覆いを、鍛えた男だろう。……空の星を、打ち付けた、鍛冶屋だろう。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "……それは、若いころの、自慢話だ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "nar",
+   "text": "イルマリネンは、四つの材料を、炉に、投げ込んだ。炉は、昼も夜も、燃え続けた。"
+  },
+  {
+   "op": "nar",
+   "text": "一日目、炉から、金の弓が、出てきた。……血を求める弓だったので、イルマリネンは、折って、炉に戻した。"
+  },
+  {
+   "op": "nar",
+   "text": "二日目、赤い船が、出てきた。……戦を求める船だったので、炉に戻した。"
+  },
+  {
+   "op": "nar",
+   "text": "三日目、金の角の牝牛が、出てきた。……乳を出さず、暴れる牛だったので、炉に戻した。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "……四日目だ。……今度こそ。"
+  },
+  {
+   "op": "nar",
+   "text": "炉の中から、光り輝く、臼が、浮かび上がった。蓋には、色とりどりの、模様が、刻まれている。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "……できた。……サンポだ。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "……回して、ごらん。",
+   "eyes": "joy"
+  },
+  {
+   "op": "nar",
+   "text": "イルマリネンが、臼を、回した。……一方の口から、穀物が。"
+  },
+  {
+   "op": "nar",
+   "text": "もう一方から、塩が。三つ目の口から、金貨が、ざらざらと、こぼれ出た。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "……一日で、一つは、食べる分。一つは、売る分。一つは、蓄える分。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "見事だ。……これで、ポホヨラは、永遠に、飢えない。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_craftsman"
+  },
+  {
+   "op": "hide",
+   "actor": "akane"
+  },
+  {
+   "op": "bg",
+   "src": "pohjola_hall",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "pohjola_hall"
+  },
+  {
+   "op": "nar",
+   "text": "ポホヨラの館。石造りの、冷たい広間。サンポが、広間の中央で、ごとごとと、回っている。"
+  },
+  {
+   "op": "nar",
+   "text": "ロウヒが、満足げに、それを、眺めている。"
+  },
+  {
+   "op": "show",
+   "actor": "akane",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "extra_craftsman",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "……ロウヒ。……娘さんは。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "娘は、お前のような、煤だらけの、鍛冶屋は、嫌だと、言っている。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "……約束が、違う！",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "約束は、娘を、くれてやる、ということ。……娘が、行くと、言うかどうかは、娘の勝手だ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "……それは、屁理屈だ。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "サンポを、回すのは、私だ。……サンポの富は、ポホヨラのものだ。"
+  },
+  {
+   "op": "nar",
+   "text": "ロウヒが、手を、叩いた。館の兵士たちが、サンポを、担ぎ上げ、奥へ、運んでいった。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "銅の山の、腹の中に、隠す。……九つの、錠前をかけて。根を、三本、地の底まで、張らせて。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "……三本の、根を。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "誰にも、持ち出せないように。……南の、カレワの者どもに、一粒も、渡さぬように。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "……ロウヒ。サンポは、回すために、作った。……隠すために、作ったのでは、ない。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "作ったのは、お前だ。……持っているのは、私だ。",
+   "eyes": "anger"
+  },
+  {
+   "op": "hide",
+   "actor": "akane"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_craftsman"
+  },
+  {
+   "op": "show",
+   "actor": "extra_craftsman",
+   "pos": "center"
+  },
+  {
+   "op": "nar",
+   "text": "南の国、カレワラ。イルマリネンは、とぼとぼと、帰ってきた。村は、凶作で、飢えていた。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "……北の国では、サンポが、毎日、穀物を、吐き出している。……ここでは、子どもが、腹を、空かせている。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "……わしが、作ったのに。わしの国には、一粒も、来ない。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "……イルマリネン。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "ワイナミョイネン。……年寄りの、歌い手。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "話は、聞いた。……サンポを、取り戻しに、行こう。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "取り戻す、だって？　……あれは、ロウヒのものに、なった。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "作った者の手から、離れたものは、誰のもので、あるべきか。……歌いながら、考えよう。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_craftsman"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "bg",
+   "src": "song_boat",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "song_boat"
+  },
+  {
+   "op": "nar",
+   "text": "冷たい北の海。一艘の船が、波を、切って進む。舳先に、年老いた歌い手、ワイナミョイネン。"
+  },
+  {
+   "op": "nar",
+   "text": "艫に、イルマリネン。そして、若い戦士、レンミンカイネン。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "extra_craftsman",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "rei_rider",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "俺も、連れてってくれて、ありがとよ。……ポホヨラの連中には、借りが、ある。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "お前は、喧嘩を、したいだけだろう。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "喧嘩と、宝探しは、同じくらい、好きだ。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "……この若造に、船を、漕がせよう。力が、余っておる。"
+  },
+  {
+   "op": "nar",
+   "text": "船が、何かに、ぶつかった。……ぴたりと、止まった。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "……何だ。動かない。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "下を、見てごらん。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "……でかい、カワカマスだ！　船を、背中に、乗せてやがる！",
+   "eyes": "surprise"
+  },
+  {
+   "op": "nar",
+   "text": "レンミンカイネンが、剣で、斬りつけた。剣は、折れた。イルマリネンが、銛を、突いた。銛も、折れた。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "……どれ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "nar",
+   "text": "ワイナミョイネンが、素手で、魚の、えらを、つかみ、海から、引き上げた。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "……爺さん、何者だよ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "歌い手だ。……歌は、声で、するもの。腕は、空いておる。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_craftsman"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_rider"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "extra_craftsman",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "rei_rider",
+   "pos": "right"
+  },
+  {
+   "op": "nar",
+   "text": "船の上。三人は、巨大な魚を、焼いて、食べた。……残った、白い、顎の骨を、ワイナミョイネンが、じっと、見ている。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "……この顎の骨で、楽器を、作ろう。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "楽器？"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "カンテレ。……五本の弦の、竪琴だ。"
+  },
+  {
+   "op": "nar",
+   "text": "イルマリネンが、骨を削り、レンミンカイネンが、自分の髪を、数本、抜いて、弦にした。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "……痛え。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "戦士の髪は、強い。……よい、音が、する。"
+  },
+  {
+   "op": "nar",
+   "text": "ワイナミョイネンが、カンテレを、膝に置き、弦を、はじいた。"
+  },
+  {
+   "op": "nar",
+   "text": "その音は、海の上を、渡っていった。波が、静まった。鳥が、舞い降りた。魚が、水面に、顔を出した。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "……海が、聞いている。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "これで、ポホヨラへ、行ける。……戦うのでは、なく、歌いに。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_craftsman"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_rider"
+  },
+  {
+   "op": "bg",
+   "src": "pohjola_hall",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "pohjola_hall"
+  },
+  {
+   "op": "nar",
+   "text": "ポホヨラの館。夜。宴の最中。ロウヒと、兵士たちが、酒を、飲んでいる。そこへ、三人が、現れた。"
+  },
+  {
+   "op": "show",
+   "actor": "akane",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "rei_rider",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "……カレワの者が、何の用だ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "サンポを、分けてもらいに、来た。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "分ける？"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "北の国と、南の国で。……サンポの富を、半分ずつ。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "断る！　サンポは、ポホヨラのものだ！",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "……では、歌を、一曲、聞いていただこう。"
+  },
+  {
+   "op": "nar",
+   "text": "老人の指が、ふたたび、弦に、触れた。……甘く、柔らかい、調べ。館の兵士たちが、一人、また一人と、うとうとし始めた。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "……な、何を。……眠く、なる。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "爺さんの歌は、効くぜ。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "……ずるい、手を。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "……許せ。刃物より、ましであろう。"
+  },
+  {
+   "op": "nar",
+   "text": "ロウヒも、兵士たちも、皆、眠ってしまった。……三人は、館を抜け、銅の山へ、向かった。"
+  },
+  {
+   "op": "hide",
+   "actor": "akane"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_rider"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "extra_craftsman",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "rei_rider",
+   "pos": "right"
+  },
+  {
+   "op": "nar",
+   "text": "銅の山の、腹の中。九つの錠前。三本の、根。村から引いてきた牡牛と鋤が、入口で待っている。"
+  },
+  {
+   "op": "nar",
+   "text": "イルマリネンが、錠前を、一つずつ、外していく。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "……わしが、作った臼を、わしが、盗み出すとはな。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "盗むんじゃねえ。取り返すんだ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "……どちらでもない。……持ち主の、決まっていないものを、持ち出すのだ。"
+  },
+  {
+   "op": "nar",
+   "text": "最後の根を、牡牛に、鋤を引かせて、断ち切った。……サンポが、ごろりと、転がり出た。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "やった！",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "……重い。……こんなに、重かったか。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "静かに。……まだ、ロウヒは、眠っておる。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "なあ、爺さん。……歌ってくれよ、勝利の歌を。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "ならぬ。……今は、歌うときでは、ない。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "岸に着くまで、口を、閉じておれ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "ちょっとだけ。……な？"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_craftsman"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_rider"
+  },
+  {
+   "op": "bg",
+   "src": "sampo_battle",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "sampo_battle"
+  },
+  {
+   "op": "nar",
+   "text": "帰りの船の上。サンポを、積んでいる。三日目の朝。レンミンカイネンが、ついに、我慢できなくなって、大声で、歌い始めた。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "extra_craftsman",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "rei_rider",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "♪サンポを、取り返したぞ、カレワの英雄、ここにあり♪"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "やめろ！",
+   "eyes": "anger"
+  },
+  {
+   "op": "nar",
+   "text": "歌声が、海を、渡っていった。……そして、岸辺の鶴を、起こした。"
+  },
+  {
+   "op": "nar",
+   "text": "鶴は、驚いて、鳴きながら、飛び立った。その鳴き声で、ロウヒが、目を覚ました。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "……やべえ。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_craftsman"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_rider"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "akane",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "rei_rider",
+   "pos": "right"
+  },
+  {
+   "op": "nar",
+   "text": "北の空が、暗くなった。巨大な、鷲が、翼を広げて、飛んでくる。……鷲の背には、百人の兵士。鷲の顔は、ロウヒだった。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "……返せ！　サンポを、返せ！",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "ロウヒ！　……半分ずつだ！　分ければ、どちらも、豊かになる！"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "分けるなど、ありえぬ！　……全部、私のものだ！"
+  },
+  {
+   "op": "nar",
+   "text": "鷲が、爪を、伸ばした。サンポを、つかもうとする。ワイナミョイネンが、櫂で、爪を、打ちすえた。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "……ならば！"
+  },
+  {
+   "op": "nar",
+   "text": "鷲の爪が、サンポに、かかった。ワイナミョイネンが、反対側を、つかんでいる。……引っ張り合い。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "放せ、ロウヒ！　……壊れる！"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "放すものか！　……私のものに、ならないなら！"
+  },
+  {
+   "op": "nar",
+   "text": "……ばきり、と、音がした。"
+  },
+  {
+   "op": "nar",
+   "text": "サンポが、砕けた。蓋が、外れて、飛んだ。破片が、ばらばらと、海に、散った。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "臼が、割れた！",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "……取り返しが、つかぬ。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "hide",
+   "actor": "akane"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_rider"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "akane",
+   "pos": "right"
+  },
+  {
+   "op": "nar",
+   "text": "海の上。砕けたサンポの、大きな破片が、波間に、沈んでいく。ロウヒの手には、模様のついた、蓋だけが、残った。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "……私の、サンポが。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "……誰の、サンポでも、なくなった。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "……蓋だけ。……蓋だけでは、何も、出てこない。",
+   "eyes": "crying"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "一人で抱えこめば、こうなる。……わしも、引っ張った。わしも、同じだ。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "……お前は、分けると、言った。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "言った。……だが、手を、放さなかった。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "……私も、放さなかった。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "……二人とも、放さなかった。"
+  },
+  {
+   "op": "nar",
+   "text": "ロウヒは、蓋を抱いて、北の空へ、飛び去っていった。……ポホヨラには、それから、長い、飢えの冬が、続いたという。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "hide",
+   "actor": "akane"
+  },
+  {
+   "op": "bg",
+   "src": "shore_fragments",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "shore_fragments"
+  },
+  {
+   "op": "nar",
+   "text": "カレワラの、岸辺。数日後。浜に、小さな、色とりどりの、かけらが、打ち上げられている。……サンポの、破片だった。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "extra_craftsman",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "rei_rider",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "……爺さん。浜に、こんなもんが。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "……サンポの、かけらだ。"
+  },
+  {
+   "op": "nar",
+   "text": "イルマリネンが、かけらを、一つ、拾い上げた。かけらから、一粒の、大麦が、ころりと、こぼれた。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "……まだ、生きておる。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "小さいかけらは、小さいなりに。……一日に、一粒か、二粒。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "……一粒でいい。……それを、蒔こう。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "一粒、蒔いて、どうすんだ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "一粒が、穂になれば、百粒。……百粒が、千粒。……それを、隣の村にも、分ける。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "……ロウヒの、国にもか。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "……飢えるのは、あちらの子も、同じだ。"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "ワイナミョイネンは、かけらを村々に分ける",
+     "jump": "m_share"
+    },
+    {
+     "text": "ワイナミョイネンは、かけらでもう一度サンポを作ろうとする",
+     "jump": "m_rebuild"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "m_share"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "皆に、一つずつ、渡そう。……どの村も、自分の畑で、育てるのだ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "奪ったり、隠したり、もう、しねえのか。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "隠したら、また、砕ける。……分けたら、育つ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "……爺さん、歌より、そっちのほうが、いいこと、言うな。",
+   "eyes": "closed"
+  },
+  {
+   "op": "jump",
+   "to": "m_end"
+  },
+  {
+   "op": "label",
+   "id": "m_rebuild"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "かけらを、集めて、溶かせば、……もう一度、サンポを、鍛えられるかもしれん。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "……やめておけ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "……なぜ、止める。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "一つの臼に、すべてを、頼るから、奪い合いになる。……百の畑に、少しずつ、頼るほうが、強い。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "……鍛冶屋の、出番は、ないか。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "ある。……鋤を、打ってくれ。百本。"
+  },
+  {
+   "op": "label",
+   "id": "m_end"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_craftsman"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_rider"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "フィンランドの叙事詩『カレワラ』より、サンポ争奪の歌、これにて、おしまいでございます。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "豊かさを生む臼は、奪い合いの末に、砕けました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "……けれど、浜に流れ着いたかけらは、少しずつ、カレワラの畑を、実らせたと、歌われています。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "ワイナミョイネンのカンテレは、今も、北の国の、どこかで、静かに、鳴っているそうでございます。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

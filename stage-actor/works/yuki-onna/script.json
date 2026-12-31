@@ -1,0 +1,691 @@
+{
+ "meta": {
+  "id": "yuki-onna",
+  "title": "雪女 ―吹雪の約束―",
+  "original": "小泉八雲『雪女』を核とする伝説（著作権消滅）",
+  "adaptation": "faithful",
+  "format": "v3",
+  "minutes": 14,
+  "synopsis": "吹雪の夜、渡し守の小屋で、木こりの巳之吉は、白い女が茂作を凍らせるのを見る。誰にも話すなと言われて命を助けられ、やがて色白のお雪を嫁にもらう。ある冬の夜、巳之吉は昔の話を始める。",
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "巳之吉",
+   "actor": "extra_lumberjack",
+   "costume": "default"
+  },
+  {
+   "role": "茂作",
+   "actor": "extra_elder",
+   "costume": "default"
+  },
+  {
+   "role": "お雪／雪女",
+   "actor": "yui",
+   "costume": "default"
+  },
+  {
+   "role": "子ども",
+   "actor": "shiro",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "hut": "bg/snowstorm-hut-2048x1152.webp",
+  "home": "bg/winter-family-home-2048x1152.webp",
+  "spring": "bg/snowmelt-path-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "小泉八雲が書き残した、武蔵の国のお話。『雪女』でございます。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "山へ通う二人の木こりがおりました。年寄りの茂作と、十八になる見習いの巳之吉です。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "渡し舟で川を越えて森へ行く帰り道、ひどい吹雪に遭いました。舟は、向こう岸に繋がれたままでした。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "hut",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "hut"
+  },
+  {
+   "op": "nar",
+   "text": "渡し守の小さな小屋。窓もない丸太の壁。炉の火は、すぐに消えた。外では、風が、ごうごうと吠えている。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_elder",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "extra_lumberjack",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "巳之吉、今夜は、ここで夜明かしだ。戸をしっかり閉めて、蓑をかぶって寝ろ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "extra_lumberjack",
+   "text": "茂作さん、寒くて眠れません。風が、小屋ごと持っていきそうだ。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "extra_elder",
+   "text": "年寄りのわしが眠れるんだ。若いもんが、眠れんでどうする。"
+  },
+  {
+   "op": "nar",
+   "text": "茂作は、すぐにいびきをかき始めた。巳之吉は、凍える闇の中で、長いあいだ目を開けていた。"
+  },
+  {
+   "op": "nar",
+   "text": "夜半。顔に、ばさばさと雪がかかって、巳之吉は目を覚ました。小屋の戸が、いつの間にか開いている。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "extra_lumberjack",
+   "text": "……だ、誰だ、そこにいるのは。",
+   "eyes": "surprise",
+   "mouth": "open"
+  },
+  {
+   "op": "nar",
+   "text": "雪明かりの中に、白い着物の女が立っていた。"
+  },
+  {
+   "op": "nar",
+   "text": "女は、眠っている茂作の上にかがみこみ、ふうっと息を吹きかけた。その息は、白く光る煙のようだった。"
+  },
+  {
+   "op": "nar",
+   "text": "女は、ゆっくりと巳之吉のほうへ向き直り、かがみこんだ。"
+  },
+  {
+   "op": "nar",
+   "text": "顔が、すぐそばにあった。とても美しい顔だった。目だけが、凍るほど冷たかった。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "お前も、あの男と同じ目にあわせようと思った。けれど、お前は、若い。かわいそうな気がする。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "お前は、きれいな若者だね、巳之吉。……今は、助けておいてあげよう。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "けれど、今夜見たことを、誰かに話したら、どんな相手でも、たとえ母親にでも、話したら、すぐに分かる。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "そのときは、お前を殺す。……わたしの言ったことを、覚えておいで。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "nar",
+   "text": "女の姿は、戸口の吹雪の中に消えた。巳之吉が茂作の体にさわると、氷のように冷たく、もう息をしていなかった。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_lumberjack",
+   "text": "茂作さん……茂作さん！",
+   "eyes": "crying"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_elder"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_lumberjack"
+  },
+  {
+   "op": "bg",
+   "src": "home",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "home"
+  },
+  {
+   "op": "nar",
+   "text": "翌年の冬の夕暮れ。巳之吉が森から帰る道で、旅姿の、背の高いほっそりした娘と道連れになった。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_lumberjack",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "江戸へ奉公に行くところです。お雪と申します。身寄りは、もうおりません。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "extra_lumberjack",
+   "text": "こんな寒い道を、ひとりで。……今夜は、うちで休んでいきなさい。母も、喜びます。"
+  },
+  {
+   "op": "nar",
+   "text": "お雪は、その夜だけ泊まるはずが、巳之吉の母に気に入られ、そのまま巳之吉の嫁になった。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_lumberjack"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "nar",
+   "text": "はじめての子が生まれた冬。囲炉裏の火は、夜通し、消えることがなくなった。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_lumberjack",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "見てください。この子の手、雪みたいに白いでしょう。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "extra_lumberjack",
+   "text": "お前に似たんだな。……丈夫に育てよ、雪の子を。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_lumberjack"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "nar",
+   "text": "十年あまりがたち、子どもは十人になった。お雪だけが、嫁に来た日と、変わらぬ若さだった。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_lumberjack",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_lumberjack",
+   "text": "村の女たちが、不思議がるんだ。お雪は、年を取らないってな。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……雪は、とけても、また降ります。わたしは、それだけですよ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_lumberjack"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "nar",
+   "text": "ある冬の夜。子どもたちが寝たあと、お雪は、囲炉裏のそばで、行灯の明かりで縫い物をしている。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_lumberjack",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "right"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "おっかあ、まだ寝ないの。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "すぐに寝るよ。お前は、先に寝ておいで。",
+   "eyes": "joy"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "say",
+   "actor": "extra_lumberjack",
+   "text": "……お雪。お前がそうして明かりに顔を向けていると、昔のことを思い出す。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "昔のこと？"
+  },
+  {
+   "op": "say",
+   "actor": "extra_lumberjack",
+   "text": "十八のとき、とても不思議なものを見た。お前と、そっくりの、色の白い、美しい女だった。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……その話を、聞かせてくださいな。どこで、ご覧になったの。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_lumberjack"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "巳之吉は、渡し守の小屋の夜のことを、すべて話してしまう",
+     "jump": "tell"
+    },
+    {
+     "text": "巳之吉は、ふと口をつぐみ、それ以上は話さない",
+     "jump": "silent"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "tell"
+  },
+  {
+   "op": "show",
+   "actor": "extra_lumberjack",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_lumberjack",
+   "text": "渡し守の小屋で、吹雪の夜だった。白い女が、茂作さんに息を吹きかけて、殺した。わしには、助けてやると言った。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_lumberjack",
+   "text": "夢だったのか、雪女だったのか、今でも分からん。……あの女が、怖かった。お前ほどきれいな女を、ほかに見たことがない。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "nar",
+   "text": "お雪の、縫い物をする手が、止まった。行灯の炎が、すっと細くなった。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_lumberjack",
+   "text": "……お雪、どうした？"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……聞きましたよ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "nar",
+   "text": "お雪は立ち上がり、巳之吉の上にかがみこんだ。行灯の明かりが、消えた。"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "それは、わたし。わたしでした。お雪でした。",
+   "eyes": "anger",
+   "mouth": "open"
+  },
+  {
+   "op": "bg",
+   "src": "home",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "home"
+  },
+  {
+   "op": "say",
+   "actor": "extra_lumberjack",
+   "text": "……わしを、殺すのか。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "一言でもしゃべったら、殺すと言ったはず。……でも、あそこに眠っている子どもたちがいる。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "子どもたちを、大事にしてくださいね。もし子どもたちを泣かせたら、そのときは、ただではおきません。",
+   "eyes": "crying"
+  },
+  {
+   "op": "nar",
+   "text": "お雪の声は、細くなり、風の音になった。体は白い霧になって、煙出しの穴から消えていった。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "nar",
+   "text": "囲炉裏の火だけが、ぱちりと音を立てた。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_lumberjack",
+   "text": "お雪……！",
+   "eyes": "crying"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_lumberjack"
+  },
+  {
+   "op": "jump",
+   "to": "spring_t"
+  },
+  {
+   "op": "label",
+   "id": "silent"
+  },
+  {
+   "op": "show",
+   "actor": "extra_lumberjack",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_lumberjack",
+   "text": "……いや。やめておこう。たいした話じゃない。夢だったのかもしれん。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "夢？",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "extra_lumberjack",
+   "text": "誰にも言わないと、決めたことがある。わしは、それを、まだ守っている。"
+  },
+  {
+   "op": "nar",
+   "text": "お雪は、縫い物の手を止めて、長いあいだ、巳之吉の顔を見つめていた。囲炉裏の火が、ぱちりとはぜた。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……決めたことを、ずっと、守っておいでなのね。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "extra_lumberjack",
+   "text": "守らなきゃいけない気がするんだ。……なぜだか分からんが、守っているあいだは、何かが、ここにいてくれる気がして。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……ええ。きっと、いてくれますよ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_lumberjack"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "jump",
+   "to": "spring_s"
+  },
+  {
+   "op": "label",
+   "id": "spring_t"
+  },
+  {
+   "op": "bg",
+   "src": "spring",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "spring"
+  },
+  {
+   "op": "nar",
+   "text": "春。雪解けの野。巳之吉が、十人の子を連れて、白い峰を見上げている。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_lumberjack",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "おっかあは、いつ帰ってくるの。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "extra_lumberjack",
+   "text": "雪が降ったら、山から、見にくるさ。お前たちが泣いていないか、確かめにな。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "じゃあ、泣かない。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_lumberjack",
+   "text": "……ああ。泣くな。おっかあとの、約束だ。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_lumberjack"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "jump",
+   "to": "fin"
+  },
+  {
+   "op": "label",
+   "id": "spring_s"
+  },
+  {
+   "op": "bg",
+   "src": "spring",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "spring"
+  },
+  {
+   "op": "nar",
+   "text": "春。雪解けの野。お雪と巳之吉が、子どもたちを連れて、芽吹いた柳の下を歩いている。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_lumberjack",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "雪が、とけてしまいましたね。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "extra_lumberjack",
+   "text": "お前は、毎年、雪がとけると、少しさびしそうな顔をするな。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……冬が好きなのです。でも、あなたのそばにいる春も、好きになりました。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_lumberjack"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "label",
+   "id": "fin"
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "しゃべってしまった巳之吉は、お雪を失い、しゃべらなかった巳之吉は、お雪の正体を、知らないまま暮らしました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "約束を守ることは、相手を知らずにいることなのかもしれません。小泉八雲『雪女』、雪の音とともに幕を下ろします。",
+   "eyes": "closed"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

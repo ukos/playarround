@@ -1,0 +1,636 @@
+{
+ "meta": {
+  "id": "ainu-fox-towa",
+  "title": "狐「トワトワト」",
+  "original": "知里幸惠編訳『アイヌ神謡集』所収（古典神謡）",
+  "adaptation": "faithful",
+  "format": "v3",
+  "minutes": 18,
+  "synopsis": "狐は石と木片の音を反復しながら海辺へ行く。遠くの糞の山と烏を鯨と祝う人々に見誤り、自分を罵る。次に岩と二羽の鵜を舟と悔やむ人に、川上では二つの簗を泣き合う女に見誤る。",
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "狐",
+   "actor": "akane",
+   "costume": "default"
+  },
+  {
+   "role": "烏の群れ役",
+   "actor": "kogane",
+   "costume": "default"
+  },
+  {
+   "role": "二羽の鵜役",
+   "actor": "shiro",
+   "costume": "default"
+  },
+  {
+   "role": "見誤られた女の影",
+   "actor": "rei_casual",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "shore": "bg/towa-shore-path-2048x1152.webp",
+  "false-whale": "bg/towa-false-whale-2048x1152.webp",
+  "false-boat": "bg/towa-false-boat-2048x1152.webp",
+  "upstream": "bg/towa-upstream-2048x1152.webp",
+  "weirs": "bg/towa-two-weirs-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "ようこそ、NONO座へ。今夜は、アイヌの人々が語り継いできた神の謡をひとつ。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "神謡では、神さまが自分の身に起きたことを、自分の口で歌います。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "歌の合間に挟まる囃子の言葉を「サケヘ」と呼びます。この狐のサケヘは「トワトワト」。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "石を打つ音とも、木片の鳴る音とも聞こえる不思議な響きです。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "腹をすかせた一匹の狐が、海辺で三度、見間違いをします。どうぞ耳を澄ませて。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "shore",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "shore"
+  },
+  {
+   "op": "nar",
+   "text": "浜へ続く道。風が石を転がし、流木がからからと鳴っている。"
+  },
+  {
+   "op": "show",
+   "actor": "akane",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "トワトワト。ある日のこと、私は浜の食べ物を探そうと思い立った。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "トワトワト、石が鳴る。私の足の下で、浜の小石が歌っている。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "トワトワト、木片が鳴る。打ち寄せられた木切れまで、私に合わせて歌い出す。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "この浜には、何か良いものが打ち上げられている気がする。鼻がそう言う。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "海の神が恵みを寄せてくれる日は、浜の人間たちも、私たち獣も腹がふくれる。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "このところ雪解けが遅く、山の木の実も乏しかった。あばら骨が数えられるほどだ。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "子狐たちの顔も浮かぶ。何か持って帰らなければ、今夜も皆で空腹を抱えて眠ることになる。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "岬をひとつ回り込めば、きっと見えるだろう。トワトワト。"
+  },
+  {
+   "op": "nar",
+   "text": "狐は尾をなびかせて、岬の先まで駆けていった。"
+  },
+  {
+   "op": "hide",
+   "actor": "akane"
+  },
+  {
+   "op": "bg",
+   "src": "false-whale",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "false-whale"
+  },
+  {
+   "op": "nar",
+   "text": "岬の先の砂浜。遠くに黒い大きな塊があり、その周りを黒い影が群れている。"
+  },
+  {
+   "op": "show",
+   "actor": "akane",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "トワトワト！　見よ、鯨が寄っている。なんと大きな寄り鯨だ。",
+   "eyes": "surprise",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "周りで黒い衣の人々が、喜んで跳ね回っている。鯨の肉を分けているのだ。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "浜の村は今日、宴だろう。私も行けば、骨のひとつもかじれるかもしれない。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "鯨の脂は冬を越す力になる。人間たちは、寄り鯨を神からの贈り物と呼んで祈るそうだ。"
+  },
+  {
+   "op": "show",
+   "actor": "kogane",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "kogane",
+   "text": "カア、カア。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "近づくにつれて、人々の歌声がやけにしわがれて聞こえる。トワトワト。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "……おや。鯨と見えたのは、積み上がった糞の山。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "跳ね回る人々と見えたのは、それをついばむ烏の群れではないか。"
+  },
+  {
+   "op": "say",
+   "actor": "kogane",
+   "text": "カア。狐め、何を物欲しそうに見ている。これは俺たちの見つけた山だぞ。"
+  },
+  {
+   "op": "say",
+   "actor": "kogane",
+   "text": "分けてほしけりゃ、そこで尻尾でも振ってみろ。カア、カア。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "誰が糞など欲しがるものか。お前たちの黒い羽が、宴の衣に見えただけだ。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "kogane",
+   "text": "カッカッ。見間違えたのはお前の勝手。俺たちは朝からずっとここで突ついていた。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "烏よ、お前たちは、鯨が寄った夢を見たことはないのか。"
+  },
+  {
+   "op": "say",
+   "actor": "kogane",
+   "text": "毎晩、見るさ。腹の減った晩ほど、大きな鯨のな。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "kogane",
+   "text": "だから昼は、目の前の山をつつく。夢の鯨より、本物の糞のほうが、腹にたまる。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "……烏のほうが、よほど賢い。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "hide",
+   "actor": "kogane"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "ああ、腹立たしい。私のこの目は、何を見ていたのだ。",
+   "eyes": "anger",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "目玉よ、腐ってしまえ。眼がしらよ、ただれてしまえ。こんなものを鯨と見るとは。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "トワトワト。恥ずかしさに、尾の先まで熱くなる。私はそこを走り去った。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "akane"
+  },
+  {
+   "op": "bg",
+   "src": "false-boat",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "false-boat"
+  },
+  {
+   "op": "nar",
+   "text": "沖の岩場。波間に黒い岩がひとつ、その上に二つの影が並んでいる。"
+  },
+  {
+   "op": "show",
+   "actor": "akane",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "トワトワト。次の浜へ着くと、沖に舟が一艘浮かんでいた。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "舟には二人の人が乗っていて、何かを悲しんで泣いているように見える。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "漁に出た仲間が帰らないのか。舟がひっくり返って、誰かを失ったのか。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "気の毒に。せめて泣き声のする方へ行って、慰めてやろうか。"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "クウ、クウ。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "近くまで行って、よくよく目を凝らすと……トワトワト。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "舟と見えたのは、波に洗われる黒い岩。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "泣いている二人と見えたのは、岩にとまって首を伸ばす二羽の鵜だった。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "クウ。狐さん、そんなに血相を変えて、どうしたの。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "私たちはここで、魚が通るのを待っているだけ。泣いてなどいないわ。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "首を垂れた姿が、悲しむ人に見えたのだ。お前たちには、少しも罪はない。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "波の上では、何でも人の形に見えるもの。でも、よく見れば、ほら、ただの鳥。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "慰めに来て、慰められるとは。……鵜よ、お前たちは、悲しくなることはないのか。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "あるわ。魚が一匹も通らない日は、首が、ほんとうに垂れてしまう。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "でも、そういう日は、二羽で並んでいればいいの。並んでいれば、泣いているように見えても、寒くはないもの。",
+   "eyes": "joy"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "また見間違えた。この目はどこまで私を馬鹿にするのか。",
+   "eyes": "anger",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "目玉よ、もげてしまえ。目の縁よ、縮んでしまえ。岩を舟と見る目など要らぬ。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "トワトワト。私はうなだれて、今度は川をさかのぼることにした。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "akane"
+  },
+  {
+   "op": "bg",
+   "src": "upstream",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "upstream"
+  },
+  {
+   "op": "nar",
+   "text": "川沿いの道。水の音がだんだん大きくなる。"
+  },
+  {
+   "op": "show",
+   "actor": "akane",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "トワトワト。川上へ走る。浜では何も手に入らなかった。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "日が、山の端に傾いてきた。手ぶらで帰れば、いちばん小さな子は、今夜の冷えを越せないかもしれない。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "川なら魚がいるかもしれない。鮭が上る季節には、まだ少し早いけれど。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "……聞こえる。川上から、女の泣く声がする。それも二人の声が。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "ああ、行ってしまった。流れに乗って、遠くへ行ってしまった。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "帰ってこない。いくら呼んでも、帰ってこない。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "女が、川面に映る自分の影と向かい合って泣いている。夫を亡くしたのか、子を亡くしたのか。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "夜も昼も、ここで泣いている。声が枯れても、まだ泣いている。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "胸が痛む。今度こそ、あの悲しみの訳を聞いてやらねば。トワトワト。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "私も腹をすかせた身だが、泣く者の前を素通りするほど落ちぶれてはいない。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "hide",
+   "actor": "akane"
+  },
+  {
+   "op": "bg",
+   "src": "weirs",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "weirs"
+  },
+  {
+   "op": "nar",
+   "text": "川の中。流れをせき止める二つの簗が、水を受けて鳴っている。"
+  },
+  {
+   "op": "show",
+   "actor": "akane",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "そっと近づいて、草の陰から覗いてみると。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "泣く女と、水に映るその影と見えたのは、川に仕掛けられた二つの簗。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "水がぶつかって、ザアザアと鳴る音が、泣き声に聞こえていたのだ。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "三度目だ。鯨も、舟も、泣く女も、私の目が作り出したまぼろしだ。",
+   "eyes": "anger",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "目玉よ、溶けてしまえ。まぶたよ、裂けてしまえ。私の目は、私の敵だ。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "……いや。悪いのは目ではないのかもしれない。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "腹がすいていたから鯨が見えた。寂しかったから、人の姿が見えた。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "見たいものばかりを見る心が、目を曇らせていたのだ。トワトワト。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "川の水はただ流れ、簗はただ鳴る。何も私をだましてはいなかった。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "誰も死んでいない。誰も泣いていない。腹がすいているのは、私ひとりだけ。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "よし、簗の下手で、小さな雑魚でもすくって帰ろう。子狐たちが待っている。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "今度は鼻と耳と、ちゃんと開いた目で探すとしよう。トワトワト、石が鳴る。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "こうして、腹ぺこ狐の三度の見間違いの歌は終わる。トワトワト、木片が鳴る。"
+  },
+  {
+   "op": "hide",
+   "actor": "akane"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "狐の謡「トワトワト」、これにてお開きです。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "三度の見間違いのたびに、狐は自分を叱りました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "腹がすくと、ただの山も宝に見える。寂しいと、ただの水音も人の声に聞こえる。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "皆さんも帰り道で何かを見間違えたら、トワトワトと唱えて、もう一度よく見てください。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

@@ -1,0 +1,583 @@
+{
+ "meta": {
+  "id": "gon-gitsune",
+  "title": "ごん狐 ―栗の音が聞こえる―",
+  "original": "新美南吉『ごん狐』（著作権消滅作品）",
+  "adaptation": "faithful",
+  "format": "v3",
+  "minutes": 13,
+  "synopsis": "いたずら狐のごんは、兵十が病気の母のために獲った鰻を盗んでしまう。母の死を知って悔やんだごんは、毎日こっそり栗や松茸を届けるが、兵十はそれを神さまのしわざだと思っている。",
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "ごん",
+   "actor": "akane",
+   "costume": "default"
+  },
+  {
+   "role": "兵十",
+   "actor": "extra_archer",
+   "costume": "default"
+  },
+  {
+   "role": "加助",
+   "actor": "extra_villager",
+   "costume": "default"
+  },
+  {
+   "role": "いわし売り",
+   "actor": "extra_porter",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "river": "bg/gon-riverbank-2048x1152.webp",
+  "house": "bg/hyoju-house-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "新美南吉の『ごん狐』。昔、中山という小さな城のあった村の近くの山に、ごんという狐がいました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "ひとりぼっちの小狐で、しだのいっぱい茂った森の穴に住み、夜でも昼でも、村へ出てきて悪戯ばかりしていました。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "畑の芋を掘り散らし、菜種がらに火をつけ、百姓家の裏の唐辛子をむしり取る。……そんな、ごんのお話です。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "river",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "river"
+  },
+  {
+   "op": "nar",
+   "text": "秋。雨上がりの川。水かさが増え、すすきの株が黄色く濁った水に浸かっている。兵十が、川の中で網を引いている。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_archer",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_archer",
+   "text": "……かかった。鰻と、きすが少し。今日は、これで十分だ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "nar",
+   "text": "兵十は、獲物を魚籠に入れて土手に置くと、川上へ何かを探しに行った。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_archer"
+  },
+  {
+   "op": "show",
+   "actor": "akane",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "しめしめ。兵十の魚籠だ。ちょいと、いたずらしてやろう。",
+   "eyes": "fun",
+   "mouth": "open"
+  },
+  {
+   "op": "nar",
+   "text": "ごんは、魚籠の魚を、ぽんぽん川へ投げ込んだ。最後の太い鰻は、ぬるぬるして、ごんの首に巻きついた。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "うわ、こいつ、首に巻きついて離れない。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "show",
+   "actor": "extra_archer",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_archer",
+   "text": "うわあ、ぬすっと狐め！",
+   "eyes": "anger",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "わあっ！"
+  },
+  {
+   "op": "nar",
+   "text": "ごんは、鰻を首に巻いたまま、一目散に森へ逃げた。"
+  },
+  {
+   "op": "hide",
+   "actor": "akane"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_archer"
+  },
+  {
+   "op": "nar",
+   "text": "十日ほどたって、ごんは、村の弥助の家の前を通りかかった。お寺の鐘が、遠くで鳴っている。"
+  },
+  {
+   "op": "show",
+   "actor": "akane",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "葬式だ。……兵十の家の誰が死んだんだろう。",
+   "eyes": "closed"
+  },
+  {
+   "op": "nar",
+   "text": "白い着物を着た人たちが、葬列を作って墓地へ向かっていく。"
+  },
+  {
+   "op": "nar",
+   "text": "位牌を捧げた兵十の顔は、いつもの赤いさつま芋のような元気がなかった。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "兵十のおっかあだ。……兵十のおっかあは、床に就いていて、鰻が食べたいと言ったにちがいない。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "それで兵十が、はりきり網を持ち出した。それなのに、わしが、いたずらをして、鰻を取ってきてしまった。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "おっかあは、鰻が食べたい、鰻が食べたいと思いながら、死んだんだろう。……ちょっ、あんないたずらをしなけりゃよかった。",
+   "eyes": "crying"
+  },
+  {
+   "op": "hide",
+   "actor": "akane"
+  },
+  {
+   "op": "bg",
+   "src": "house",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "house"
+  },
+  {
+   "op": "nar",
+   "text": "兵十の家。兵十が、赤い井戸端で、麦をといでいる。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_archer",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_archer",
+   "text": "母も、もう、いなくなった。……おれも、ひとりぼっちだ。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_archer"
+  },
+  {
+   "op": "show",
+   "actor": "akane",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "おれと同じ、ひとりぼっちの兵十か。",
+   "eyes": "closed"
+  },
+  {
+   "op": "show",
+   "actor": "extra_porter",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "いわしの安売りだあ。いきのいい、いわしだあ。",
+   "eyes": "joy",
+   "mouth": "open"
+  },
+  {
+   "op": "nar",
+   "text": "いわし売りが籠を置いて、弥助の家へ入っていったすきに、ごんは籠のいわしを五、六匹つかみ、兵十の家の裏口から投げ込んだ。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "うなぎのつぐないに、まず一つ、いいことをした。",
+   "eyes": "joy"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_porter"
+  },
+  {
+   "op": "hide",
+   "actor": "akane"
+  },
+  {
+   "op": "nar",
+   "text": "次の日。ごんが栗をどっさり拾って兵十の家へ行くと、兵十が、頬にかすり傷をつけて、ぼんやり座っていた。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_archer",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_archer",
+   "text": "いったい誰が、いわしなんかを、おれの家へ放り込んでいったんだろう。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "extra_archer",
+   "text": "おかげで、おれは盗人と思われて、いわし屋のやつに、ひどい目にあわされた。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_archer"
+  },
+  {
+   "op": "show",
+   "actor": "akane",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "……しまった。わしのしたことで、兵十が、なぐられた。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "今度は、いわしじゃない。山の栗を、自分で拾ってきたものを置いていこう。",
+   "eyes": "closed"
+  },
+  {
+   "op": "nar",
+   "text": "ごんは、そっと物置の入り口に栗を置いて帰った。次の日も、その次の日も。ある日は、松茸も二、三本持っていった。"
+  },
+  {
+   "op": "hide",
+   "actor": "akane"
+  },
+  {
+   "op": "nar",
+   "text": "月のいい晩。兵十と加助が、念仏の帰りに、ひそひそ話をしながら歩いてくる。ごんは、影の中で耳をすました。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_archer",
+   "pos": "right"
+  },
+  {
+   "op": "show",
+   "actor": "extra_villager",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "akane",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "extra_archer",
+   "text": "そうそう、加助。このごろ、とても不思議なことがあるんだ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "何がだい。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_archer",
+   "text": "おっかあが死んでからは、誰だか知らんが、おれに栗や松茸なんかを、毎日毎日くれるんだよ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "ふうん、誰が。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "extra_archer",
+   "text": "それが分からんのだよ。おれの知らんうちに、置いていくんだ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "……さっきからおれは考えていたが、そりゃ、人間じゃない、神さまだ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "神さまが、お前がたった一人になったのをあわれに思って、いろんなものを恵んでくださるんだよ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_archer",
+   "text": "そうかなあ。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "そうだとも。だから、毎日、神さまにお礼を言うがいいよ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_archer",
+   "text": "うん。",
+   "eyes": "joy"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_villager"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_archer"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "へえ、こいつはつまらないな。おれが、栗や松茸を持っていってやるのに。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "そのおれにはお礼を言わないで、神さまにお礼を言うんじゃあ、おれは、引き合わないなあ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "akane"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "ごんは、それでも明くる日、黙って栗を持っていく",
+     "jump": "quiet"
+    },
+    {
+     "text": "ごんは、明くる日、自分が来たと分かるように、家の中まで入ってみる",
+     "jump": "show"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "quiet"
+  },
+  {
+   "op": "show",
+   "actor": "akane",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "……引き合わなくても、いい。兵十が、ひもじい思いをしなけりゃ、それで。"
+  },
+  {
+   "op": "hide",
+   "actor": "akane"
+  },
+  {
+   "op": "nar",
+   "text": "その明くる日も、ごんは、栗を持って、兵十の家へ出かけた。兵十は、物置で縄をなっていた。ごんは、こっそり裏口から入った。"
+  },
+  {
+   "op": "jump",
+   "to": "shot"
+  },
+  {
+   "op": "label",
+   "id": "show"
+  },
+  {
+   "op": "show",
+   "actor": "akane",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "いつか、兵十に分かってもらいたい。今日は、土間まで入って、栗を置いてみよう。",
+   "eyes": "fun"
+  },
+  {
+   "op": "hide",
+   "actor": "akane"
+  },
+  {
+   "op": "nar",
+   "text": "その明くる日、ごんは、栗を両手に抱えて、兵十の家の裏口から、土間まで、まっすぐ入っていった。"
+  },
+  {
+   "op": "jump",
+   "to": "shot"
+  },
+  {
+   "op": "label",
+   "id": "shot"
+  },
+  {
+   "op": "show",
+   "actor": "extra_archer",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_archer",
+   "text": "……おや。狐が、うちの中へ入ったではないか。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "extra_archer",
+   "text": "こないだ、鰻をぬすみやがった、ごん狐め。また、いたずらをしに来たな。",
+   "eyes": "anger",
+   "mouth": "open"
+  },
+  {
+   "op": "nar",
+   "text": "兵十は、立ち上がって、納屋にかけてある火縄銃を取って、火薬をつめた。"
+  },
+  {
+   "op": "nar",
+   "text": "ごんが戸口を出ようとするところを、兵十は、足音をしのばせて近寄り、どんと撃った。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_archer"
+  },
+  {
+   "op": "show",
+   "actor": "akane",
+   "pos": "left"
+  },
+  {
+   "op": "nar",
+   "text": "ごんは、ばたりと倒れた。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_archer",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_archer",
+   "text": "……なんだ、土間に、何か。",
+   "eyes": "closed"
+  },
+  {
+   "op": "nar",
+   "text": "兵十が駆け寄って、家の中を見ると、土間に、栗が、かためて置いてあった。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_archer",
+   "text": "ごん、お前だったのか。いつも、栗をくれたのは。",
+   "eyes": "surprise",
+   "mouth": "open"
+  },
+  {
+   "op": "nar",
+   "text": "ごんは、ぐったりと目をつぶったまま、うなずいた。"
+  },
+  {
+   "op": "nar",
+   "text": "兵十は、火縄銃を、ばたりと取り落とした。青い煙が、まだ筒口から、細く出ていた。"
+  },
+  {
+   "op": "hide",
+   "actor": "akane"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_archer"
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "こっそり置いても、姿を見せても、兵十の目に映ったのは、鰻をぬすんだ狐でした。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "分かってもらえたのは、もう、何も言えなくなってから。新美南吉『ごん狐』、ここで幕を下ろします。",
+   "eyes": "closed"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

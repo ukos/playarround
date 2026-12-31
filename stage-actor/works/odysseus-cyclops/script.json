@@ -1,0 +1,658 @@
+{
+ "meta": {
+  "id": "odysseus-cyclops",
+  "title": "オデュッセウスとキュクロプス ―誰でもない者―",
+  "original": "『オデュッセイア』キュクロプス挿話（古典）",
+  "adaptation": "moderate",
+  "format": "v3",
+  "minutes": 18,
+  "synopsis": "漂着したオデュッセウス一行はキュクロプスの洞窟へ入り、巨石で閉じ込められる。巨人ポリュペモスは仲間を食べる。英雄は葡萄酒で眠らせ目を潰し、「誰でもない」の名で援軍を退け、羊の腹に隠れて脱出する。",
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "オデュッセウス",
+   "actor": "rei_rider",
+   "costume": "default"
+  },
+  {
+   "role": "ポリュペモス",
+   "actor": "iwao",
+   "costume": "default"
+  },
+  {
+   "role": "副官",
+   "actor": "yui",
+   "costume": "default"
+  },
+  {
+   "role": "船員",
+   "actor": "kurogane",
+   "costume": "default"
+  },
+  {
+   "role": "羊の群れ役",
+   "actor": "shiro",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "island": "bg/cyclops-island-2048x1152.webp",
+  "cave": "bg/cyclops-cave-2048x1152.webp",
+  "stone": "bg/sealed-cave-night-2048x1152.webp",
+  "sheep": "bg/sheep-escape-dawn-2048x1152.webp",
+  "sea": "bg/cyclops-curse-sea-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "名前を聞かれて、「誰でもない」と答えた英雄がいます。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "古代ギリシャの叙事詩『オデュッセイア』。トロイア戦争の帰り道、十年さまよった男の物語です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "今夜はその中でも有名な一夜。一つ目の巨人の洞窟から、どうやって逃げ出したか。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "力では絶対にかなわない相手。武器は、口先と葡萄酒と、羊の毛だけです。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "island",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "island"
+  },
+  {
+   "op": "nar",
+   "text": "断崖と黒い浜の島。戦から帰る船団のうち、一隻が水と食料を求めて岸へ着いた。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_rider",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "山羊の足跡が多い。洞窟の入口に、乳を搾る桶が並んでいる。住む者がいるな。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "隊長、チーズを少しいただいて、すぐ船へ戻りましょう。嫌な予感がします。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "いや、待とう。客を迎える者なら、贈り物をくれるだろう。ギリシャの掟では、客は神々に守られている。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "その掟が、この島にもあればいいのですが。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "船から一番強い葡萄酒を一袋持ってきた。礼儀には礼儀で返す。"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "洞窟の中に、人の背より大きなチーズが並んでいます！"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_rider"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "bg",
+   "src": "cave",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "cave"
+  },
+  {
+   "op": "nar",
+   "text": "巨人の洞窟。乳の籠、薪の山。夕方、地響きとともに、山のような影が羊を連れて帰ってきた。"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "羊ども、入れ。入口を閉めるぞ。"
+  },
+  {
+   "op": "nar",
+   "text": "巨人は、二十二台の荷車でも動かせない大岩で、入口をふさいだ。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "……誰だ。わしの洞窟で、火を焚いておるのは。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "show",
+   "actor": "rei_rider",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "我らはギリシャの者、海で道に迷った旅人。どうか客として、もてなしていただきたい。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "客？　キュクロプスは、神も掟も気にせぬ。わしはポリュペモス。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "お前たちの船は、どこにつないである。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "……船は、海神の嵐で岩に砕けました。我らだけが生き残った。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "そうか。では夕飯にしよう。"
+  },
+  {
+   "op": "nar",
+   "text": "巨人は二人の船員をつかみ、それきり洞窟は静かになった。"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_rider"
+  },
+  {
+   "op": "bg",
+   "src": "stone",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "stone"
+  },
+  {
+   "op": "nar",
+   "text": "夜。巨人は眠っている。生き残った者たちが、焚き火の陰に身を寄せている。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_rider",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "隊長、今のうちに剣で刺しましょう。",
+   "eyes": "crying"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "刺せば、巨人は死ぬ。そして、我々もここで死ぬ。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "なぜです。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "あの大岩を、誰が動かす。我々の力では、指一本分も動かない。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "生かしておかなければ、ここから出られない……。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "巨人の杖を見たか。オリーブの丸太だ。先を尖らせて、火で焼いて硬くしておこう。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "葡萄酒を飲ませる。眠りが深くなったところで、あの一つ目を……。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_rider"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "rei_rider",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "ポリュペモス殿、これを。ギリシャの葡萄酒です。お口に合えば。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "甘い！　蜜のようだ。もう一杯。もう一杯よこせ。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "気に入った。お前、名を何という。礼に、ひとつ贈り物をやろう。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "私の名は「誰でもない」。父も母も、仲間も皆、そう呼びます。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "誰でもない、か。では「誰でもない」には、最後に食ってやるという贈り物をやろう。",
+   "eyes": "fun"
+  },
+  {
+   "op": "nar",
+   "text": "巨人は笑いながら仰向けに倒れ、いびきをかき始めた。"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "オデュッセウスは、仲間全員で丸太を担ぐ",
+     "jump": "m_all"
+    },
+    {
+     "text": "オデュッセウスは、くじで選んだ四人と担ぐ",
+     "jump": "m_four"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "m_all"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "全員で担げ。今夜、誰か一人に重荷を背負わせはしない。"
+  },
+  {
+   "op": "jump",
+   "to": "m_strike"
+  },
+  {
+   "op": "label",
+   "id": "m_four"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "くじで四人。私が五人目だ。残りは、灯りを掲げていろ。"
+  },
+  {
+   "op": "label",
+   "id": "m_strike"
+  },
+  {
+   "op": "nar",
+   "text": "赤く焼けた丸太の先が、巨人のひとつ目に突き立った。洞窟が、悲鳴で揺れた。"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_rider"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "目が！　目がああ！　仲間たち、来てくれ！",
+   "eyes": "anger",
+   "mouth": "open"
+  },
+  {
+   "op": "nar",
+   "text": "近くの洞窟から、キュクロプスたちが集まってきた。大岩の外から声がする。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "誰でもないが、わしを殺そうとしている！　誰でもないが、だまし討ちを！"
+  },
+  {
+   "op": "nar",
+   "text": "外の巨人たちは笑い出した。誰でもないがやったのなら、それはゼウスの病だ、父なる海神に祈れ、と言って帰っていった。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "違う、そういう意味では……行くな、戻ってこい……。",
+   "eyes": "crying"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "bg",
+   "src": "sheep",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "sheep"
+  },
+  {
+   "op": "nar",
+   "text": "夜明け前。目の見えない巨人は大岩をずらし、入口に座って、出ていく羊の背を一頭ずつなでている。"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "羊の背に乗って逃げようとしても無駄だ。一頭ずつ、背中を確かめてやる。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_rider",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "背中はな。……だから我々は、腹の下にしがみつく。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "三頭ずつ柳の枝で結び、真ん中の羊の腹の下に、一人ずつ縛りつけた。"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "めえ。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "行け、行け。……おや、お前か。群れの先頭をいつも行くお前が、今朝は一番後ろだな。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "主人の目がつぶされたのを、悲しんでいるのか。お前に言葉があれば、あやつの居所を教えてくれるのに。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "nar",
+   "text": "その羊の腹の下で、オデュッセウスは、毛をつかむ手に力をこめていた。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "めええ……（腹の下が重たい、とでも言いたげに）"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_rider"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "bg",
+   "src": "sea",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "sea"
+  },
+  {
+   "op": "nar",
+   "text": "荒れた海。船は岸を離れ、断崖の上に、巨人の影が立っている。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_rider",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "出られた！　漕げ、漕げ！　船は無事だ！",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "……ポリュペモス！　聞こえるか！",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "隊長、やめてください！　声で居場所が分かってしまう！",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "お前の目を奪ったのは「誰でもない」ではない！　イタケの王、オデュッセウスだ！",
+   "eyes": "anger",
+   "mouth": "open"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "オデュッセウス……。その名、しかと覚えたぞ。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "父なる海神ポセイドンよ！　あの男が、二度と故郷へ帰れぬように！",
+   "eyes": "anger",
+   "mouth": "open"
+  },
+  {
+   "op": "nar",
+   "text": "巨人の投げた大岩が、船のすぐ後ろに落ち、大波が船を押し戻した。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_rider"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "show",
+   "actor": "rei_rider",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "名を隠したことで、我々は生き延びた。名を叫んだことで、海を敵に回した。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "rei_rider",
+   "text": "十年、故郷へ帰れなかった理由の始まりは、あの一言だったのかもしれない。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_rider"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "『オデュッセウスとキュクロプス』、これにて幕です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "力ではかなわない相手に、言葉で勝った英雄。でも最後に、自慢したくなって名を叫びました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "知恵で拾った命を、誇りで危うくする。三千年前から、人はあまり変わらないようです。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "勝ったあとほど、口はしっかり閉じておきましょう。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

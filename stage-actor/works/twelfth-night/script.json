@@ -1,0 +1,791 @@
+{
+ "meta": {
+  "id": "twelfth-night",
+  "title": "十二夜 ―名を隠した海辺―",
+  "original": "William Shakespeare, Twelfth Night（原作著作権消滅）",
+  "adaptation": "moderate",
+  "format": "v3",
+  "minutes": 24,
+  "synopsis": "ヴァイオラはシザーリオと名乗り、オーシーノ公爵に仕える。公爵の求愛を伝えるうち、オリヴィアは使者へ恋し、本人は公爵を愛する。生きていた双子セバスチャンが現れ、取り違えが頂点に達する。",
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "ヴァイオラ／シザーリオ",
+   "actor": "rei_casual",
+   "costume": "default"
+  },
+  {
+   "role": "セバスチャン",
+   "actor": "rei_zip",
+   "costume": "default"
+  },
+  {
+   "role": "オーシーノ公爵",
+   "actor": "hayate",
+   "costume": "default"
+  },
+  {
+   "role": "オリヴィア",
+   "actor": "akane",
+   "costume": "default"
+  },
+  {
+   "role": "マルヴォーリオ",
+   "actor": "extra_craftsman",
+   "costume": "default"
+  },
+  {
+   "role": "道化フェステ",
+   "actor": "tanurio",
+   "costume": "default"
+  },
+  {
+   "role": "アントーニオ",
+   "actor": "kurogane",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "wreck": "bg/illyria-wreck-shore-2048x1152.webp",
+  "court": "bg/orsino-court-2048x1152.webp",
+  "olivia": "bg/olivia-garden-2048x1152.webp",
+  "street": "bg/illyria-confusion-street-2048x1152.webp",
+  "reunion": "bg/twins-reunion-hall-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "顔がそっくりな双子の兄と妹が、嵐で離ればなれになりました。今夜はシェイクスピアの喜劇『十二夜』です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "妹は、男のふりをして公爵に仕え、恋の使者になります。すると、恋の矢印がもつれ始めます。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "公爵は伯爵令嬢に恋をし、令嬢は使者に恋をし、使者は公爵に恋をする。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "そこへ、死んだはずの兄が、同じ顔で現れたら……。どうぞお楽しみください。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "wreck",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "wreck"
+  },
+  {
+   "op": "nar",
+   "text": "イリリアの浜。難破船の残骸が打ち上げられている。ずぶ濡れの娘が、波打ち際に立っている。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "船が砕けて、兄さんと手が離れた。兄さんが生きている証はない。でも、死んだと決める証もない。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "女ひとりで、知らない国では働けない。……兄さんの服に似た男物を着て、名前も変えよう。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "シザーリオ。この名なら、知らない国でも働けます。今は、生きる足場が必要。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "show",
+   "actor": "rei_zip",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_zip",
+   "text": "妹の声が、波に残っている気がする。私は、探すために生きよう。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "あんたを海から引き上げたのは俺だ。ひとりで歩くな。この国には、俺の敵が多いが、あんたを守る。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_zip",
+   "text": "ありがとう、アントーニオ。妹と同じ顔をしているから、誰かが妹を見たら教えてくれるはずだ。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_zip"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "bg",
+   "src": "court",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "court"
+  },
+  {
+   "op": "nar",
+   "text": "公爵オーシーノの館。楽士たちが、甘い曲を奏でている。"
+  },
+  {
+   "op": "show",
+   "actor": "hayate",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "音楽よ、恋の糧なら、もっと奏でよ。食べすぎて、恋が胸焼けするまで。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "シザーリオ、若いのに言葉がよい。私の恋心を、オリヴィアへ届けてくれ。"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "彼女へ、私の心は海より深いと伝えてほしい。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "深さだけでなく、彼女が何を望むかも聞いて参ります。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "……ああ、困った。私は、この方を好きになってしまった。自分の恋敵への恋文を運ぶ役だなんて。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "hayate"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "bg",
+   "src": "olivia",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "olivia"
+  },
+  {
+   "op": "nar",
+   "text": "オリヴィア邸の庭。黒い喪服のヴェールをかぶった令嬢が、使者を迎える。"
+  },
+  {
+   "op": "show",
+   "actor": "akane",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "公爵の使いなら、もう聞き飽きました。兄を亡くして、七年は誰とも会わないと決めているの。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "用意された口説き文句なら帰って、とおっしゃるのですね。では、私の言葉で。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "私があの方なら、お屋敷の門の前に柳の小屋を建てて、夜通しあなたの名を呼びます。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "……あなた自身の言葉は、ずいぶん熱いのね。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "公爵には、お断りしますと伝えて。……それから、また来て。返事を聞きに。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "困った。使者のほうに、恋をしてしまったみたい。指輪を持たせて、追いかけさせましょう。",
+   "eyes": "joy"
+  },
+  {
+   "op": "hide",
+   "actor": "akane"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "指輪？　私の物ではない。……まさか、彼女が、シザーリオを愛したの？"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "かわいそうなお嬢さま。夢に恋をするようなもの。私は男ではないのに。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "公爵さまは彼女を愛し、彼女は私を愛し、私は公爵さまを愛す。この結び目は、時間にほどいてもらうしかない。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "show",
+   "actor": "tanurio",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "執事のマルヴォーリオさまが、最近、威張りすぎでね。ちょっと懲らしめてやろうって相談で。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "奥方の筆跡をまねた恋文を落としておく。黄色い靴下をはいて、にっこり笑えば、奥方の心を射止める、と書いて。"
+  },
+  {
+   "op": "nar",
+   "text": "フェステは手紙を小道に落とし、植え込みの陰に隠れた。マルヴォーリオが通りかかり、手紙を拾った。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_craftsman",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "……この手紙は、奥方の筆跡だ。黄色い靴下、十字の靴下留め、そして笑顔。私の威厳にふさわしい暗号だ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "奥方は、私を選んだのだな。",
+   "eyes": "joy"
+  },
+  {
+   "op": "hide",
+   "actor": "tanurio"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_craftsman"
+  },
+  {
+   "op": "show",
+   "actor": "akane",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "extra_craftsman",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "奥方、ご覧ください。黄色い靴下に、十字の靴下留めでございます。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "なぜ、その格好で笑っているの。今は、喪に服しているのよ。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "秘密の指示どおりです。奥方、私たちの未来は分かっています。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "……執事がおかしくなった。暗い部屋で休ませて。"
+  },
+  {
+   "op": "hide",
+   "actor": "akane"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_craftsman"
+  },
+  {
+   "op": "bg",
+   "src": "court",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "court"
+  },
+  {
+   "op": "show",
+   "actor": "hayate",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "ある娘は、言えない恋を胸に、笑顔で人の恋を運んでいます。"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "その娘はなぜ黙る。愛は、告げなければ届かない。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "告げてはいけない恋もあるのです。墓の上の石像のように、じっと座って、悲しみに微笑むしかない恋も。"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "お前は、まるでその娘を知っているようだ。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "……父の家の娘のことを、少しだけ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "hayate"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "bg",
+   "src": "street",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "street"
+  },
+  {
+   "op": "nar",
+   "text": "街路。セバスチャンが歩いている。そこへ、オリヴィアが駆け寄ってきた。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_zip",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "rei_zip",
+   "text": "妹を失ったと思えば、どの通りも空っぽに見える。"
+  },
+  {
+   "op": "show",
+   "actor": "akane",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "シザーリオ！　もう逃げないで。あなたの返事を、今ここで聞かせて。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "rei_zip",
+   "text": "会ったばかりですが、あなたは私を誰かと取り違えているのでは。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "取り違えてなどいない。さあ、教会へ。牧師さまが待っているわ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_zip",
+   "text": "私には、見知らぬ人が親切すぎる。……でも、この人の手を、離す気にはなれない。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_zip"
+  },
+  {
+   "op": "hide",
+   "actor": "akane"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "セバスチャン、私を知らないのか。財布も心も、君へ預けた。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "私はシザーリオです。……でも、今、兄の名を呼びましたね。兄を知るあなたから、離れません。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "私がしていない約束が、次々に、私を追いかけてくる。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "bg",
+   "src": "reunion",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "reunion"
+  },
+  {
+   "op": "nar",
+   "text": "明るい広間。公爵、オリヴィア、そして人々が集まっている。"
+  },
+  {
+   "op": "show",
+   "actor": "hayate",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "akane",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "rei_casual",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "夫よ、どうして黙っているの。今朝、教会で誓ったでしょう。"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "夫？　シザーリオ、私の使者として通いながら、自分の恋を得たのか。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "違います。結婚の誓いなど、していません。"
+  },
+  {
+   "op": "nar",
+   "text": "そこへ、扉が開いた。シザーリオと同じ顔の若者が入ってきた。人々は息をのんだ。"
+  },
+  {
+   "op": "hide",
+   "actor": "akane"
+  },
+  {
+   "op": "show",
+   "actor": "rei_zip",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "rei_zip",
+   "text": "オリヴィア、先ほどは……。おや。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "……その顔。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "rei_zip",
+   "text": "私に、弟はいない。でも、妹がいた。嵐の海で、行方が分からなくなった。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "ヴァイオラは、すぐに兄と認めて駆け寄る",
+     "jump": "m_run"
+    },
+    {
+     "text": "ヴァイオラは、しるしを確かめてから名乗る",
+     "jump": "m_test"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "m_run"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "兄さん！　生きてた！",
+   "eyes": "crying"
+  },
+  {
+   "op": "say",
+   "actor": "rei_zip",
+   "text": "ヴァイオラ！　その声を、何度、波の音の中に探したか。",
+   "eyes": "joy"
+  },
+  {
+   "op": "jump",
+   "to": "m_end"
+  },
+  {
+   "op": "label",
+   "id": "m_test"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "兄さんなら、幼い日に額を切った傷があるはず。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_zip",
+   "text": "そして妹なら、父の指輪を首に下げている。……ヴァイオラ！"
+  },
+  {
+   "op": "label",
+   "id": "m_end"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "男だと思っていたシザーリオは……娘だったのか。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_casual",
+   "text": "私はヴァイオラです。使者ではなく、私自身としてあなたを愛していました。"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "千回も、私を愛せないと言ったな。その千回の嘘を、今、本当の言葉に変えてくれ。",
+   "eyes": "joy"
+  },
+  {
+   "op": "hide",
+   "actor": "hayate"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_casual"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_zip"
+  },
+  {
+   "op": "show",
+   "actor": "akane",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "rei_zip",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "夫を間違えたのではなくて、同じ顔のもう一人と、ちゃんと出会っていたのね。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_zip",
+   "text": "海に感謝しよう。嵐が奪ったものを、二倍にして返してくれた。",
+   "eyes": "joy"
+  },
+  {
+   "op": "hide",
+   "actor": "akane"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_zip"
+  },
+  {
+   "op": "show",
+   "actor": "extra_craftsman",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "私だけ笑いものだ！　皆まとめて、いつか仕返ししてやる！",
+   "eyes": "anger"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_craftsman"
+  },
+  {
+   "op": "show",
+   "actor": "tanurio",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "tanurio",
+   "text": "風と雨の降る夜もある。でも、芝居はいつも、ここで終わる。毎日、皆さまのお気に召しますように。",
+   "eyes": "fun"
+  },
+  {
+   "op": "hide",
+   "actor": "tanurio"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "『十二夜』、これにて幕です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "名前を隠した妹と、同じ顔の兄。取り違えは、最後に、ふた組の恋人を作りました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "本当の名前を名乗った瞬間に、絡まった恋の糸は、するりとほどけたのです。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "言えずにいる気持ちがあるなら、いつか、自分の名前で伝えてみてください。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

@@ -1,0 +1,1073 @@
+{
+ "meta": {
+  "id": "oz",
+  "title": "オズの魔法使い ―黄色い道の仲間―",
+  "original": "L. Frank Baum, The Wonderful Wizard of Oz（原著・著作権消滅）",
+  "adaptation": "moderate",
+  "format": "v3",
+  "minutes": 24,
+  "synopsis": "竜巻でオズの国に飛ばされたドロシーは、脳がほしいかかし、心がほしいブリキの木こり、勇気がほしいライオンと、黄色いレンガの道を歩く。たどり着いた魔法使いの正体は。観客は、帰る道をどう探すかを選ぶ。",
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "ドロシー",
+   "actor": "yui",
+   "costume": "default"
+  },
+  {
+   "role": "かかし",
+   "actor": "extra_craftsman",
+   "costume": "default"
+  },
+  {
+   "role": "ブリキの木こり",
+   "actor": "extra_porter",
+   "costume": "default"
+  },
+  {
+   "role": "臆病なライオン",
+   "actor": "kotetsu",
+   "costume": "default"
+  },
+  {
+   "role": "オズ",
+   "actor": "extra_wizard",
+   "costume": "default"
+  },
+  {
+   "role": "西の魔女",
+   "actor": "akane",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "cyclone": "bg/cyclone-2048x1152.webp",
+  "yellowroad": "bg/yellowroad-2048x1152.webp",
+  "forest": "bg/forest-2048x1152.webp",
+  "witchcastle": "bg/witchcastle-2048x1152.webp",
+  "emerald": "bg/emerald-2048x1152.webp",
+  "homeward": "bg/homeward-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "灰色の大草原カンザスに、ドロシーという女の子と、子犬のトトが住んでいました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "ある日、大きな竜巻が、家ごとドロシーを空へ持ち上げてしまいます。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "ライマン・フランク・ボームの『オズの魔法使い』。黄色いレンガの道を、四人の仲間が歩きます。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "脳がほしいかかし、心がほしいブリキの木こり、勇気がほしいライオン。そして、家に帰りたいドロシー。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "欲しかったものは、本当はどこにあったのか。最後まで一緒に歩いてください。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "cyclone",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "cyclone"
+  },
+  {
+   "op": "nar",
+   "text": "カンザスの大草原。木も花もない、灰色の平原に、小さな一部屋の家が建っている。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "エムおばさんも、ヘンリーおじさんも、笑わなくなった。この草原みたいに、灰色の顔。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "でも、トトは笑ってる。黒い目をきらきらさせて。トトがいれば、私も灰色にならない。",
+   "eyes": "joy"
+  },
+  {
+   "op": "nar",
+   "text": "北の空が黒く渦巻き、竜巻が近づいてきた。おばさんは地下室へ逃げ込み、ドロシーはトトを追いかけて遅れた。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "家が、浮いた！　くるくる回りながら、空へ上がっていく！",
+   "eyes": "surprise",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "家ごと空へ上がるなんて、夢でも戸締まりが必要ね。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "トト、しっかり、つかまって。……ベッドの、脚に。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "揺れが、だんだん、ゆりかごみたいに優しくなってきた。……眠く、なってきた。",
+   "eyes": "closed"
+  },
+  {
+   "op": "nar",
+   "text": "どすん、と大きな音がして、家は止まった。窓の外は、色とりどりの花と、青い空だった。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "ここは、どこ？　カンザスでは、ないみたい。"
+  },
+  {
+   "op": "nar",
+   "text": "家の下から、銀の靴を履いた二本の足が突き出していた。家が、東の悪い魔女の上に落ちたのだった。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "魔女を、押しつぶしてしまった……わざとじゃないのに。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "nar",
+   "text": "北の良い魔女が現れ、ドロシーに魔女の銀の靴を履かせ、額に守りの口づけをした。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "家へ帰るには、どうしたらいいの。"
+  },
+  {
+   "op": "nar",
+   "text": "エメラルドの都の、偉大なオズに頼みなさい。黄色いレンガの道を、まっすぐ行けばいい。北の魔女はそう教えた。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "bg",
+   "src": "yellowroad",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "yellowroad"
+  },
+  {
+   "op": "nar",
+   "text": "黄色いレンガの道。両側にトウモロコシ畑が広がり、棒の上に、かかしが一体、くくりつけられている。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "extra_craftsman",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "やあ、おはよう。……ああ、驚かないで。わらの詰まった頭でも、口はきけるんだ。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "かかしが、しゃべった。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "ぼくの頭には、脳がない。わらしか入っていないから、カラスにも笑われる。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "脳があれば、考えられるのに。……君、どこへ行くの。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "エメラルドの都。偉大なオズに、カンザスへ帰る方法を聞きに。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "ぼくも行っていいかい。オズなら、脳をくれるかもしれない。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "脳がないから考えられない、と誰が決めたの。今だって、ちゃんと考えて、私に話しかけたじゃない。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "それは……偶然さ。"
+  },
+  {
+   "op": "nar",
+   "text": "森の中で、錆びついて動けなくなったブリキの木こりが見つかった。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_porter",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "……油を……油差しを……。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "油差し、これね。肘と、膝と、首と。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "ありがとう。一年も、斧を振り上げたまま、動けなかった。雨に降られて、錆びてしまって。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "私には、心がない。昔、恋をしていた娘がいたのに、心を失って、愛せなくなった。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "オズに会えば、心をもらえるだろうか。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "一緒に行きましょう。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "心がない私も、友を傷つけるのが怖い。……それは、心がない者の恐れなのだろうか。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_craftsman"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_porter"
+  },
+  {
+   "op": "bg",
+   "src": "forest",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "forest"
+  },
+  {
+   "op": "nar",
+   "text": "暗い森。木々の陰から、大きな吠え声が響いた。たてがみを揺らして、ライオンが飛び出してきた。"
+  },
+  {
+   "op": "show",
+   "actor": "kotetsu",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "kotetsu",
+   "text": "ガオー！",
+   "eyes": "anger",
+   "mouth": "open"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "nar",
+   "text": "ライオンは、トトに噛みつこうとした。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "やめなさい！　小さな犬をいじめるなんて！",
+   "eyes": "anger"
+  },
+  {
+   "op": "nar",
+   "text": "ドロシーがライオンの鼻を叩くと、ライオンは、しっぽを巻いて泣き出した。"
+  },
+  {
+   "op": "say",
+   "actor": "kotetsu",
+   "text": "痛い……。鼻を叩かなくても、いいじゃないか。",
+   "eyes": "crying"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "あなた、百獣の王でしょう。こんなに大きいのに、臆病なのね。"
+  },
+  {
+   "op": "say",
+   "actor": "kotetsu",
+   "text": "そうなんだ。吠えれば皆逃げるから、本当は怖いことが、ばれずにすんでいた。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "kotetsu",
+   "text": "怖いものに会うと、心臓がどきどきして、逃げ出したくなる。勇気がないんだ。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "オズに、勇気をもらいに行きましょう。私たち、皆、オズに会いに行くところなの。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_craftsman",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "深い谷がある。橋はない。……木を倒して、橋にすればいい。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "木こりさんなら倒せるわ。呼んできて！"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_craftsman"
+  },
+  {
+   "op": "show",
+   "actor": "extra_porter",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "どの木だ。……あれだな。向こう岸まで、届くはずだ。"
+  },
+  {
+   "op": "nar",
+   "text": "斧の音が、森に響いた。大きな木が、ゆっくりと、谷のほうへ傾いていく。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "……届かない。半ばまでだ。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "あと少しだったのに……。"
+  },
+  {
+   "op": "say",
+   "actor": "kotetsu",
+   "text": "ぼくが、皆を背中に乗せて、跳び越えよう。……怖いけど。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "君の背に、三人も。……落ちたら、どうする。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "ほんとに、跳べる？"
+  },
+  {
+   "op": "say",
+   "actor": "kotetsu",
+   "text": "……跳んで、みる。"
+  },
+  {
+   "op": "nar",
+   "text": "ライオンは、ドロシーを背に乗せて、谷の上を、大きく跳んだ。"
+  },
+  {
+   "op": "say",
+   "actor": "kotetsu",
+   "text": "……着いた。まだ、震えてる。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "ほら、かかしさんは考えた。木こりさんは、ライオンさんのことを心配してる。ライオンさんは、怖くても跳んだ。",
+   "eyes": "joy"
+  },
+  {
+   "op": "hide",
+   "actor": "kotetsu"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_porter"
+  },
+  {
+   "op": "bg",
+   "src": "emerald",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "emerald"
+  },
+  {
+   "op": "nar",
+   "text": "エメラルドの都。何もかもが緑に光っている。玉座の間の天井近くに、巨大な頭が浮かんでいる。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_wizard",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "わしはオズ、偉大にして恐るべき者。お前たちは、何を求める。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "カンザスへ帰りたいのです。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_craftsman",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "脳がほしいのです。"
+  },
+  {
+   "op": "nar",
+   "text": "木こりは心を、ライオンは勇気を求めた。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "願いは叶えよう。ただし、西の悪い魔女を倒してからだ。その証に、魔女の箒を持ってこい。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "魔女を倒すなんて。私は、誰かを傷つけたことなんて……。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "叶えたいなら、行け。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "魔女を倒すなんて、ぼくの頭じゃ、作戦も思いつかない。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "さっきも、谷の橋を思いついたじゃない。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "あれは……木が、そこにあったから。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "木がそこにあるって気づいたのが、考えたってことよ。",
+   "eyes": "joy"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_wizard"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_craftsman"
+  },
+  {
+   "op": "bg",
+   "src": "witchcastle",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "witchcastle"
+  },
+  {
+   "op": "nar",
+   "text": "西の魔女の城。黒い空に、翼の生えた猿たちが飛んでいる。"
+  },
+  {
+   "op": "show",
+   "actor": "akane",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "東の魔女の銀の靴を、小娘が履いているだと。その靴を、わたしによこしなさい。",
+   "eyes": "anger"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "これは、北の魔女さまにいただいたもの。あなたには渡さない。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "なら、仲間をばらばらにしてやる。かかしのわらは抜き、木こりは崖から落とし、ライオンは檻の中だ。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "ひどい……。",
+   "eyes": "crying"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "お前は、台所で床を磨いていなさい。靴を脱ぐまで、毎日だ。"
+  },
+  {
+   "op": "nar",
+   "text": "魔女は、見えない鉄の棒で、ドロシーをつまずかせ、銀の靴の片方を奪い取った。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "返して！　それは私の靴よ！",
+   "eyes": "anger",
+   "mouth": "open"
+  },
+  {
+   "op": "nar",
+   "text": "ドロシーは、怒りにまかせて、手元のバケツの水を、魔女に浴びせかけた。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "ああっ、水が！　溶ける……溶けていく……！",
+   "eyes": "surprise",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "なんてことを……水が、わたしの弱点だと、知っていたのかい……。",
+   "eyes": "crying"
+  },
+  {
+   "op": "nar",
+   "text": "魔女の体は、みるみる小さく、茶色い水たまりになって、床に広がっていった。"
+  },
+  {
+   "op": "hide",
+   "actor": "akane"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "知らなかった……。ただ、靴を返してほしかっただけなのに。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "二人も魔女を倒してしまった。どちらも、わざとじゃないのに。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "nar",
+   "text": "水たまりのそばに、銀の靴の片方が、残っていた。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……私の靴。返してもらえた。"
+  },
+  {
+   "op": "nar",
+   "text": "城のあちこちで、重い扉の開く音がした。笑い声が、少しずつ、近づいてくる。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "でも、捕まっていた人たちが、笑ってる。……それなら、少しだけ、よかったのかもしれない。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "extra_craftsman",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "extra_porter",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "誰もばらばらにならなかったよ。ドロシーの機転のおかげだ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "かかしくん、君が、檻の鍵のありかを、教えてくれた。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_porter"
+  },
+  {
+   "op": "show",
+   "actor": "kotetsu",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "kotetsu",
+   "text": "ぼくは、怖くて震えながら、檻の扉を体当たりで壊した。……どうしてそんなことが、できたんだろう。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "皆、もう持ってるのよ。欲しいって言ってたものを。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "そうかな。でも、オズに言われないと、信じられない気がする。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "show",
+   "actor": "extra_porter",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "私もだ。誰かに、これが心だと言ってもらいたい。"
+  },
+  {
+   "op": "say",
+   "actor": "kotetsu",
+   "text": "ぼくも。……変だね。自分のことなのに、自分では分からない。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_craftsman"
+  },
+  {
+   "op": "hide",
+   "actor": "kotetsu"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_porter"
+  },
+  {
+   "op": "bg",
+   "src": "emerald",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "emerald"
+  },
+  {
+   "op": "show",
+   "actor": "extra_wizard",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "nar",
+   "text": "一行が箒を差し出すと、オズは、なかなか約束を果たそうとしなかった。トトが、部屋の隅の衝立を倒した。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "あっ……。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "nar",
+   "text": "衝立の陰にいたのは、小柄な、禿げ頭の老人だった。大きな頭は、紙と布で作った人形だった。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "すまない。わしは、偉大な魔法使いではない。ネブラスカ生まれの、気球乗りの奇術師だ。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "ひどい！　私たちを、魔女の城へ行かせたのに！",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "そのとおりだ。だが、お前たちの願いを叶える方法は、知っている。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_craftsman",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "かかし、お前の頭に、ふすまと針を詰めてやろう。とがった考えが、出るようにな。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "頭が、ちくちくする！　これが、脳か！",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "木こりには、絹の心臓を。ライオンには、勇気の薬を。控えの間で、渡しておこう。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "……本当は、どれも、もう持っていたものだ。わしは、それに名前をつけただけだ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "私は？　カンザスへ帰る方法は。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "気球で一緒に帰ろう。……だが、出発の瞬間、トトが逃げ出し、ドロシーが追いかけ、気球だけが空へ。"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "ドロシーは、南の良い魔女を訪ねることにする",
+     "jump": "m_south"
+    },
+    {
+     "text": "ドロシーは、仲間たちに相談する",
+     "jump": "m_friends"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "m_south"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "南の良い魔女さまなら、帰り方を知っているかもしれない。"
+  },
+  {
+   "op": "jump",
+   "to": "m_home"
+  },
+  {
+   "op": "label",
+   "id": "m_friends"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "考えた。南の魔女のグリンダなら、知っているはずだ。……ぼくの脳が、そう言ってる。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "頼もしいかかしさん。",
+   "eyes": "joy"
+  },
+  {
+   "op": "label",
+   "id": "m_home"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_wizard"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_craftsman"
+  },
+  {
+   "op": "bg",
+   "src": "homeward",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "homeward"
+  },
+  {
+   "op": "nar",
+   "text": "南の国。良い魔女グリンダは、ドロシーの銀の靴を指さした。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "extra_craftsman",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "extra_porter",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "この靴に、帰る力が？　最初から、ずっと履いていたのに。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "はじめに知っていたら、ぼくは脳を手に入れられなかった。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "私は、心を。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_craftsman"
+  },
+  {
+   "op": "show",
+   "actor": "kotetsu",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "kotetsu",
+   "text": "ぼくは、勇気を。……旅をしたから、手に入ったんだ。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "皆と別れるのは、つらい。でも、エムおばさんが、心配してる。",
+   "eyes": "crying"
+  },
+  {
+   "op": "say",
+   "actor": "extra_porter",
+   "text": "泣くと、錆びてしまう。……でも、この涙が、心がある証拠なら、錆びてもいい。",
+   "eyes": "crying"
+  },
+  {
+   "op": "nar",
+   "text": "ドロシーは、靴のかかとを三度打ち鳴らした。家へ帰りたい、と唱えながら。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_porter"
+  },
+  {
+   "op": "hide",
+   "actor": "kotetsu"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……カンザスの草原。灰色の空。でも、エムおばさんが、家の前で手を振ってる。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "ただいま、エムおばさん！　遠くまで、旅をしてきたの。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "かかしさんは、エメラルドの都の王さまに。木こりさんは、西の国の人たちのリーダーに。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "ライオンさんは、森の動物たちの王さまに。皆、自分の場所を見つけた。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "お家ほど、いい所はないわ。……灰色でも。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "『オズの魔法使い』、これにて幕です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "脳も、心も、勇気も、帰る力も。皆、旅を始める前から、ちゃんと持っていました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "ただ、それに気づくためには、黄色いレンガの道を、仲間と歩く必要があったのです。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "欲しいものがあるとき、もしかしたら、もう、自分の足元にあるかもしれません。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

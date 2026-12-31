@@ -1,0 +1,950 @@
+{
+ "meta": {
+  "id": "rue_morgue",
+  "title": "モルグ街の殺人 ―聞き取れない声―",
+  "original": "Edgar Allan Poe, The Murders in the Rue Morgue（原著・著作権消滅）",
+  "adaptation": "faithful",
+  "format": "v3",
+  "minutes": 26,
+  "synopsis": "パリのモルグ街、鍵のかかった四階の部屋で母娘が殺された。証人たちは、聞こえた声をそれぞれ違う国の言葉だと言う。デュパンは、その食い違いから人ではない犯人を割り出す。観客は、船乗りの扱いを選ぶ。",
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "デュパン",
+   "actor": "yoru",
+   "costume": "default"
+  },
+  {
+   "role": "語り手",
+   "actor": "rei",
+   "costume": "default"
+  },
+  {
+   "role": "船乗り",
+   "actor": "extra_villager",
+   "costume": "default"
+  },
+  {
+   "role": "オランウータン",
+   "actor": "sasuke",
+   "costume": "default"
+  },
+  {
+   "role": "隣人の銀細工師",
+   "actor": "extra_craftsman",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "parisroom": "bg/parisroom-2048x1152.webp",
+  "crime_room": "bg/crime_room-2048x1152.webp",
+  "testimony": "bg/testimony-2048x1152.webp",
+  "clues": "bg/clues-2048x1152.webp",
+  "sailor": "bg/sailor-2048x1152.webp",
+  "solution": "bg/solution-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "一八四一年、エドガー・アラン・ポーは、世界で初めての推理小説と呼ばれる短編を書きました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "『モルグ街の殺人』。名探偵オーギュスト・デュパンと、彼と暮らす名もない語り手の物語です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "鍵のかかった四階の部屋。誰の言葉とも聞き分けられない、甲高い声。そして、ありえない力。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "残酷な場面は、言葉で触れるだけにします。どうぞ、証言の食い違いに、耳を澄ませてください。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "parisroom",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "parisroom"
+  },
+  {
+   "op": "nar",
+   "text": "パリ、フォーブール・サン・ジェルマンの古びた屋敷。昼は鎧戸を閉め、ろうそくを灯して、夜を作っている。"
+  },
+  {
+   "op": "show",
+   "actor": "rei",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "rei",
+   "text": "私とデュパンは、この崩れかけた屋敷を借りて、世間から隠れるように暮らしている。昼は本を読み、夜は街を歩く。"
+  },
+  {
+   "op": "say",
+   "actor": "rei",
+   "text": "デュパンは、名家の出だが、財産をほとんど失った。残ったわずかな収入を、すべて本につぎ込んでいる。"
+  },
+  {
+   "op": "say",
+   "actor": "rei",
+   "text": "図書館で、同じ珍しい本を探していて、出会った。それ以来、二人で、この屋敷にいる。"
+  },
+  {
+   "op": "show",
+   "actor": "yoru",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "君は、チェスの名人が、分析家だと思っているかね。"
+  },
+  {
+   "op": "say",
+   "actor": "rei",
+   "text": "違うのか。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "チェスは、複雑なだけだ。駒の動きが多いから、注意深い者が勝つ。深く考える者ではない。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "私なら、ホイストを選ぶ。相手の顔色、カードの置き方、ため息。勝負の外にあるものを、全部読む者が勝つ。"
+  },
+  {
+   "op": "nar",
+   "text": "夜の散歩の途中、十五分ほど黙っていたデュパンが、突然、口を開いた。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "確かに、あの男は背が低すぎる。悲劇より、軽演劇のほうが向いているね。"
+  },
+  {
+   "op": "say",
+   "actor": "rei",
+   "text": "……どうして、私が、靴屋あがりの役者シャンティイのことを考えていると分かった。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "君は、果物屋にぶつかって、石畳の割れ目でつまずいた。それから、足元を見ながら歩いた。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "舗装の新しい路地で、君は「ステレオトミー」と口の中でつぶやいた。そこから原子論、エピクロス、オリオン座へ。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "昨日の新聞に、シャンティイを皮肉った、オリオン座のラテン語の詩が載っていた。君は、空を見上げて、微笑んだ。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "rei",
+   "text": "……背筋が寒くなる。私の頭の中を、そのまま歩いてきたようだ。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "果物屋の籠が、君を押した。そこから、十五分の旅が始まった。籠が、すべての出発点さ。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "歩いたのは、君の足だ。私は、それを後ろからついていっただけさ。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei"
+  },
+  {
+   "op": "hide",
+   "actor": "yoru"
+  },
+  {
+   "op": "bg",
+   "src": "crime_room",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "crime_room"
+  },
+  {
+   "op": "nar",
+   "text": "モルグ街。古い家の四階。夜が明けたばかりの階段の踊り場に、まだ人だかりが残っている。"
+  },
+  {
+   "op": "show",
+   "actor": "rei",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "extra_craftsman",
+   "pos": "right"
+  },
+  {
+   "op": "show",
+   "actor": "yoru",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "rei",
+   "text": "夕刊にあった、モルグ街の事件の家です。……あなたが、最初に駆けつけた方ですね。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "銀細工師のアルフォンスだ。夜中の三時、恐ろしい悲鳴で飛び起きた。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "近所の者と扉を打ち破ろうとしたが、内側から鍵がかかっていた。窓も、閉まっていた。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "階段を上がる途中で、何か聞こえましたか。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "上で、二人が言い争う声がした。一つは、低い声のフランス人だ。「なんてことだ」と言っていた。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "もう一つは。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "甲高い、早口の声だ。……イタリア語だったと思う。わしはイタリア語は分からんが、調子がそうだった。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "rei",
+   "text": "夕刊では、オランダ人の証人は、フランス語だったと言っています。スペイン人は、英語だったと。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "皆、ばらばらなのか。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "そして、誰も、一語も聞き取れていない。……面白い。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "面白いだと？　部屋の中は、ひどいありさまだった。床に、金貨の袋が二つ、手つかずで転がっていた。"
+  },
+  {
+   "op": "say",
+   "actor": "rei",
+   "text": "盗みが目的なら、金貨を置いていくはずがない。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "暖炉の前には、夫人の白髪の束が落ちていた。娘さんは、煙突の中に。……何人がかりで、やっと見つけた。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "警察は、前の日に金貨を届けた銀行員、ル・ボンを捕まえたそうですね。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "ル・ボンは、そんなことのできる男じゃない。痩せて、腕も細い。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "ありがとう、アルフォンスさん。あなたの証言が、いちばん役に立つ。……迷っておられる点がね。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_craftsman"
+  },
+  {
+   "op": "hide",
+   "actor": "rei"
+  },
+  {
+   "op": "hide",
+   "actor": "yoru"
+  },
+  {
+   "op": "bg",
+   "src": "testimony",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "testimony"
+  },
+  {
+   "op": "nar",
+   "text": "デュパンの書斎。新聞の束が、床に散らばっている。デュパンは、証言の記事だけを切り抜いて、机に並べている。"
+  },
+  {
+   "op": "show",
+   "actor": "yoru",
+   "pos": "right"
+  },
+  {
+   "op": "show",
+   "actor": "rei",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "警察は、熱心に動く。だが、方法がない。目の前に物を近づけすぎて、全体が見えなくなっている。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "真実は、いつも井戸の底にあるとは限らない。たいていは、山の頂、誰もが見上げる場所に転がっている。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "星は、横目で見たほうがよく見える。まっすぐ見つめると、光がぼやけるのだ。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "証言を読み比べよう。甲高い声を、イギリス人はドイツ語、イタリア人はロシア語だと言う。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "皆、自分の知らない言葉だと言っている。そして、一つの単語も、聞き取れていない。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "rei",
+   "text": "……変だ。いくら外国語でも、音のまとまりくらいは聞き取れるはずだ。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "誰にも分からない言葉。それは、言葉ではなかったのかもしれない。"
+  },
+  {
+   "op": "say",
+   "actor": "rei",
+   "text": "低いフランス語の声は、「なんてことだ」と「ちくしょう」と言った、と証人たちは一致している。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "その一致が大事だ。低い声の主は、驚いていた。……殺した者が、驚くだろうか。"
+  },
+  {
+   "op": "say",
+   "actor": "rei",
+   "text": "ル・ボンは、どうなる。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "金貨を届けただけの男が、二人の女性を、あんな力で、煙突に押し込めるとは思えない。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "警視総監に知り合いがいる。現場を見せてもらおう。ル・ボンには、昔、恩を受けたことがある。"
+  },
+  {
+   "op": "hide",
+   "actor": "yoru"
+  },
+  {
+   "op": "hide",
+   "actor": "rei"
+  },
+  {
+   "op": "bg",
+   "src": "clues",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "clues"
+  },
+  {
+   "op": "nar",
+   "text": "モルグ街の四階。時間が止まったような部屋。窓の外は、高い避雷針の柱が、壁に沿って立っている。"
+  },
+  {
+   "op": "show",
+   "actor": "yoru",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "rei",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "扉は、内側から鍵。煙突は、猫一匹がやっと。……残るは、窓だ。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "犯人は、出ていった。だから、出口はある。出口がないように見えるなら、見え方のほうが間違っているのだ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei",
+   "text": "窓は、両方とも、釘で打ちつけてあったと聞いた。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "警察は、釘を見て、それで調べるのをやめた。私は、そこで調べ始める。"
+  },
+  {
+   "op": "nar",
+   "text": "デュパンは、部屋の床、壁、天井まで、一時間かけて見て回った。憲兵が、あきれた顔で見ていた。"
+  },
+  {
+   "op": "nar",
+   "text": "デュパンが、奥の窓の釘をつまむと、釘は、途中で、ぽろりと折れていた。頭だけが、穴に乗っていた。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "隠れたばね仕掛けで、窓は内側から自然に閉まる。釘は、古くから折れていたのだ。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "rei",
+   "text": "もう一つの窓の釘は、しっかり打たれていた。だから警察は、こちらも同じだと思い込んだ。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "二つが同じに見えるとき、違う一点を探す。それだけのことさ。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "窓の外の避雷針から、鎧戸まで、一メートル半。人間なら、跳べない。……並外れた敏捷さがあれば、話は別だ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei",
+   "text": "敏捷さ、怪力、理由のない残酷さ、聞き取れない声……。"
+  },
+  {
+   "op": "nar",
+   "text": "デュパンは、夫人の固く握りしめた指の間から抜き取られた、毛の束を見せた。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "これは、人間の髪ではない。……それと、避雷針の根元で、これを拾った。"
+  },
+  {
+   "op": "say",
+   "actor": "rei",
+   "text": "憲兵たちは、避雷針は誰にも登れない、と言っていた。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "誰にも、の中に、人間しか入れていないのだ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei",
+   "text": "汚れた小さなリボン。……船乗りが、髪を結ぶのに使う結び方だ。マルタ島の船乗りがよくやる。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "キュヴィエの動物図鑑を開いてごらん。ボルネオの、黄褐色の大きなオランウータンの頁を。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "rei",
+   "text": "指の幅も、力も、毛の色も……。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "夫人の喉に残った指の跡は、人間の手では、とても届かない幅だった。"
+  },
+  {
+   "op": "say",
+   "actor": "rei",
+   "text": "では、リボンの主は。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "その獣の持ち主だ。マルタ船籍の船乗り。……新聞に、広告を出そう。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "yoru"
+  },
+  {
+   "op": "hide",
+   "actor": "rei"
+  },
+  {
+   "op": "bg",
+   "src": "sailor",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "sailor"
+  },
+  {
+   "op": "nar",
+   "text": "デュパンの屋敷の玄関。新聞に出した広告を見て、一人の男が訪ねてきた。日焼けした、がっしりした船乗りだ。"
+  },
+  {
+   "op": "show",
+   "actor": "yoru",
+   "pos": "right"
+  },
+  {
+   "op": "show",
+   "actor": "rei",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "広告をご覧になったのですね。ブーローニュの森で、黄褐色の大きなオランウータンを捕まえた、持ち主は申し出よ、と。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_villager",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "ええ、まあ、はい。わしのです。いくらで返してもらえますかな。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "何しろ、ずいぶん元手がかかってましてね。餌代だって、ばかにならない。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "植物園に売れば、いい値がつくと聞きまして。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "お礼は、金貨ではありません。モルグ街の事件について、知っていることを、全部話していただきたい。"
+  },
+  {
+   "op": "nar",
+   "text": "デュパンは、静かに扉に鍵をかけ、拳銃を机の上に置いた。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "ピ、ピストル……！　わしは、何も悪いことは……！",
+   "eyes": "surprise",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "怖がることはない。あなたが無実なのは知っています。だが、知っていることを話さなければ、無実の銀行員が裁かれる。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "……話します。ボルネオで、仲間と捕まえて、売るつもりで連れて帰った。下宿で、こっそり飼っていた。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "あの夜、帰ると、そいつが剃刀を持って、鏡の前で顔を剃るふりをしていた。わしの真似を、鍵穴から見ていたんだ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "鞭を見せると、剃刀を持ったまま、窓から逃げた。わしは、追いかけた。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "夜中の三時、通りには誰もいなかった。あいつは、月明かりの中、屋根から屋根へ跳んでいった。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "明かりのついた窓が一つ。モルグ街の家の、四階だった。"
+  },
+  {
+   "op": "hide",
+   "actor": "yoru"
+  },
+  {
+   "op": "hide",
+   "actor": "rei"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_villager"
+  },
+  {
+   "op": "bg",
+   "src": "solution",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "solution"
+  },
+  {
+   "op": "nar",
+   "text": "再現。夜のモルグ街。四階の窓に明かりがともっている。避雷針を、黄色い影が登っていく。"
+  },
+  {
+   "op": "show",
+   "actor": "sasuke",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "……キキッ。",
+   "eyes": "fun"
+  },
+  {
+   "op": "nar",
+   "text": "獣は、窓の明かりの中に、鏡と、櫛と、剃刀を見つけた。主人の部屋と、同じものを。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_villager",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "避雷針を登って、窓の鎧戸に飛びついた。部屋の中では、夫人と娘さんが、箱の書類を整理していた。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "ウキャ、キキキ！"
+  },
+  {
+   "op": "nar",
+   "text": "獣は、鏡の前の真似ごとのつもりで、剃刀を振り回した。悲鳴に怯え、怯えたことに逆上した。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "わしは、避雷針の途中から、それを見ていた。見ていただけだ。……何も、できなかった。",
+   "eyes": "crying"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "わしが、「なんてことだ」と叫んだ。それが、あの低いフランス語の声だ。"
+  },
+  {
+   "op": "say",
+   "actor": "sasuke",
+   "text": "……キュウ。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "nar",
+   "text": "獣は、主人の声を聞き、叱られると思って、部屋の跡を隠そうとした。"
+  },
+  {
+   "op": "nar",
+   "text": "そして、来た道を、窓から逃げた。窓は、ばね仕掛けで、ひとりでに閉じた。"
+  },
+  {
+   "op": "hide",
+   "actor": "sasuke"
+  },
+  {
+   "op": "show",
+   "actor": "yoru",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "甲高い声は、あいつの、怯えた叫び声だった。どの国の人にも、聞き分けられるはずがない。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "怖くて、避雷針を滑り降りて、逃げ帰った。あいつのことは、もう知らないと思うことにした。",
+   "eyes": "crying"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "知らないと思っても、新聞は毎日、ル・ボンの名前を書いていた。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "……毎晩、眠れなかった。"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "デュパンは、船乗りに自首を勧める",
+     "jump": "m_confess"
+    },
+    {
+     "text": "デュパンは、船乗りの証言を自分の口から警察へ伝える",
+     "jump": "m_report"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "m_confess"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "警視総監の前で、今の話を、そのまましてください。あなたは、罪を犯したのではない。手放したのです。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "……行きます。銀行員さんを、牢屋から出してやらなきゃ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "jump",
+   "to": "m_end"
+  },
+  {
+   "op": "label",
+   "id": "m_report"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "私が伝えましょう。あなたは、獣を探して、植物園に売ってください。それが、償いの一つになる。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "あいつは、植物園で、檻の中で暮らすのか。……故郷の森の匂いは、もうしないだろうな。",
+   "eyes": "closed"
+  },
+  {
+   "op": "label",
+   "id": "m_end"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_villager"
+  },
+  {
+   "op": "hide",
+   "actor": "yoru"
+  },
+  {
+   "op": "show",
+   "actor": "yoru",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "rei",
+   "pos": "left"
+  },
+  {
+   "op": "nar",
+   "text": "ル・ボンは釈放された。オランウータンは、のちに船乗りの手で捕まり、植物園に、高い値段で売られた。"
+  },
+  {
+   "op": "say",
+   "actor": "rei",
+   "text": "ル・ボンは、何度も手を握って礼を言った。デュパンは、昔の恩を返しただけだ、と目をそらした。"
+  },
+  {
+   "op": "say",
+   "actor": "rei",
+   "text": "警視総監は、悔しそうだった。人には、それぞれの仕事があるものだ、と皮肉を言っていた。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "言わせておけばいい。彼の知恵には、頭はあって、体がない。女神ラヴェルナの絵のようにね。"
+  },
+  {
+   "op": "say",
+   "actor": "rei",
+   "text": "ラヴェルナ？"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "ローマの盗人の守り神だ。絵では、頭だけ描かれて、体がない。……総監の知恵と同じさ。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "大事なのは、不可能に見えるものを、一つずつ、ありうるものに変えていくこと。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "「誰が」を考える前に、「何が」を考えることだ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei",
+   "text": "結局、犯人は、殺すつもりのない者だった。"
+  },
+  {
+   "op": "say",
+   "actor": "rei",
+   "text": "鏡の前で、主人の真似をしただけの獣。……罪を問える相手が、どこにもいない。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "責めを負うとすれば、森から獣を連れ出し、狭い部屋に閉じ込めた者だろう。"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "だからこそ、皆が見落とした。人間の悪意を探していたから、人間でない者の恐怖が、見えなかったのだ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "rei",
+   "text": "昨日、植物園へ行ってみた。……あの獣は、檻の中で、見物人が髪をなでると、同じように髪をなでていた。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "yoru",
+   "text": "今も、真似をしているのか。……あの夜、鏡の前でしていたのと、同じように。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "yoru"
+  },
+  {
+   "op": "hide",
+   "actor": "rei"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "『モルグ街の殺人』、これにて幕です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "誰の言葉にも聞こえなかった声は、そもそも言葉ではありませんでした。釘も、窓も、思い込みの中で閉じていました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "答えが見つからないとき、問いの枠そのものを、一度、外してみる。それが、デュパンの方法でした。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "名探偵は、ここで初めて生まれました。のちの多くの探偵たちが、この暗い部屋から、出発していきます。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

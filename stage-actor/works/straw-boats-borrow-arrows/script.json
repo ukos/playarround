@@ -1,0 +1,613 @@
+{
+ "meta": {
+  "id": "straw-boats-borrow-arrows",
+  "title": "三国志演義・草船借箭 ―霧中の十万本―",
+  "original": "『三国志演義』草船借箭（古典・著作権消滅）",
+  "adaptation": "free",
+  "format": "v3",
+  "minutes": 18,
+  "synopsis": "周瑜から十万本の矢を求められた孔明は三日を約束する。魯粛に二十艘の船、藁束、兵を用意させ、濃霧の夜に曹操軍へ太鼓を鳴らす。敵の矢を船体へ受け、向きを変えて満載する。",
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "諸葛亮",
+   "actor": "rei_kimono",
+   "costume": "default"
+  },
+  {
+   "role": "魯粛",
+   "actor": "yui",
+   "costume": "default"
+  },
+  {
+   "role": "周瑜",
+   "actor": "hayate",
+   "costume": "default"
+  },
+  {
+   "role": "曹操",
+   "actor": "iwao",
+   "costume": "default"
+  },
+  {
+   "role": "船頭",
+   "actor": "extra_villager",
+   "costume": "default"
+  },
+  {
+   "role": "兵士",
+   "actor": "kurogane",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "command": "bg/red-cliff-command-2048x1152.webp",
+  "dock": "bg/straw-boat-dock-2048x1152.webp",
+  "fog": "bg/yangtze-fog-2048x1152.webp",
+  "enemy": "bg/cao-camp-riverbank-2048x1152.webp",
+  "dawn": "bg/arrow-boats-dawn-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "十日で十万本の矢を作れ。そんな無理難題を、三日でやってのけた軍師がいます。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "『三国志演義』より「草船借箭」。草の船で、矢を借りる、と書きます。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "主人公は諸葛亮、字は孔明。武器は、霧と太鼓と、二十艘の小舟だけ。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "敵に矢を作らせる、とっておきの方法。どうぞ最後まで、ご覧ください。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "command",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "command"
+  },
+  {
+   "op": "nar",
+   "text": "赤壁の呉軍本陣。対岸には、曹操の大軍が船を連ねている。"
+  },
+  {
+   "op": "show",
+   "actor": "hayate",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "孔明どの。水上の戦では、何が一番の武器かな。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "弓矢でございましょう。"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "さすが。ところが、我が軍は矢が足りぬ。十日で十万本、作っていただけまいか。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "十日では、遅すぎます。曹操は、いつ攻めてくるか分かりません。"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "では、何日で。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "三日で。できなければ、軍法により、私の首を差し上げましょう。"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "……証文を書いていただこう。軍中に、戯れの言葉はないぞ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "喜んで。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "見ていろ。あの男の首は、三日後には私のものだ。職人にも材料にも、わざと手を回しておく。"
+  },
+  {
+   "op": "hide",
+   "actor": "hayate"
+  },
+  {
+   "op": "bg",
+   "src": "dock",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "dock"
+  },
+  {
+   "op": "nar",
+   "text": "夜の船着き場。魯粛が、心配そうに孔明のもとを訪ねる。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "孔明どの、なぜ三日などと。周瑜さまは、あなたを除く口実を探しておられるのですぞ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "存じております。ですから、子敬どの、あなたにお願いがある。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "小舟を二十艘。一艘に兵を三十人。船べりには青い布を張り、藁束を千束ずつ両側に並べてください。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "藁束？　矢を作るのに、竹も羽根も鉄も要らないのですか。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "要りません。それから、このことは周瑜どのには内緒に。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "……私の首も、かかってしまいそうですな。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "三日目には、あなたが一番喜んでいるはずです。",
+   "eyes": "joy"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "nar",
+   "text": "一日目、孔明は何もしなかった。二日目も、何もしなかった。"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "一本の矢も作らず、酒を飲んで寝ているだけ。あと一日しかないのに。"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "bg",
+   "src": "fog",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "fog"
+  },
+  {
+   "op": "nar",
+   "text": "三日目の夜明け前。長江一面に、手を伸ばした先も見えないほどの濃い霧が立ちこめた。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "子敬どの、一緒に矢を取りに参りましょう。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "霧で何も見えません。どこへ行くのです。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "曹操の陣へ。"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "な、何を！　二十艘で、八十万の大軍に！",
+   "eyes": "surprise",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "霧の中では、曹操は決して船を出しません。伏兵を恐れて。我々は、酒でも飲んでいればよい。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_villager",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "船を一列につなぎました。いつでも出せます。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "船首を西へ。曹操の陣に近づいたら、太鼓を打ち鳴らし、鬨の声を上げなさい。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_villager"
+  },
+  {
+   "op": "bg",
+   "src": "enemy",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "enemy"
+  },
+  {
+   "op": "nar",
+   "text": "曹操軍の水上陣地。霧の向こうから、太鼓の音と鬨の声が押し寄せてくる。"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "丞相！　霧の中から敵が攻めてきます！　太鼓の数からして、大軍かと！"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "この霧の中を攻めてくるとは、伏兵があるに違いない。迂闊に船を出すな。"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "弓だ。弓隊を全部集めて、音のするほうへ射かけよ。近づけるな！",
+   "eyes": "anger"
+  },
+  {
+   "op": "nar",
+   "text": "一万人の弓兵が、霧の中へ雨のように矢を放った。矢は、藁束に次々と突き刺さった。"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "矢が……藁に刺さって、船が片側に傾いていく。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "船の向きを変えなさい。今度は、反対側の藁で受けましょう。"
+  },
+  {
+   "op": "nar",
+   "text": "二十艘の船の両側は、またたく間に針山のように矢で埋まった。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "日が昇り、霧が晴れかけてきました。帰りましょう。皆で声をそろえて。"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "孔明は、曹操に礼を言わせて帰る",
+     "jump": "m_thanks"
+    },
+    {
+     "text": "孔明は、黙って急いで帰る",
+     "jump": "m_quiet"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "m_thanks"
+  },
+  {
+   "op": "show",
+   "actor": "extra_villager",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "丞相、矢をありがとうございました！",
+   "eyes": "joy",
+   "mouth": "open"
+  },
+  {
+   "op": "nar",
+   "text": "兵たちが声をそろえると、対岸の曹操軍から、悔しげなどよめきが上がった。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_villager"
+  },
+  {
+   "op": "jump",
+   "to": "m_back"
+  },
+  {
+   "op": "label",
+   "id": "m_quiet"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "声は要りません。霧が晴れきる前に、速く。"
+  },
+  {
+   "op": "label",
+   "id": "m_back"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "show",
+   "actor": "iwao",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "霧が晴れた……藁人形の船だと？　矢を、くれてやったというのか！",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "iwao",
+   "text": "追え……いや、もう間に合わぬ。あの男は、わしの心の動きまで読んでいた。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "iwao"
+  },
+  {
+   "op": "bg",
+   "src": "dawn",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "dawn"
+  },
+  {
+   "op": "nar",
+   "text": "夜明けの呉軍の船着き場。矢で覆われた二十艘の船が、次々と帰ってくる。"
+  },
+  {
+   "op": "show",
+   "actor": "hayate",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "rei_kimono",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "yui",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "yui",
+   "text": "数えさせました。一艘に五、六千本。全部で十万本を、軽く超えています。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "……三日目の朝に、十万本。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "霧が出ることは、三日前に天を見て分かっておりました。曹操が船を出さないことも。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "矢は作ったのではありません。曹操から借りたのです。返すのは、戦の日に。"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "私は、とうていこの男には及ばぬ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "hayate",
+   "text": "……孔明どの、首は、そのまま肩の上に置いておかれよ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_kimono",
+   "text": "ありがとうございます。この首、まだ考えることが山ほどございますので。",
+   "eyes": "joy"
+  },
+  {
+   "op": "hide",
+   "actor": "hayate"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_kimono"
+  },
+  {
+   "op": "hide",
+   "actor": "yui"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "「草船借箭」、これにて幕です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "十万本の矢を作る代わりに、敵に射させて受け取る。霧と、相手の用心深さを、そのまま味方にしました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "足りないものは、作るより、どこかから借りられないか。孔明なら、まずそう考えたでしょう。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "困ったときは、霧が晴れるまで、慌てずに一杯どうぞ。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

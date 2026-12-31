@@ -1,0 +1,608 @@
+{
+ "meta": {
+  "id": "the-mysterious-island",
+  "title": "神秘の島 ―見えない救い手―",
+  "original": "Jules Verne, L'Île mystérieuse（原典著作権消滅）",
+  "adaptation": "moderate",
+  "format": "v3",
+  "minutes": 21,
+  "synopsis": "南北戦争中、サイラス・スミスらは気球で脱出しリンカーン島へ漂着。火、道具、農業、電信を一から作るが、弾丸や道具箱など謎の助けが現れる。やがて瀕死のネモ船長とノーチラス号を発見する。",
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "サイラス・スミス",
+   "actor": "rei_trackcape",
+   "costume": "default"
+  },
+  {
+   "role": "ギデオン・スピレット",
+   "actor": "nono_whitecat",
+   "costume": "default"
+  },
+  {
+   "role": "ペンクロフ",
+   "actor": "gou",
+   "costume": "default"
+  },
+  {
+   "role": "ハーバート",
+   "actor": "shiro",
+   "costume": "default"
+  },
+  {
+   "role": "エアトン",
+   "actor": "kurogane",
+   "costume": "default"
+  },
+  {
+   "role": "ネモ船長",
+   "actor": "extra_wizard",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "storm": "bg/balloon-storm-2048x1152.webp",
+  "granite": "bg/granite-house-2048x1152.webp",
+  "island": "bg/lincoln-island-map-2048x1152.webp",
+  "nautilus": "bg/nautilus-cavern-2048x1152.webp",
+  "eruption": "bg/lincoln-island-eruption-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "地図にない島に流れ着いたら、何から始めますか。まずは火。それから水と、雨をしのぐ場所。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "ジュール・ヴェルヌの『神秘の島』。気球で逃げ出した四人が、無人島で一から暮らしを作ります。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "ところがこの島には、ときどき、誰かがこっそり助けてくれた跡が見つかるのです。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "見えない救い手は誰なのか。最後の洞窟で、明らかになります。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "storm",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "storm"
+  },
+  {
+   "op": "nar",
+   "text": "一八六五年、南北戦争のさなか。南軍の町から、四人を乗せた気球が嵐の空へ飛び立った。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_trackcape",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "gou",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "高度が落ちる！　砂袋を全部捨てろ！　次は、食料もだ！",
+   "eyes": "surprise",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "海が近づいてくる……。スミスさんは？"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "技師のスミスさんが、ゴンドラから落ちた！"
+  },
+  {
+   "op": "nar",
+   "text": "気球は、孤島の浜に打ち上げられた。技師サイラス・スミスの姿だけが、どこにもなかった。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_trackcape"
+  },
+  {
+   "op": "hide",
+   "actor": "gou"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "show",
+   "actor": "nono_whitecat",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "rei_trackcape",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "nono_whitecat",
+   "text": "スミスさん！　浜の洞穴で倒れていたぞ。犬のトップが見つけてくれた。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "……私は、どうやってここまで来た。波打ち際で気を失ったはずなのに、乾いた砂の上にいた。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_whitecat",
+   "text": "誰かに運ばれたとでも？　この島には、我々しかいないはずだ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "そう思いたいが……。ともかく、記録をつけよう。今日から、ここは我々の島だ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_whitecat"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_trackcape"
+  },
+  {
+   "op": "bg",
+   "src": "granite",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "granite"
+  },
+  {
+   "op": "nar",
+   "text": "断崖の花崗岩の洞窟。四人は、ここを家に変えようとしている。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_trackcape",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "gou",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "マッチは一本だけ。湿っていなかったのは奇跡だ。……火がついた！"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "火があれば、粘土を焼いて煉瓦と器が作れる。鉄鉱石を見つければ、鉄も作れる。"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "時計のガラスを二枚合わせて、水を入れたレンズでも火がつくって、先生が教えてくれました。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "そのとおりだ、ハーバート。知恵は、道具が尽きたときの道具になる。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "ここを「花崗岩の家」と呼ぼう。島の名前は、我らの大統領にちなんで、リンカーン島だ。"
+  },
+  {
+   "op": "nar",
+   "text": "一行は、製鉄、ガラス作り、麦の栽培と、少しずつ暮らしを広げていった。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_trackcape"
+  },
+  {
+   "op": "hide",
+   "actor": "gou"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "bg",
+   "src": "island",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "island"
+  },
+  {
+   "op": "nar",
+   "text": "島の俯瞰。山、湖、森、海岸。ペンクロフが、豚の丸焼きを前に首をひねっている。"
+  },
+  {
+   "op": "show",
+   "actor": "gou",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "nono_whitecat",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "撃ったはずのない豚から、弾が出てきた。小さな鉛の玉だ。この島に銃はないのに。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_whitecat",
+   "text": "浜には、流れ着いた箱があった。中には道具と、本と、銃と、服。ちょうど我々に必要なものばかり。"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "誰かが、見ているんだ。困ったときに、そっと助けてくれる誰かが。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "去年、熱病で死にかけたときも、枕元に、キニーネの薬が置いてありました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_whitecat",
+   "text": "海賊船が近づいたときも、船が勝手に爆発して沈んだ。"
+  },
+  {
+   "op": "hide",
+   "actor": "gou"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_whitecat"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "nar",
+   "text": "一行は、近くの孤島に一人で取り残されていた男を救い出した。名をエアトンという。"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "rei_trackcape",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "私は昔、悪いことをして、この島に置き去りにされた。罰として、十二年。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "罪を悔いて生きてきたのなら、今日からは仲間だ。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "こんな私を……。ありがとう。必ず、役に立つ。",
+   "eyes": "crying"
+  },
+  {
+   "op": "nar",
+   "text": "その夜、花崗岩の家の電信機が、ひとりでに鳴った。「すぐに来たれ。洞窟の奥へ」"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_trackcape"
+  },
+  {
+   "op": "bg",
+   "src": "nautilus",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "nautilus"
+  },
+  {
+   "op": "nar",
+   "text": "海蝕洞の奥。暗い水の上に、細長い鋼鉄の船が浮かんでいる。その中に、白髪の男が横たわっている。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_trackcape",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "extra_wizard",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "よく来てくれた。私はネモ。かつて、この船ノーチラス号で、世界の海を巡った者だ。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "ネモ船長……。あの、海の底を走る船の。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "君たちが浜に流れ着いた日から、ずっと見ていた。気球から落ちた君を運んだのも、私だ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "豚の弾も、浜の箱も、薬も、私の仕業だ。……人間を憎んで海に潜った私が、最後に、人間を手伝った。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "なぜ、姿を見せてくれなかったのですか。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "恥ずかしかったのだ。陸を捨てた男が、陸の人間に情をかけるのが。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "もう長くない。最後に、警告を。島の火山が、近く目を覚ます。"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "スミスは、船長の最期まで付き添う",
+     "jump": "m_stay"
+    },
+    {
+     "text": "スミスは、仲間に知らせに走る",
+     "jump": "m_run"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "m_stay"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "最後まで、ここにいます。あなたひとりで、海の底へ行かせたくない。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_wizard",
+   "text": "……ありがとう。この船を、私の墓にしてくれ。扉を閉めて、水を入れて。"
+  },
+  {
+   "op": "jump",
+   "to": "m_after"
+  },
+  {
+   "op": "label",
+   "id": "m_run"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "皆を呼んできます！　あなたに、礼を言わせたい。"
+  },
+  {
+   "op": "nar",
+   "text": "五人がそろったとき、船長は、静かに微笑んで目を閉じた。"
+  },
+  {
+   "op": "label",
+   "id": "m_after"
+  },
+  {
+   "op": "nar",
+   "text": "ノーチラス号は、船長を乗せたまま、ゆっくりと洞窟の暗い水の底へ沈んでいった。"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_trackcape"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_wizard"
+  },
+  {
+   "op": "bg",
+   "src": "eruption",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "eruption"
+  },
+  {
+   "op": "nar",
+   "text": "火山が噴火した。島が裂け、海へ崩れていく。最後に残った岩の上で、五人が身を寄せる。"
+  },
+  {
+   "op": "show",
+   "actor": "rei_trackcape",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "gou",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "shiro",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "gou",
+   "text": "花崗岩の家も、畑も、作った船も……全部、海に沈んだ。",
+   "eyes": "crying"
+  },
+  {
+   "op": "say",
+   "actor": "shiro",
+   "text": "何年もかけて作ったのに。"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "失ったのは、道具だけだ。作り方は、まだ頭の中に残っている。"
+  },
+  {
+   "op": "nar",
+   "text": "水平線に、一隻の船が見えた。エアトンを迎えに来た、昔の約束の船だった。"
+  },
+  {
+   "op": "hide",
+   "actor": "gou"
+  },
+  {
+   "op": "show",
+   "actor": "nono_whitecat",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_whitecat",
+   "text": "助かった！　船が来るぞ！",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "rei_trackcape",
+   "text": "アメリカへ帰ったら、どこかで土地を買って、皆で暮らそう。ネモ船長の島に、似た場所を探して。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "rei_trackcape"
+  },
+  {
+   "op": "hide",
+   "actor": "shiro"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_whitecat"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "『神秘の島』、これにて幕です。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "島の仲間たちは、火も鉄もない島で、知恵ひとつで暮らしを作り直しました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "そして、人間を嫌って海に潜った船長が、最後にこっそり彼らを支えていました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "失ったものより、頭の中に残っているもの。それがあれば、何度でもやり直せます。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

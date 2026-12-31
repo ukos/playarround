@@ -1,0 +1,1101 @@
+{
+ "meta": {
+  "id": "narukami",
+  "number": 106,
+  "title": "鳴神 ―絶間の雨―",
+  "original": "歌舞伎十八番『鳴神』（伝統演目・著作権消滅）",
+  "category": "能・歌舞伎",
+  "adaptation": "moderate",
+  "format": "v3",
+  "minutes": 34,
+  "synopsis": "帝に約束を破られた鳴神上人は、怒りのあまり天下の竜神を滝壺に封じ、都に雨が降らなくなった。帝の命を受けた雲の絶間姫が、岩屋の寺を訪ねる。観客は、だまされたと知った上人の行方を選ぶ。",
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "鳴神上人",
+   "actor": "homura",
+   "costume": "default"
+  },
+  {
+   "role": "雲の絶間姫",
+   "actor": "akane",
+   "costume": "default"
+  },
+  {
+   "role": "寺男",
+   "actor": "extra_craftsman",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "rock_temple": "bg/narukami-rock_temple-2048x1152.webp",
+  "false_grief": "bg/narukami-false_grief-2048x1152.webp",
+  "wine_vow": "bg/narukami-wine_vow-2048x1152.webp",
+  "broken_rope": "bg/narukami-broken_rope-2048x1152.webp",
+  "thunder_rage": "bg/narukami-thunder_rage-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "北山の奥、岩屋の寺に、鳴神上人という、大変な法力を持つ僧がおりました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "上人は、帝との約束を破られたことに怒り、天下の竜神を、すべて、滝壺に封じ込めてしまいます。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "それから三月。都にも、田にも、一滴の雨も、降りません。……歌舞伎十八番『鳴神』でございます。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "正しさを、自分ひとりで抱えこんだ怒りは、案外、たやすく、他人に、操られてしまうもの。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "rock_temple",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "rock_temple"
+  },
+  {
+   "op": "nar",
+   "text": "北山の岩屋。切り立った崖の下に、滝壺がある。その上に、太い注連縄が、張りわたされていた。滝は、一筋も、落ちていない。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_craftsman",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "……今日も、晴れじゃ。雲ひとつ、ない。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "寺男になって、十年。こんなに、乾いた夏は、初めてじゃ。滝壺の苔まで、白く、干からびておる。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "麓の村から、また、水乞いの者が、来ておった。……上人さまに、お取り次ぎを、と。"
+  },
+  {
+   "op": "show",
+   "actor": "homura",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "取り次がずとも、よい。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "……上人さま。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "水乞いの声は、ここまで、聞こえておる。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "……では、せめて、少しだけでも、雨を。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "一滴も、ならぬ。",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "帝は、拙僧に、約束された。皇子誕生の祈祷が成れば、この寺に、戒壇を許すと。……祈祷は、成った。皇子は、お生まれになった。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "だが、約束は、反故にされた。……天下の主が、嘘をついたのだ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "それは、帝の嘘で、ございましょう。……村の者には、罪は。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "嘘をつく主を、戴いている。……それが、民の罪だ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "……それは、あまりに。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "正しいことを、正しいと言う者が、都に、一人も、おらぬ。……ならば、雨が降らぬのも、天の道理。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "……上人さまは、正しゅうございます。正しゅう、ございますが。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "が、何だ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "……いえ。"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_craftsman"
+  },
+  {
+   "op": "hide",
+   "actor": "homura"
+  },
+  {
+   "op": "show",
+   "actor": "extra_craftsman",
+   "pos": "left"
+  },
+  {
+   "op": "nar",
+   "text": "夕刻。岩屋の入口に、ひとりの女が、倒れるようにして、たどり着いた。"
+  },
+  {
+   "op": "show",
+   "actor": "akane",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "……もし。……どなたか。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "これは、……女人が、このような山奥に。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "水を、一口だけ。……もう、三日、歩き通しで。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "水は、……この寺にも、ほとんど、ございませんが。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "……一口で、構いません。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "……ここは、女人禁制の、霊場でございます。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "……存じております。でも、もう、足が。"
+  },
+  {
+   "op": "nar",
+   "text": "女は、その場に、崩れ落ちた。寺男は、あわてて、岩屋の中へ、走った。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "上人さま！　上人さま！　女人が、倒れております！"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_craftsman"
+  },
+  {
+   "op": "hide",
+   "actor": "akane"
+  },
+  {
+   "op": "bg",
+   "src": "false_grief",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "false_grief"
+  },
+  {
+   "op": "nar",
+   "text": "岩屋の中。灯明が、ゆらめいている。上人の前に、女が、うなだれて座っている。"
+  },
+  {
+   "op": "show",
+   "actor": "homura",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "akane",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "……女人の来るところでは、ない。水を飲んだら、早々に、山を下りよ。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "……はい。ありがとう、ございます。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "名は。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "……絶間、と申します。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "絶間。……雲の絶え間か。妙な名だ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "父が、晴れた日に、生まれたからと。……今は、その名が、恨めしゅうございます。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "なぜ、このような山に。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "……夫を、亡くしました。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "……日照りで、か。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "都の、御所の、近くに、住んでおりました。夫は、小さな田を、持っておりました。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "この日照りで、田が、干上がりました。夫は、毎日、川から、水を運びました。……桶を、両肩に、担いで。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "ある日、桶を担いだまま、道で、倒れました。……そのまま。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "……それは、気の毒であった。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "夫の亡骸を、弔う水も、なかったのです。……だから、この山の、滝壺の水を、一すくい、いただきたくて。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "滝壺の、水を。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "夫の、口を、湿してやりたかった。……それだけで、ございます。"
+  },
+  {
+   "op": "nar",
+   "text": "上人は、黙って、灯明の火を、見つめていた。"
+  },
+  {
+   "op": "hide",
+   "actor": "homura"
+  },
+  {
+   "op": "hide",
+   "actor": "akane"
+  },
+  {
+   "op": "show",
+   "actor": "homura",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "akane",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "……絶間。拙僧を、恨むか。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "上人さまを？　……なぜ、でございます。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "雨を、止めているのは、拙僧だ。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "……存じませんでした。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "帝が、拙僧に、嘘をついた。……その報いを、天下に、受けさせておる。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "……帝の、嘘の、報いを。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "そなたの夫は、帝の嘘で、死んだのだ。……拙僧の、せいではない。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "……さようで、ございますね。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "上人さまは、正しいことを、なさっているのですね。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "……そうだ。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "正しいことを、なさる方は、お寂しいでしょうね。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "……寂しい、とは。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "誰も、上人さまの、お味方を、しないのでしょう。……寺男の方も、さっき、困った顔を、なさっていました。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "……味方など、要らぬ。"
+  },
+  {
+   "op": "nar",
+   "text": "上人の眉が、かすかに、動いた。女は、その動きを、見逃さなかった。"
+  },
+  {
+   "op": "hide",
+   "actor": "homura"
+  },
+  {
+   "op": "hide",
+   "actor": "akane"
+  },
+  {
+   "op": "bg",
+   "src": "wine_vow",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "wine_vow"
+  },
+  {
+   "op": "nar",
+   "text": "夜更け。岩屋の中。女が、急に、胸を押さえて、苦しみ始めた。"
+  },
+  {
+   "op": "show",
+   "actor": "homura",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "akane",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "……う、ううっ。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "いかがした。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "……持病の、癪が。……胸が、差し込んで。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "寺男を、呼ぼう。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "いえ、……どうか、ここで。……胸を、少し、さすって、いただければ。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "……拙僧に、女人の、胸を。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "……お願い、です。……息が、できません。"
+  },
+  {
+   "op": "nar",
+   "text": "上人は、ためらった。けれど、苦しむ女を、放ってはおけなかった。おそるおそる、その背に、手を当てた。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "……ここか。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "……もう少し、下。……ええ、そこで。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "……やわらかい。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "……い、いや。何でもない。"
+  },
+  {
+   "op": "nar",
+   "text": "上人の頬が、赤く、染まった。何十年も、山にこもって、女人の手に、触れたことすら、なかった。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "……楽に、なりました。上人さまの、お手は、温こうございます。"
+  },
+  {
+   "op": "hide",
+   "actor": "homura"
+  },
+  {
+   "op": "hide",
+   "actor": "akane"
+  },
+  {
+   "op": "show",
+   "actor": "homura",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "akane",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "お礼に、一献、差し上げとうございます。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "酒は、戒めで、口にせぬ。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "これは、酒では、ございません。……麓の村の、薬湯で。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "薬湯か。"
+  },
+  {
+   "op": "nar",
+   "text": "上人は、盃を、受け取った。口に含むと、甘く、熱いものが、喉を、すべり落ちた。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "……これは、酒ではないか。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "お気に、召しましたか。",
+   "eyes": "joy"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "……戒めを、破ってしもうた。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "一度、破った戒めは、二度目も、同じこと。……もう一杯、いかがです。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "……では、あと、一口だけ。"
+  },
+  {
+   "op": "nar",
+   "text": "二杯、三杯。上人の目が、とろりと、なってきた。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "絶間。……そなたは、美しい。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "上人さまこそ、お優しい。……都の噂では、恐ろしいお方と、聞いておりました。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "恐ろしいのは、正しいからだ。……正しい者は、いつも、恐れられる。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "その、正しい力で、竜神を、どこに、封じて、おられるのです。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "……あの、滝壺の、注連縄よ。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "注連縄。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "あの縄が、ある限り、竜神は、出てこられぬ。……縄を切れば、出てくる。だが、誰が、切るものか。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "……誰が、切るものでしょう。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "……眠うなった。"
+  },
+  {
+   "op": "nar",
+   "text": "上人は、盃を取り落とし、そのまま、床に、倒れ込んで、寝息を、立て始めた。"
+  },
+  {
+   "op": "hide",
+   "actor": "homura"
+  },
+  {
+   "op": "hide",
+   "actor": "akane"
+  },
+  {
+   "op": "bg",
+   "src": "broken_rope",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "broken_rope"
+  },
+  {
+   "op": "nar",
+   "text": "夜明け前。滝壺の上。月が、注連縄を、照らしている。女が、ひとりで、崖を、よじ登ってきた。"
+  },
+  {
+   "op": "show",
+   "actor": "akane",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "……この縄。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "帝の命で、ここへ、参りました。……雲の絶間の姫と、申します。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "夫など、おりません。……癪も、ありません。酒も、薬湯では、ありませんでした。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "でも、乾いた田は、本当です。倒れた百姓は、本当です。……わたしの、夫では、ないけれど。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "嘘で、近づきました。……嘘で、正しいお方を、だましました。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "その嘘で、雨が、降るのなら。"
+  },
+  {
+   "op": "nar",
+   "text": "姫は、懐から、小刀を、取り出した。そして、注連縄に、刃を、当てた。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_craftsman",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "……姫さま！　何を！",
+   "eyes": "surprise",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "寺男どの。……止めますか。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "……姫さまは、なぜ、そこまで。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "……止め、ません。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "上人さまは、正しい。……でも、正しいだけでは、田に、水は、来ません。"
+  },
+  {
+   "op": "say",
+   "actor": "akane",
+   "text": "……寺男どのも、喉が、渇いていたのですね。"
+  },
+  {
+   "op": "nar",
+   "text": "刃が、縄を、断ち切った。……一瞬の、静寂。"
+  },
+  {
+   "op": "nar",
+   "text": "そして、滝壺の底から、地鳴りのような、轟きが、湧き上がった。黒い雲が、渦を巻いて、天へ、昇っていく。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "……竜神が。"
+  },
+  {
+   "op": "nar",
+   "text": "空が、裂けた。大粒の雨が、乾いた山肌に、叩きつけられた。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "……雨じゃ。……雨じゃあ！",
+   "eyes": "crying"
+  },
+  {
+   "op": "hide",
+   "actor": "akane"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_craftsman"
+  },
+  {
+   "op": "bg",
+   "src": "thunder_rage",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "thunder_rage"
+  },
+  {
+   "op": "nar",
+   "text": "岩屋の中。雷鳴で、上人が、目を覚ました。外は、滝のような、どしゃ降り。"
+  },
+  {
+   "op": "show",
+   "actor": "homura",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "……雨。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "……雨だと！",
+   "eyes": "surprise"
+  },
+  {
+   "op": "show",
+   "actor": "extra_craftsman",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "上人さま。……注連縄が、切られました。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "誰が、切った！"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "……絶間姫さまが。……帝の、お使いで、ございました。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "……あの女！",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "夫を亡くした、と。……癪だと。……薬湯だと。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "すべて、嘘であったか！"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "……嘘でした。けれど、上人さま。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "黙れ！",
+   "eyes": "anger"
+  },
+  {
+   "op": "nar",
+   "text": "上人の髪が、逆立った。衣が、裂けた。その目に、稲妻のような、光が、宿った。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "拙僧の、正しさを、女の、嘘で、くつがえすとは！"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "……追え。追いかけて、八つ裂きに、してくれる！"
+  },
+  {
+   "op": "hide",
+   "actor": "homura"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_craftsman"
+  },
+  {
+   "op": "show",
+   "actor": "homura",
+   "pos": "left"
+  },
+  {
+   "op": "show",
+   "actor": "extra_craftsman",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "上人さま！　……お聞きください！"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "何を、聞くことがある！"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "麓の村で、田に、水が、入りました。……子どもらが、雨の中で、踊っております。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "……子どもらが。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "上人さまの正しさは、帝に向けたものでした。……けれど、雨を止めて、苦しんだのは、帝では、ございません。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "民も、同罪だと、申したであろう！",
+   "eyes": "anger"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "……では、あの姫は。……民を救うために、嘘をついた、あの姫は、罪人で、ございますか。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "……あの女を、罪人と、呼べと申すか。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "上人さまの、正しさを、利用したのは、帝ではなく、上人さまの、怒りでございました。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "姫は、その怒りの、隙間に、入っただけです。"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "上人は、怒りのまま、姫を追う",
+     "jump": "m_chase"
+    },
+    {
+     "text": "上人は、雨の中で、立ち止まる",
+     "jump": "m_stop"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "m_chase"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "……知ったことか！",
+   "eyes": "anger"
+  },
+  {
+   "op": "nar",
+   "text": "上人は、雷鳴とともに、岩屋を、飛び出した。その姿は、もはや、人のものでは、なく、荒れ狂う、雷そのものであった。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "……正しさは、いつも、怒りの、衣を、着たがる。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "jump",
+   "to": "m_end"
+  },
+  {
+   "op": "label",
+   "id": "m_stop"
+  },
+  {
+   "op": "nar",
+   "text": "上人は、岩屋の入口に、立ちつくした。雨が、顔を、打った。……三月ぶりの、雨だった。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "……冷たい。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "……拙僧が、止めておったのは、これか。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "……三月ぶりの、恵みでございます。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "女の嘘を、怒っておるのか。……それとも、自分が、だまされたことを、怒っておるのか。"
+  },
+  {
+   "op": "say",
+   "actor": "homura",
+   "text": "……どちらか、もう、わからぬ。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "label",
+   "id": "m_end"
+  },
+  {
+   "op": "hide",
+   "actor": "homura"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_craftsman"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "歌舞伎十八番『鳴神』、これにて、幕でございます。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "上人の正しさは、本物でした。けれど、その正しさを、ひとりで抱えた怒りは、嘘にも、酒にも、たやすく、ほどけてしまいました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "注連縄を切ったのは、姫の小刀。……けれど、その縄を、最初に、ゆるめていたのは、上人自身の、寂しさだったのかもしれません。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}

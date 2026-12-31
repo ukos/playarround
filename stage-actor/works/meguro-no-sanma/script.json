@@ -1,0 +1,722 @@
+{
+ "meta": {
+  "id": "meguro-no-sanma",
+  "title": "目黒のさんま ―殿の炭火―",
+  "original": "古典落語『目黒のさんま』（伝統演目・著作権消滅）",
+  "adaptation": "faithful",
+  "format": "v3",
+  "minutes": 15,
+  "synopsis": "遠乗りで目黒に来た殿様が、茶屋の爺さんの昼飯だった焼きたての秋刀魚を初めて食べて感激する。城で取り寄せた秋刀魚は、脂も骨も抜かれて、音も匂いもしない。",
+  "note": "本脚本は翻案であり、原作の文章の転載ではない。セリフは全て本上演版の書き下ろし。"
+ },
+ "cast": [
+  {
+   "role": "狂言回し",
+   "actor": "nono_jester",
+   "costume": "default"
+  },
+  {
+   "role": "殿様",
+   "actor": "kurogane",
+   "costume": "default"
+  },
+  {
+   "role": "家臣・三太夫",
+   "actor": "extra_villager",
+   "costume": "default"
+  },
+  {
+   "role": "茶屋の爺さん",
+   "actor": "extra_lumberjack",
+   "costume": "default"
+  },
+  {
+   "role": "台所の料理番",
+   "actor": "extra_craftsman",
+   "costume": "default"
+  }
+ ],
+ "backgrounds": {
+  "field": "bg/meguro-field-2048x1152.webp",
+  "castle": "bg/castle-garden-grill-2048x1152.webp"
+ },
+ "steps": [
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "秋晴れの日に、NONO座へようこそ。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "本日のお題は、さんま。秋刀魚と書く、あの細長い魚でございます。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "昔は下魚。脂が強く、焼けば煙がもうもうと立つ。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "ですから、お殿様の膳には、決して上りませんでした。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "――その殿様が、生まれて初めて、焼きたてのさんまに出会います。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "場所は目黒。海など、どこにもない目黒で。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "field",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "field"
+  },
+  {
+   "op": "nar",
+   "text": "秋晴れの目黒の野原。遠乗りの一行が馬を下り、すすきの中で息を整えている。"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "extra_villager",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "三太夫、目黒は良いな。空が広い。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "城の空は、いつも屋根の形に切り取られておる。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "殿、お静かに。あまり先へお進みですと、お供が追いつけませぬ。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "……ぐう。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "殿。今の音は。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "鳴らすなと言われて止まる腹なら、苦労はせぬ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "申し訳ございませぬ。弁当の馬は、だいぶ後ろで。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "腹の減った殿など、家来に見せられるものではないな。"
+  },
+  {
+   "op": "nar",
+   "text": "どこからか、香ばしい煙が流れてきた。じゅうじゅうと、脂の落ちる音がする。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "……三太夫。この匂いは何だ。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "腹の底を、直接つかむような匂いだ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "申し上げにくいのですが。近くの茶屋で、秋刀魚を焼いておるようで。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "さんま。聞いたことがない。さぞ名のある魚であろう。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "いえ。下魚でございます。殿のお口に入れるような物では。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "下か上かは、余の舌が決める。持ってまいれ。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_lumberjack",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "extra_lumberjack",
+   "text": "へえ、旦那さま方。煙が行っちまいましたか。すいません、うちの昼飯で。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "爺。その魚を、余に売れ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_lumberjack",
+   "text": "売るほどのもんじゃありやせん。焦げてるのと、もっと焦げてるのしか。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "その、もっと焦げているほうを。"
+  },
+  {
+   "op": "nar",
+   "text": "爺さんは素焼きの皿に、真っ黒に脂の焦げた秋刀魚を一尾のせて差し出した。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_lumberjack",
+   "text": "大根おろしはねえけど、塩はたっぷり振っておきやした。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_lumberjack",
+   "text": "手でむしって、どうぞ。骨ごとかじっても、腹の苦いところが一番うまいんで。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "手で。箸もなく、骨も取らずに。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "殿、骨が。骨が喉に刺さります。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "nar",
+   "text": "殿様は、おそるおそる皮をつまみ、身をほぐして、口に入れた。"
+  },
+  {
+   "op": "nar",
+   "text": "殿様の手が、ぴたりと止まった。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "……う、うまい。",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "なんだこれは。熱い脂が、舌の上で走り回る。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "殿が、手づかみで。下魚を、手づかみで。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "苦いところが、確かにうまい。爺、この苦さは何だ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_lumberjack",
+   "text": "わたも一緒に焼いてますんで。腹の苦みが、秋の味でさあ。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "余は今日、生まれて初めて、腹の減った魚を食うた。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_lumberjack",
+   "text": "腹が減ってたのは、魚じゃなくて旦那さまのほうでしょう。",
+   "eyes": "fun"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "うむ。爺、礼を言う。……その魚、本当は誰の昼飯だ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_lumberjack",
+   "text": "へへ。わしの、でございました。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "……爺の、昼飯だと。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_lumberjack",
+   "text": "旦那さまの腹の音が、ここまで聞こえましたんで。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "さんま。……目黒の、さんま。忘れぬぞ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_lumberjack"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "殿。お口に合いましたか、下魚が。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "三太夫。城へ帰るぞ。……いや、帰らねばなるまいな。"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_villager"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "城へ帰った殿様は、それから幾日も、ご機嫌がよろしい。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "ただし、膳が出るたびに、決まってこう仰せになるそうで。"
+  },
+  {
+   "op": "hide",
+   "actor": "nono_jester"
+  },
+  {
+   "op": "bg",
+   "src": "castle",
+   "mode": "full"
+  },
+  {
+   "op": "bg",
+   "src": "castle"
+  },
+  {
+   "op": "nar",
+   "text": "城の御殿。蓋つきの膳が並び、湯気ひとつ立たない。"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "center"
+  },
+  {
+   "op": "show",
+   "actor": "extra_villager",
+   "pos": "right"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "三太夫。城の膳は、なぜこうも静かなのだ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "静か、と申されますと。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "焼き魚に音がない。匂いもない。湯気すら立たぬ。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "……ぐう、とも鳴らぬ。腹が、退屈しておる。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "毒見を通し、蓋をし、廊下を三つ渡って参りますので。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "三太夫。余は、さんまが食いたい。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "殿。その名を、城で大声では。",
+   "eyes": "surprise",
+   "mouth": "open"
+  },
+  {
+   "op": "nar",
+   "text": "三太夫は慌てて立ち上がり、両の戸を閉めた。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "下魚の名が家来衆の耳に入れば、殿のご威光にかかわります。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "威光とやらで、腹は膨れぬ。食いたいものを食いたいと言えぬ殿は、殿ではない。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "……かしこまりました。日本橋の魚河岸から、極上を取り寄せまする。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "楽しみにしておるぞ。あの煙と、あの苦さを。"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "nar",
+   "text": "御殿の台所。届いた秋刀魚を前に、料理番が青い顔をしている。"
+  },
+  {
+   "op": "show",
+   "actor": "extra_craftsman",
+   "pos": "left"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "三太夫さま。よりによって、さんまでございますか。",
+   "eyes": "sorrow",
+   "mouth": "open"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "あれは脂がきつく、煙がひどい。殿のお体にさわりまする。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "殿のご所望じゃ。粗相があってはならぬ。どう料ればよい。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "わたくしに決めさせないでくださいまし。言われたとおりに料りまする。"
+  },
+  {
+   "op": "choice",
+   "options": [
+    {
+     "text": "医者の言うとおり、蒸して脂を抜き、骨を一本ずつ取る",
+     "jump": "steam"
+    },
+    {
+     "text": "殿の言うとおり、目黒のように炭火でじかに焼く",
+     "jump": "grill",
+     "set": "grilled"
+    }
+   ]
+  },
+  {
+   "op": "label",
+   "id": "steam"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "脂は抜け、骨は残らず取れ。一本でも喉に刺されば、腹を切るのはわしじゃ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "蒸して、脂を落として、骨を毛抜きで抜いて……。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "三太夫さま。これはもう、魚の形をした、つみれでございます。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "ほぐれたなら丸めよ。見た目だけは、魚に見えるように。"
+  },
+  {
+   "op": "jump",
+   "to": "serve"
+  },
+  {
+   "op": "label",
+   "id": "grill"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "殿は焼けと仰せだ。炭火で焼け。煙は、わしが団扇であおいで外へ逃がす。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "御殿で煙を立てるのは、火事と間違えられまする。"
+  },
+  {
+   "op": "nar",
+   "text": "台所から煙が上がり、火消しが二組、半鐘を鳴らして駆けつけた。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "火事ではない、さんまじゃ。……いや、それも大声では言えぬ。",
+   "eyes": "surprise"
+  },
+  {
+   "op": "say",
+   "actor": "extra_craftsman",
+   "text": "騒いでいるうちに真っ黒に。焦げを削り、骨を抜いたら、ほとんど残りませぬ。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "jump",
+   "to": "serve"
+  },
+  {
+   "op": "label",
+   "id": "serve"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_craftsman"
+  },
+  {
+   "op": "nar",
+   "text": "蓋つきの漆の器が、毒見を通り、廊下を三つ渡って、殿様の前に置かれた。"
+  },
+  {
+   "op": "show",
+   "actor": "kurogane",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "おお、来たか。さんま。蓋を取れ。"
+  },
+  {
+   "op": "if",
+   "flag": "grilled",
+   "to": "dish_grill"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "……三太夫。これは何だ。灰色で、丸くて、静かだ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "さんまでございます。脂と骨は、すべて取り除きました。"
+  },
+  {
+   "op": "jump",
+   "to": "dish_go"
+  },
+  {
+   "op": "label",
+   "id": "dish_grill"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "……三太夫。これは何だ。黒くて、小さくて、かけらばかりだ。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "さんまでございます。焦げと骨を、すべて削りました。"
+  },
+  {
+   "op": "label",
+   "id": "dish_go"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "匂いがせぬ。音もせぬ。湯気も立たぬ。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "……どれ、ひと口。"
+  },
+  {
+   "op": "nar",
+   "text": "殿様は一口食べ、箸を置いた。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "ぬるい。……苦いところが、ない。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "苦いところ、と申されますと。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "目黒の爺は言った。腹の苦みが、秋の味だと。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "その腹ごと、取り除いたのか。"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "……はい。すべて、きれいに。",
+   "eyes": "sorrow"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "三太夫。これは、どこで仕入れたさんまだ。",
+   "eyes": "closed"
+  },
+  {
+   "op": "say",
+   "actor": "extra_villager",
+   "text": "はっ。日本橋の魚河岸より、今朝あがった極上のものを。"
+  },
+  {
+   "op": "say",
+   "actor": "kurogane",
+   "text": "それはいかん。さんまは目黒に限る。",
+   "mouth": "open"
+  },
+  {
+   "op": "hide",
+   "actor": "kurogane"
+  },
+  {
+   "op": "hide",
+   "actor": "extra_villager"
+  },
+  {
+   "op": "bg",
+   "src": null
+  },
+  {
+   "op": "show",
+   "actor": "nono_jester",
+   "pos": "center"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "魚の産地では、ございませんでした。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "うまさを決めたのは、空腹と、焼きたての煙と、爺さんの昼飯の心づくし。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "殿様は、それを産地の名で覚えてしまいました。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "目黒の海には、秋刀魚は一尾も泳いでおりません。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "皆さまも今夜は、焼きたてを骨ごとどうぞ。"
+  },
+  {
+   "op": "say",
+   "actor": "nono_jester",
+   "text": "煙と空腹さえあれば、そこが目黒でございます。"
+  },
+  {
+   "op": "end"
+  }
+ ]
+}
